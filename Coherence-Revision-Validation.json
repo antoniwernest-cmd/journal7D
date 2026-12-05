@@ -1,0 +1,205 @@
+{
+  "date": "2026-12-05",
+  "stories": 9,
+  "levels": [
+    "E",
+    "F",
+    "G",
+    "H",
+    "I",
+    "L",
+    "M",
+    "N",
+    "P",
+    "R"
+  ],
+  "coherence": {
+    "versions": 90,
+    "coreAndExtraReadingAnswersCheckedAgainstPassages": true,
+    "characterActionsManuallyReviewed": true,
+    "cachedQuestionNamesRefreshed": true,
+    "extraDetailsInsertedChronologically": true,
+    "wholeSentencePrompts": true,
+    "noRepeatedSentenceWithinAnActivity": true,
+    "evidence": "Content-Evidence.json"
+  },
+  "layout": {
+    "introPoolAndNotebookChecks": 1125,
+    "questionPictureChecks": 450,
+    "sentenceChecks": 4140,
+    "allTenWordCardsUseFullWidth": true,
+    "beginningsAboveEndings": true,
+    "notebookSentences": true,
+    "distinctStoryColourSchemes": 9,
+    "oneScreen": true,
+    "nativePoolTouch": [
+      {
+        "slug": "white-water-rafting",
+        "level": "E",
+        "group": "wordParts",
+        "realTouchDragAndRedrag": true,
+        "retainedOnReload": true
+      },
+      {
+        "slug": "white-water-rafting",
+        "level": "E",
+        "group": "compoundWords",
+        "realTouchDragAndRedrag": true,
+        "retainedOnReload": true
+      },
+      {
+        "slug": "apple-farm",
+        "level": "I",
+        "group": "wordParts",
+        "realTouchDragAndRedrag": true,
+        "retainedOnReload": true
+      },
+      {
+        "slug": "apple-farm",
+        "level": "I",
+        "group": "compoundWords",
+        "realTouchDragAndRedrag": true,
+        "retainedOnReload": true
+      }
+    ],
+    "focusedSentenceRepairs": 11
+  },
+  "progression": {
+    "versions": 90,
+    "lockAndSaveClicks": 3357,
+    "finalDiagrams": 90,
+    "answerFixturesSeededBeforeRealLockHandler": true,
+    "futureSectionsDisabled": true,
+    "everySaveAdvances": true,
+    "reloadRetainsCompletedAttempt": true
+  },
+  "retainedWork": {
+    "migrationCases": 9,
+    "unrelatedAnswersAndAudioPreserved": true,
+    "originalPassagesAndWordMarkPositionsPreserved": true,
+    "completedRecordsUnchanged": true,
+    "earlierQuestionsAndResponsesIncludedInPdf": true
+  },
+  "listening": {
+    "actualTwentyListenRoutes": 9,
+    "interruptedRecordingDoesNotCount": true,
+    "redrawAndResizePreservePlayback": true,
+    "orangeCompletionAndSaveAdvance": true
+  },
+  "reports": {
+    "masterBooks": [
+      {
+        "slug": "white-water-rafting",
+        "levels": 10,
+        "pages": 371,
+        "questions": 1616,
+        "contentsEntries": 66,
+        "everyStoryParagraphAndQuestionVerified": true
+      },
+      {
+        "slug": "outdoor-city-painting",
+        "levels": 10,
+        "pages": 371,
+        "questions": 1607,
+        "contentsEntries": 66,
+        "everyStoryParagraphAndQuestionVerified": true
+      },
+      {
+        "slug": "the-subway-system",
+        "levels": 10,
+        "pages": 370,
+        "questions": 1608,
+        "contentsEntries": 66,
+        "everyStoryParagraphAndQuestionVerified": true
+      },
+      {
+        "slug": "exploring-caves",
+        "levels": 10,
+        "pages": 370,
+        "questions": 1606,
+        "contentsEntries": 66,
+        "everyStoryParagraphAndQuestionVerified": true
+      },
+      {
+        "slug": "snowshoeing",
+        "levels": 10,
+        "pages": 371,
+        "questions": 1612,
+        "contentsEntries": 66,
+        "everyStoryParagraphAndQuestionVerified": true
+      },
+      {
+        "slug": "ice-fishing",
+        "levels": 10,
+        "pages": 372,
+        "questions": 1618,
+        "contentsEntries": 66,
+        "everyStoryParagraphAndQuestionVerified": true
+      },
+      {
+        "slug": "street-car",
+        "levels": 10,
+        "pages": 372,
+        "questions": 1623,
+        "contentsEntries": 66,
+        "everyStoryParagraphAndQuestionVerified": true
+      },
+      {
+        "slug": "museum",
+        "levels": 10,
+        "pages": 370,
+        "questions": 1611,
+        "contentsEntries": 66,
+        "everyStoryParagraphAndQuestionVerified": true
+      },
+      {
+        "slug": "apple-farm",
+        "levels": 10,
+        "pages": 371,
+        "questions": 1614,
+        "contentsEntries": 66,
+        "everyStoryParagraphAndQuestionVerified": true
+      }
+    ],
+    "questions": 14515,
+    "snapshots": [
+      {
+        "pdf": "tmp/six-reading-dec4/coherence-current-E.pdf",
+        "pages": 35,
+        "allOriginalText": true,
+        "everyQuestionAndKey": true,
+        "wordMarksRecorded": true,
+        "retainedEarlierAnswers": false,
+        "captureDidNotChangeWork": true
+      },
+      {
+        "pdf": "tmp/six-reading-dec4/coherence-earlier-G.pdf",
+        "pages": 65,
+        "allOriginalText": true,
+        "everyQuestionAndKey": true,
+        "wordMarksRecorded": true,
+        "retainedEarlierAnswers": true,
+        "captureDidNotChangeWork": true
+      }
+    ],
+    "fullStoryText": true,
+    "linkedContents": true,
+    "teacherWordMarks": true,
+    "captureLeavesWorkUnchanged": true,
+    "frozenCapture": {
+      "pages": 35,
+      "originalParagraphsPreserved": true,
+      "wordCount": 155,
+      "correctPageNumbers": true,
+      "errors": []
+    },
+    "correctPageNumbersAndContentsDestinations": true
+  },
+  "deployment": {
+    "localResourceLinksChecked": 23485,
+    "assetReferences": 7515,
+    "offlineRecordings": 740,
+    "decodedPictures": 62
+  },
+  "errors": []
+}

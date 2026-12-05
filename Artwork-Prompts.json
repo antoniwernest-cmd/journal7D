@@ -1,0 +1,254 @@
+[
+  {
+    "slug": "white-water-rafting",
+    "kind": "scenes",
+    "prompt": "Use case: illustration-story. Original warm Pixar-style polished 3D animated family-film illustration. Clear large subjects, tactile materials, soft light, no letters, words, numbers, labels, panel borders or watermark. Consistent cast: Mia, a young medium-brown-skinned girl with curly black hair in a high puff and a yellow jacket; Ben, a young light-medium-skinned boy with curly brown hair and a blue jacket; Joe, a friendly adult male guide with short brown hair, glasses and a green jacket. Age-appropriate supervised activities, attentive adults. Exact 5-column by 2-row atlas of TEN equal square complete panels, read left to right then second row. Story: White Water Rafting. Each cell has its own complete scene; do not merge cells. 1) Mia, Ben and Joe put on helmets and life jackets at a calm river launch beside a boathouse; 2) Joe points to a simple river map while the children listen beside the raft; 3) Joe helps each child hold a paddle correctly at the launch; 4) They practise paddling together in calm water beside the bank; 5) A river bend ahead with one large rock near the outside; Joe points to a wide clear route; 6) Joe calls a paddle rhythm and the children paddle together, safely inside the raft; 7) The raft passes the rock with a generous clear gap, everyone seated and calm; 8) A small splash reaches Ben’s sleeve; everyone still has helmet and life jacket on; 9) They reach a quiet landing and Joe holds the raft while the children step out; 10) The three smile beside the safely landed raft at the boathouse, pleased about teamwork. All protective clothing must be appropriate and consistent in every activity scene. No decorative text.",
+    "method": "Built-in image_gen tool",
+    "deployment": "white-water-rafting/assets/illustrations/scenes.png"
+  },
+  {
+    "slug": "white-water-rafting",
+    "kind": "objects",
+    "prompt": "Use case: scientific-educational. Original warm Pixar-style polished 3D animated family-film illustration. Clear large subjects, tactile materials, soft light, no letters, words, numbers, labels, panel borders or watermark. Exact 4-column by 4-row atlas of SIXTEEN equal square cells on an ivory background, each object centred and isolated, whole and clearly identifiable, generous margins. Objects for reading instruction in White Water Rafting. Read left to right then next row: 1) green flag on a short pole; 2) red inflatable rafting raft; 3) large smooth grey river rock; 4) wet yellow sleeve with three drops; 5) tan dry bag; 6) open simple river map without writing; 7) hand gripping a paddle handle; 8) bright yellow sun; 9) small splash of blue water; 10) blue rafting helmet; 11) yellow-bladed rafting paddle; 12) orange life vest; 13) coil of rope; 14) blue rubber boot; 15) blue cup; 16) green tree. Only the requested object in each cell, no extra props unless specified, no typography.",
+    "method": "Built-in image_gen tool",
+    "deployment": "white-water-rafting/assets/illustrations/objects.png"
+  },
+  {
+    "slug": "white-water-rafting",
+    "kind": "compounds",
+    "prompt": "Use case: scientific-educational. Original warm Pixar-style polished 3D animated family-film illustration. Clear large subjects, tactile materials, soft light, no letters, words, numbers, labels, panel borders or watermark. Exact 3-column by 3-row atlas of NINE equal square complete illustrations with ivory backgrounds. One large unambiguous illustration for each compound word. Read left to right then next row: 1) riverbank; 2) waterfall; 3) backpack; 4) sunhat; 5) raincoat; 6) lakeside; 7) boathouse; 8) daylight (bright daytime light outside a doorway); 9) sunlight (sunbeams falling on the ground). Do not split an individual compound illustration into two separate objects.",
+    "method": "Built-in image_gen tool",
+    "deployment": "white-water-rafting/assets/illustrations/compounds.png"
+  },
+  {
+    "slug": "white-water-rafting",
+    "kind": "diagram",
+    "prompt": "Use case: scientific-educational. Original warm Pixar-style polished 3D animated family-film illustration. Clear large subjects, tactile materials, soft light, no letters, words, numbers, labels, panel borders or watermark. One wide landscape 16:9 illustration for a child to label. A red inflatable raft pulled safely onto a pebbled riverbank. Six separate clear objects: raft body left centre, yellow paddle lower centre, blue helmet top left, orange life vest top centre, coiled rope bottom left, green flag on a pole at right. No people, text or labels. Entire scene in frame, each of the six named targets large and unobscured, use the available space. A clean inviting educational 3D scene.",
+    "method": "Built-in image_gen tool",
+    "deployment": "white-water-rafting/assets/illustrations/diagram.png"
+  },
+  {
+    "slug": "outdoor-city-painting",
+    "kind": "scenes",
+    "prompt": "Use case: illustration-story. Original warm Pixar-style polished 3D animated family-film illustration. Clear large subjects, tactile materials, soft light, no letters, words, numbers, labels, panel borders or watermark. Consistent cast: Mia, a young medium-brown-skinned girl with curly black hair in a high puff and a yellow jacket; Ben, a young light-medium-skinned boy with curly brown hair and a blue jacket; Joe, a friendly adult male guide with short brown hair, glasses and a green jacket. Age-appropriate supervised activities, attentive adults. Exact 5-column by 2-row atlas of TEN equal square complete panels, read left to right then second row. Story: Outdoor City Painting. Each cell has its own complete scene; do not merge cells. 1) Mia, Ben and Joe arrive at an approved outdoor community art wall beside a city park on a sunny day; 2) They spread a mat and cover the sidewalk by the wall before opening paint; 3) Joe shows their simple plan: a tree, river and sun with no writing; 4) Mia paints a blue river and Ben paints a green tree on the wall; 5) A small blue paint drip runs down from Mia’s river; she looks worried and stops; 6) Joe and the children look at the drip and think of a useful change together; 7) The dry drip becomes a narrow stream joining the painted river; 8) Ben adds grass and Mia adds a red flower beside the painted stream; 9) They put brushes into a washing bucket and gather the protective mat; 10) The three proudly show their finished colourful park mural, a tree, river, stream and sun, to one friendly passer-by. All protective clothing must be appropriate and consistent in every activity scene. No decorative text.",
+    "method": "Built-in image_gen tool",
+    "deployment": "outdoor-city-painting/assets/illustrations/scenes.png"
+  },
+  {
+    "slug": "outdoor-city-painting",
+    "kind": "objects",
+    "prompt": "Use case: scientific-educational. Original warm Pixar-style polished 3D animated family-film illustration. Clear large subjects, tactile materials, soft light, no letters, words, numbers, labels, panel borders or watermark. Exact 4-column by 4-row atlas of SIXTEEN equal square cells on an ivory background, each object centred and isolated, whole and clearly identifiable, generous margins. Objects for reading instruction in Outdoor City Painting. Read left to right then next row: 1) large paintbrush with a wooden handle; 2) open blue paint pot; 3) plain bright red paint swatch; 4) yellow cup; 5) green flag; 6) plain green paint swatch; 7) plain black paint swatch; 8) plain pink paint swatch; 9) tan protective mat; 10) small blank brick wall; 11) green tree; 12) plain blue paint swatch; 13) yellow sunhat; 14) white paper sheet; 15) blue washing bucket; 16) red artist apron. Only the requested object in each cell, no extra props unless specified, no typography.",
+    "method": "Built-in image_gen tool",
+    "deployment": "outdoor-city-painting/assets/illustrations/objects.png"
+  },
+  {
+    "slug": "outdoor-city-painting",
+    "kind": "compounds",
+    "prompt": "Use case: scientific-educational. Original warm Pixar-style polished 3D animated family-film illustration. Clear large subjects, tactile materials, soft light, no letters, words, numbers, labels, panel borders or watermark. Exact 3-column by 3-row atlas of NINE equal square complete illustrations with ivory backgrounds. One large unambiguous illustration for each compound word. Read left to right then next row: 1) paintbrush; 2) sidewalk; 3) rainbow (a complete curved rainbow); 4) sunshine; 5) backpack; 6) newspaper; 7) flowerpot; 8) paintbox; 9) postcard. Do not split an individual compound illustration into two separate objects.",
+    "method": "Built-in image_gen tool",
+    "deployment": "outdoor-city-painting/assets/illustrations/compounds.png"
+  },
+  {
+    "slug": "outdoor-city-painting",
+    "kind": "diagram",
+    "prompt": "Use case: scientific-educational. Original warm Pixar-style polished 3D animated family-film illustration. Clear large subjects, tactile materials, soft light, no letters, words, numbers, labels, panel borders or watermark. One wide landscape 16:9 illustration for a child to label. A little outdoor mural work area at a brick wall with a simple tree and river painting. Separate clear items: wall in back, large brush lower left, yellow cup on small stool left, tan protective mat across bottom, blue bucket right, red apron hanging at upper right. No people, writing or labels. Entire scene in frame, each of the six named targets large and unobscured, use the available space. A clean inviting educational 3D scene.",
+    "method": "Built-in image_gen tool",
+    "deployment": "outdoor-city-painting/assets/illustrations/diagram.png"
+  },
+  {
+    "slug": "the-subway-system",
+    "kind": "scenes",
+    "prompt": "Use case: illustration-story. Original warm Pixar-style polished 3D animated family-film illustration. Clear large subjects, tactile materials, soft light, no letters, words, numbers, labels, panel borders or watermark. Consistent cast: Mia, a young medium-brown-skinned girl with curly black hair in a high puff and a yellow jacket; Ben, a young light-medium-skinned boy with curly brown hair and a blue jacket; Joe, a friendly adult male guide with short brown hair, glasses and a green jacket. Age-appropriate supervised activities, attentive adults. Exact 5-column by 2-row atlas of TEN equal square complete panels, read left to right then second row. Story: The Subway System. Each cell has its own complete scene; do not merge cells. 1) Mia, Ben and Joe enter a clean city subway station to go to a museum on a sunny Saturday; 2) Joe and the children look at a simple red and blue subway line map with no writing; 3) Each child taps a transit card at the gate with Joe close by; 4) They wait safely well behind a bright platform edge line; 5) Ben notices the arriving train has a blue line symbol but their map route is red; 6) Joe and the children calmly check the map at the safe back of the platform; 7) They walk together through a signed passage with simple red arrow pictograms to the correct platform; 8) They board a red-line train after it has stopped and other passengers have exited, Joe close by; 9) The children sit beside Joe and look at the route map inside the carriage; 10) They leave the station together beside a museum entrance, happy with their careful map check. All protective clothing must be appropriate and consistent in every activity scene. No decorative text.",
+    "method": "Built-in image_gen tool",
+    "deployment": "the-subway-system/assets/illustrations/scenes.png"
+  },
+  {
+    "slug": "the-subway-system",
+    "kind": "objects",
+    "prompt": "Use case: scientific-educational. Original warm Pixar-style polished 3D animated family-film illustration. Clear large subjects, tactile materials, soft light, no letters, words, numbers, labels, panel borders or watermark. Exact 4-column by 4-row atlas of SIXTEEN equal square cells on an ivory background, each object centred and isolated, whole and clearly identifiable, generous margins. Objects for reading instruction in The Subway System. Read left to right then next row: 1) red and silver subway train; 2) short set of train tracks; 3) red stop symbol with no words; 4) single broad station stair step; 5) open simple red and blue line map with no words; 6) tan backpack; 7) small brass bell; 8) blue subway seat; 9) plain red colour swatch; 10) plain blue transit card; 11) station ticket gate; 12) round clock with hands and no numerals; 13) closed silver train door; 14) silver handrail; 15) platform with yellow edge line and no people; 16) large red right arrow. Only the requested object in each cell, no extra props unless specified, no typography.",
+    "method": "Built-in image_gen tool",
+    "deployment": "the-subway-system/assets/illustrations/objects.png"
+  },
+  {
+    "slug": "the-subway-system",
+    "kind": "compounds",
+    "prompt": "Use case: scientific-educational. Original warm Pixar-style polished 3D animated family-film illustration. Clear large subjects, tactile materials, soft light, no letters, words, numbers, labels, panel borders or watermark. Exact 3-column by 3-row atlas of NINE equal square complete illustrations with ivory backgrounds. One large unambiguous illustration for each compound word. Read left to right then next row: 1) railroad; 2) backpack; 3) crosswalk; 4) timetable (a simple transport schedule grid with clock icons, no writing); 5) sunlight (sunbeams falling on the ground); 6) doorway; 7) handrail; 8) newspaper; 9) raincoat. Do not split an individual compound illustration into two separate objects.",
+    "method": "Built-in image_gen tool",
+    "deployment": "the-subway-system/assets/illustrations/compounds.png"
+  },
+  {
+    "slug": "the-subway-system",
+    "kind": "diagram",
+    "prompt": "Use case: scientific-educational. Original warm Pixar-style polished 3D animated family-film illustration. Clear large subjects, tactile materials, soft light, no letters, words, numbers, labels, panel borders or watermark. One wide landscape 16:9 illustration for a child to label. Cutaway toy-like subway carriage stopped at a station, no people. Six clearly visible items: silver red-striped train body, track underneath, blue seat visible inside, closed silver side door, round station clock overhead, ticket gate on far right foreground. Keep the platform edge clearly away from the gate. No text, numbers or labels. Entire scene in frame, each of the six named targets large and unobscured, use the available space. A clean inviting educational 3D scene.",
+    "method": "Built-in image_gen tool",
+    "deployment": "the-subway-system/assets/illustrations/diagram.png"
+  },
+  {
+    "slug": "exploring-caves",
+    "kind": "scenes",
+    "prompt": "Use case: illustration-story. Original warm Pixar-style polished 3D animated family-film illustration. Clear large subjects, tactile materials, soft light, no letters, words, numbers, labels, panel borders or watermark. Consistent cast: Mia, a young medium-brown-skinned girl with curly black hair in a high puff and a yellow jacket; Ben, a young light-medium-skinned boy with curly brown hair and a blue jacket; Joe, a friendly adult male guide with short brown hair, glasses and a green jacket. Age-appropriate supervised activities, attentive adults. Exact 5-column by 2-row atlas of TEN equal square complete panels, read left to right then second row. Story: Exploring Caves. Each cell has its own complete scene; do not merge cells. 1) Mia, Ben and Joe meet at a staffed cave visitor centre on a bright Saturday, Joe is their trained cave guide; 2) Joe helps the children fit helmets and headlamps beside the cave entrance; 3) They enter on a broad marked visitor path with a handrail and Joe leading; 4) Mia notices a water drop hanging from the rock ceiling while staying on the path; 5) Ben’s helmet lamp dims and he raises his hand; the group stops together on the safe path; 6) Joe checks Ben’s lamp while Mia waits beside the handrail; 7) Joe replaces the dim lamp with a working spare and checks its light; 8) The group continue together on the broad marked visitor path, lamps shining; 9) They pause quietly at a viewing rail to look at rock shapes and a distant small bat, without touching; 10) They emerge into daylight together and talk about the safe stop that let them finish the visit. All protective clothing must be appropriate and consistent in every activity scene. No decorative text.",
+    "method": "Built-in image_gen tool",
+    "deployment": "exploring-caves/assets/illustrations/scenes.png"
+  },
+  {
+    "slug": "exploring-caves",
+    "kind": "objects",
+    "prompt": "Use case: scientific-educational. Original warm Pixar-style polished 3D animated family-film illustration. Clear large subjects, tactile materials, soft light, no letters, words, numbers, labels, panel borders or watermark. Exact 4-column by 4-row atlas of SIXTEEN equal square cells on an ivory background, each object centred and isolated, whole and clearly identifiable, generous margins. Objects for reading instruction in Exploring Caves. Read left to right then next row: 1) grey cave rock; 2) yellow portable lamp shining; 3) one clear water drop; 4) small brown bat with folded wings; 5) simple cave visitor map with no writing; 6) tan backpack; 7) single stone step; 8) dark cave entrance with light outside; 9) clear gap between two rocks; 10) blue caving helmet with headlamp; 11) coiled safety rope; 12) blue walking boot; 13) short safety handrail; 14) closed visitor gate; 15) small yellow flashlight; 16) blue puddle of water. Only the requested object in each cell, no extra props unless specified, no typography.",
+    "method": "Built-in image_gen tool",
+    "deployment": "exploring-caves/assets/illustrations/objects.png"
+  },
+  {
+    "slug": "exploring-caves",
+    "kind": "compounds",
+    "prompt": "Use case: scientific-educational. Original warm Pixar-style polished 3D animated family-film illustration. Clear large subjects, tactile materials, soft light, no letters, words, numbers, labels, panel borders or watermark. Exact 3-column by 3-row atlas of NINE equal square complete illustrations with ivory backgrounds. One large unambiguous illustration for each compound word. Read left to right then next row: 1) flashlight; 2) headlamp; 3) backpack; 4) raincoat; 5) notebook; 6) limestone; 7) footprint; 8) waterfall; 9) daylight (bright daytime light outside a doorway). Do not split an individual compound illustration into two separate objects.",
+    "method": "Built-in image_gen tool",
+    "deployment": "exploring-caves/assets/illustrations/compounds.png"
+  },
+  {
+    "slug": "exploring-caves",
+    "kind": "diagram",
+    "prompt": "Use case: scientific-educational. Original warm Pixar-style polished 3D animated family-film illustration. Clear large subjects, tactile materials, soft light, no letters, words, numbers, labels, panel borders or watermark. One wide landscape 16:9 illustration for a child to label. A broad safe cave visitor walkway with rock walls and a low handrail. Equipment neatly displayed on a bench: a yellow lamp, blue headlamp helmet, coiled rope, blue walking boot. One large rock clearly visible. Six separate identifiable targets: rock, lamp, helmet, rope, boot, rail. No people, labels or text. Entire scene in frame, each of the six named targets large and unobscured, use the available space. A clean inviting educational 3D scene.",
+    "method": "Built-in image_gen tool",
+    "deployment": "exploring-caves/assets/illustrations/diagram.png"
+  },
+  {
+    "slug": "snowshoeing",
+    "kind": "scenes",
+    "prompt": "Use case: illustration-story. Original warm Pixar-style polished 3D animated family-film illustration. Clear large subjects, tactile materials, soft light, no letters, words, numbers, labels, panel borders or watermark. Consistent cast: Mia, a young medium-brown-skinned girl with curly black hair in a high puff and a yellow jacket; Ben, a young light-medium-skinned boy with curly brown hair and a blue jacket; Joe, a friendly adult male guide with short brown hair, glasses and a green jacket. Age-appropriate supervised activities, attentive adults. Exact 5-column by 2-row atlas of TEN equal square complete panels, read left to right then second row. Story: Snowshoeing. Each cell has its own complete scene; do not merge cells. 1) Mia, Ben and Joe arrive at a snowy park trail centre on Saturday wearing warm coats, hats and mittens; 2) Joe helps fasten snowshoes to the children’s boots on packed snow; 3) They practise lifting each snowshoe on the wide marked trail; 4) They compare their broad snowshoe tracks with small fox tracks beside the trail; 5) A low fallen branch blocks part of the wide trail ahead; they stop well before it; 6) Joe points to the open marked side of the same broad trail around the branch; 7) They step slowly around the branch together on the marked trail; 8) They pause by a trail sign to sip a warm drink from cups; 9) Mia notices a pinecone on the snow and Ben looks back at their tracks; 10) They return to the trail centre together, remove snowshoes and smile about their winter walk. All protective clothing must be appropriate and consistent in every activity scene. No decorative text.",
+    "method": "Built-in image_gen tool",
+    "deployment": "snowshoeing/assets/illustrations/scenes.png"
+  },
+  {
+    "slug": "snowshoeing",
+    "kind": "objects",
+    "prompt": "Use case: scientific-educational. Original warm Pixar-style polished 3D animated family-film illustration. Clear large subjects, tactile materials, soft light, no letters, words, numbers, labels, panel borders or watermark. Exact 4-column by 4-row atlas of SIXTEEN equal square cells on an ivory background, each object centred and isolated, whole and clearly identifiable, generous margins. Objects for reading instruction in Snowshoeing. Read left to right then next row: 1) blue winter boot; 2) red wool hat; 3) two broad snowshoe tracks in snow; 4) small mound of white snow; 5) wooden walking stick; 6) one snowshoe stepping forward; 7) tan backpack; 8) small red fox; 9) low brown branch with green needles; 10) single orange snowshoe; 11) red mitten; 12) yellow winter coat; 13) green pine tree with snow; 14) green trail sign with arrow and no text; 15) blue cup; 16) striped red scarf. Only the requested object in each cell, no extra props unless specified, no typography.",
+    "method": "Built-in image_gen tool",
+    "deployment": "snowshoeing/assets/illustrations/objects.png"
+  },
+  {
+    "slug": "snowshoeing",
+    "kind": "compounds",
+    "prompt": "Use case: scientific-educational. Original warm Pixar-style polished 3D animated family-film illustration. Clear large subjects, tactile materials, soft light, no letters, words, numbers, labels, panel borders or watermark. Exact 3-column by 3-row atlas of NINE equal square complete illustrations with ivory backgrounds. One large unambiguous illustration for each compound word. Read left to right then next row: 1) snowshoe; 2) snowman; 3) snowball; 4) snowflake; 5) snowstorm (blowing snow over a tree, no people); 6) snowfall (snowflakes gently falling to the ground); 7) footprint; 8) pinecone; 9) backpack. Do not split an individual compound illustration into two separate objects.",
+    "method": "Built-in image_gen tool",
+    "deployment": "snowshoeing/assets/illustrations/compounds.png"
+  },
+  {
+    "slug": "snowshoeing",
+    "kind": "diagram",
+    "prompt": "Use case: scientific-educational. Original warm Pixar-style polished 3D animated family-film illustration. Clear large subjects, tactile materials, soft light, no letters, words, numbers, labels, panel borders or watermark. One wide landscape 16:9 illustration for a child to label. A snowy trail centre bench with six large separated targets: single orange snowshoe on snow front left, blue winter boot front centre, red hat on bench left, red mitten on bench centre, walking stick leaning right, green arrow trail sign right background. No people, text or labels. Entire scene in frame, each of the six named targets large and unobscured, use the available space. A clean inviting educational 3D scene.",
+    "method": "Built-in image_gen tool",
+    "deployment": "snowshoeing/assets/illustrations/diagram.png"
+  },
+  {
+    "slug": "ice-fishing",
+    "kind": "scenes",
+    "prompt": "Use case: illustration-story. Original warm Pixar-style polished 3D animated family-film illustration. Clear large subjects, tactile materials, soft light, no letters, words, numbers, labels, panel borders or watermark. Consistent cast: Mia, a young medium-brown-skinned girl with curly black hair in a high puff and a yellow jacket; Ben, a young light-medium-skinned boy with curly brown hair and a blue jacket; Joe, a friendly adult male guide with short brown hair, glasses and a green jacket. Age-appropriate supervised activities, attentive adults. Exact 5-column by 2-row atlas of TEN equal square complete panels, read left to right then second row. Story: Ice Fishing. Each cell has its own complete scene; do not merge cells. 1) Mia, Ben and Joe arrive at an organised supervised ice-fishing hut beside a winter lake, Joe an adult guide leads the children along an approved marked access route; 2) Inside the warm bright hut Joe shows the children a short fishing rod and safe prepared fishing hole; 3) Mia and Ben sit on chairs with Joe close by and lower their lines through separate prepared holes; 4) They wait calmly and look down at the water while seated; 5) Ben’s line has a small loose tangled loop beside his rod and he stops pulling; 6) Joe gently loosens the loop while Ben holds the rod still and Mia watches; 7) Ben lowers the smooth line again from his chair with Joe helping; 8) Joe lifts a small fish with a wet net for the children to observe closely; 9) Joe gently returns the fish to the water while the children watch from their chairs; 10) They pack the rod, net and cups into a sled at the supervised hut and talk about patience. All protective clothing must be appropriate and consistent in every activity scene. No decorative text.",
+    "method": "Built-in image_gen tool",
+    "deployment": "ice-fishing/assets/illustrations/scenes.png"
+  },
+  {
+    "slug": "ice-fishing",
+    "kind": "objects",
+    "prompt": "Use case: scientific-educational. Original warm Pixar-style polished 3D animated family-film illustration. Clear large subjects, tactile materials, soft light, no letters, words, numbers, labels, panel borders or watermark. Exact 4-column by 4-row atlas of SIXTEEN equal square cells on an ivory background, each object centred and isolated, whole and clearly identifiable, generous margins. Objects for reading instruction in Ice Fishing. Read left to right then next row: 1) small silver fish; 2) small winter pond seen from the shore; 3) short blue ice fishing rod; 4) round prepared ice fishing hole with dark water and no people; 5) red wool hat; 6) small fishing net; 7) green flag on pole; 8) red equipment sled; 9) blue cup; 10) small yellow fishing hut; 11) blue winter boot; 12) yellow winter coat; 13) smooth coil of fishing line; 14) blue bucket; 15) small wooden chair; 16) red mitten. Only the requested object in each cell, no extra props unless specified, no typography.",
+    "method": "Built-in image_gen tool",
+    "deployment": "ice-fishing/assets/illustrations/objects.png"
+  },
+  {
+    "slug": "ice-fishing",
+    "kind": "compounds",
+    "prompt": "Use case: scientific-educational. Original warm Pixar-style polished 3D animated family-film illustration. Clear large subjects, tactile materials, soft light, no letters, words, numbers, labels, panel borders or watermark. Exact 3-column by 3-row atlas of NINE equal square complete illustrations with ivory backgrounds. One large unambiguous illustration for each compound word. Read left to right then next row: 1) snowflake; 2) icebox; 3) snowmobile; 4) lakeside; 5) sunrise; 6) raincoat; 7) backpack; 8) fishhook; 9) lunchtime (a packed lunch and a clock showing noon, no numerals). Do not split an individual compound illustration into two separate objects.",
+    "method": "Built-in image_gen tool",
+    "deployment": "ice-fishing/assets/illustrations/compounds.png"
+  },
+  {
+    "slug": "ice-fishing",
+    "kind": "diagram",
+    "prompt": "Use case: scientific-educational. Original warm Pixar-style polished 3D animated family-film illustration. Clear large subjects, tactile materials, soft light, no letters, words, numbers, labels, panel borders or watermark. One wide landscape 16:9 illustration for a child to label. Inside a tidy supervised ice-fishing hut, no people. Six separate large targets: short blue fishing rod on rack left, round prepared ice hole lower centre with a low protective rim, net hanging upper right, red equipment sled far left foreground, blue cup on shelf centre right, blue bucket lower right. No text, people or labels. Entire scene in frame, each of the six named targets large and unobscured, use the available space. A clean inviting educational 3D scene.",
+    "method": "Built-in image_gen tool",
+    "deployment": "ice-fishing/assets/illustrations/diagram.png"
+  },
+  {
+    "slug": "street-car",
+    "kind": "scenes",
+    "prompt": "Use case: illustration-story. Original warm Pixar-style polished 3D animated family-film illustration. Clear large subjects, tactile materials, soft light, no letters, words, numbers, labels, panel borders or watermark. Consistent cast: Mia, a young medium-brown-skinned girl with curly black hair in a high puff and a yellow jacket; Ben, a young light-medium-skinned boy with curly brown hair and a blue jacket; Joe, a friendly adult male guide with short brown hair, glasses and a green jacket. Age-appropriate supervised activities, attentive adults. Exact 5-column by 2-row atlas of TEN equal square complete panels, read left to right then second row. Story: Street Car. Each cell has its own complete scene; do not merge cells. 1) Mia, Ben and Joe arrive at a city streetcar stop on a sunny Saturday with a library book and a route map; 2) Joe and the children look at a simple route map beside the streetcar shelter; 3) A red streetcar stops at their platform; the children remain with Joe well away from the edge; 4) Before boarding Joe asks the friendly driver which direction this streetcar travels, while the children wait safely on the platform; 5) The driver points to the correct stop across the street, and Joe shows the children the route on the map; 6) The children cross with Joe at a signal-controlled crosswalk with the walk signal lit, no moving cars near them; 7) They board the correct stationary red streetcar after other passengers have stepped off; 8) The children sit beside Joe inside a bright streetcar, Mia holds a library book and Ben looks at the map; 9) Joe helps Ben press the stop request button as the library comes into view outside the window; 10) The three leave the stopped streetcar together and walk towards the library entrance. All protective clothing must be appropriate and consistent in every activity scene. No decorative text.",
+    "method": "Built-in image_gen tool",
+    "deployment": "street-car/assets/illustrations/scenes.png"
+  },
+  {
+    "slug": "street-car",
+    "kind": "objects",
+    "prompt": "Use case: scientific-educational. Original warm Pixar-style polished 3D animated family-film illustration. Clear large subjects, tactile materials, soft light, no letters, words, numbers, labels, panel borders or watermark. Exact 4-column by 4-row atlas of SIXTEEN equal square cells on an ivory background, each object centred and isolated, whole and clearly identifiable, generous margins. Objects for reading instruction in Street Car. Read left to right then next row: 1) red city streetcar seen from the side with overhead contact pole; 2) short streetcar rail track; 3) red stop sign without words; 4) brass bell; 5) open simple city route map without writing; 6) blue streetcar seat; 7) tan backpack; 8) broad station step; 9) plain red colour swatch; 10) silver streetcar door; 11) silver handrail; 12) plain transit ticket without writing; 13) streetcar window; 14) simple direction sign with an arrow and no words; 15) streetcar wheel; 16) streetcar overhead contact pole. Only the requested object in each cell, no extra props unless specified, no typography.",
+    "method": "Built-in image_gen tool",
+    "deployment": "street-car/assets/illustrations/objects.png"
+  },
+  {
+    "slug": "street-car",
+    "kind": "compounds",
+    "prompt": "Use case: scientific-educational. Original warm Pixar-style polished 3D animated family-film illustration. Clear large subjects, tactile materials, soft light, no letters, words, numbers, labels, panel borders or watermark. Exact 3-column by 3-row atlas of NINE equal square complete illustrations with ivory backgrounds. One large unambiguous illustration for each compound word. Read left to right then next row: 1) streetcar; 2) crosswalk; 3) handrail; 4) doorway; 5) backpack; 6) timetable (a simple transport schedule grid with clock icons, no writing); 7) raincoat; 8) sunlight (sunbeams falling on the ground); 9) sidewalk. Do not split an individual compound illustration into two separate objects.",
+    "method": "Built-in image_gen tool",
+    "deployment": "street-car/assets/illustrations/compounds.png"
+  },
+  {
+    "slug": "street-car",
+    "kind": "diagram",
+    "prompt": "Use case: scientific-educational. Original warm Pixar-style polished 3D animated family-film illustration. Clear large subjects, tactile materials, soft light, no letters, words, numbers, labels, panel borders or watermark. One wide landscape 16:9 illustration for a child to label. A clear cutaway red city streetcar at a stop, no people. Six distinct targets: whole streetcar body at left, rails beneath it, closed side door at right, blue seat visible inside, small brass bell in a separate inset-like shelf at upper right, overhead contact pole extending above the streetcar. No writing, labels or numbers. Entire scene in frame, each of the six named targets large and unobscured, use the available space. A clean inviting educational 3D scene.",
+    "method": "Built-in image_gen tool",
+    "deployment": "street-car/assets/illustrations/diagram.png"
+  },
+  {
+    "slug": "museum",
+    "kind": "scenes",
+    "prompt": "Use case: illustration-story. Original warm Pixar-style polished 3D animated family-film illustration. Clear large subjects, tactile materials, soft light, no letters, words, numbers, labels, panel borders or watermark. Consistent cast: Mia, a young medium-brown-skinned girl with curly black hair in a high puff and a yellow jacket; Ben, a young light-medium-skinned boy with curly brown hair and a blue jacket; Joe, a friendly adult male guide with short brown hair, glasses and a green jacket. Age-appropriate supervised activities, attentive adults. Exact 5-column by 2-row atlas of TEN equal square complete panels, read left to right then second row. Story: Museum. Each cell has its own complete scene; do not merge cells. 1) Mia, Ben and Joe arrive at a welcoming museum entrance on Saturday, children excited about a dinosaur display; 2) They look at a simple museum map with bird and dinosaur icons but no writing; 3) They follow a blue bird pictogram through a museum doorway with Joe; 4) Mia and Ben look at a bird display in the wrong hall and stop beside Joe, a dinosaur hall icon is visible on their map; 5) Joe asks a friendly museum helper in a green vest for directions while the children listen; 6) The helper shows the green dinosaur route on the map and points to green dinosaur footprint floor markers; 7) The children walk with Joe following green dinosaur footprint markers on the museum floor; 8) They enter a spacious dinosaur hall with a large complete dinosaur skeleton safely behind a low barrier; 9) Mia draws the dinosaur tail in a notebook while Ben points out the skull from behind the barrier; 10) They sit with Joe on a bench near the museum exit, looking proudly at their dinosaur drawings. All protective clothing must be appropriate and consistent in every activity scene. No decorative text.",
+    "method": "Built-in image_gen tool",
+    "deployment": "museum/assets/illustrations/scenes.png"
+  },
+  {
+    "slug": "museum",
+    "kind": "objects",
+    "prompt": "Use case: scientific-educational. Original warm Pixar-style polished 3D animated family-film illustration. Clear large subjects, tactile materials, soft light, no letters, words, numbers, labels, panel borders or watermark. Exact 4-column by 4-row atlas of SIXTEEN equal square cells on an ivory background, each object centred and isolated, whole and clearly identifiable, generous margins. Objects for reading instruction in Museum. Read left to right then next row: 1) large pale dinosaur bone; 2) grey rock; 3) simple museum map with dinosaur and bird icons and no writing; 4) curved dinosaur skeleton tail; 5) dinosaur skull displayed on a stand; 6) transparent glass panel; 7) green direction sign with dinosaur pictogram and no words; 8) wooden museum bench; 9) glass museum display case; 10) friendly toy-like green dinosaur model; 11) small colourful museum bird model; 12) open notebook; 13) yellow pencil; 14) museum doorway; 15) green dinosaur footprint floor marker; 16) tan backpack. Only the requested object in each cell, no extra props unless specified, no typography.",
+    "method": "Built-in image_gen tool",
+    "deployment": "museum/assets/illustrations/objects.png"
+  },
+  {
+    "slug": "museum",
+    "kind": "compounds",
+    "prompt": "Use case: scientific-educational. Original warm Pixar-style polished 3D animated family-film illustration. Clear large subjects, tactile materials, soft light, no letters, words, numbers, labels, panel borders or watermark. Exact 3-column by 3-row atlas of NINE equal square complete illustrations with ivory backgrounds. One large unambiguous illustration for each compound word. Read left to right then next row: 1) notebook; 2) backpack; 3) footprint; 4) doorway; 5) daylight (bright daytime light outside a doorway); 6) handrail; 7) sunlight (sunbeams falling on the ground); 8) postcard; 9) guidebook. Do not split an individual compound illustration into two separate objects.",
+    "method": "Built-in image_gen tool",
+    "deployment": "museum/assets/illustrations/compounds.png"
+  },
+  {
+    "slug": "museum",
+    "kind": "diagram",
+    "prompt": "Use case: scientific-educational. Original warm Pixar-style polished 3D animated family-film illustration. Clear large subjects, tactile materials, soft light, no letters, words, numbers, labels, panel borders or watermark. One wide landscape 16:9 illustration for a child to label. An inviting museum dinosaur exhibit, no people. Six separate identifiable targets: large dinosaur skull on the left end of the skeleton, long bony tail at the right, one separate pale bone on a stand front left, a glass display case front centre containing a small rock, green dinosaur pictogram direction sign upper right, wooden bench lower right. No writing, labels or numbers. Entire scene in frame, each of the six named targets large and unobscured, use the available space. A clean inviting educational 3D scene.",
+    "method": "Built-in image_gen tool",
+    "deployment": "museum/assets/illustrations/diagram.png"
+  },
+  {
+    "slug": "apple-farm",
+    "kind": "scenes",
+    "prompt": "Use case: illustration-story. Original warm Pixar-style polished 3D animated family-film illustration. Clear large subjects, tactile materials, soft light, no letters, words, numbers, labels, panel borders or watermark. Consistent cast: Mia, a young medium-brown-skinned girl with curly black hair in a high puff and a yellow jacket; Ben, a young light-medium-skinned boy with curly brown hair and a blue jacket; Joe, a friendly adult male guide with short brown hair, glasses and a green jacket. Age-appropriate supervised activities, attentive adults. Exact 5-column by 2-row atlas of TEN equal square complete panels, read left to right then second row. Story: Apple Farm and Tractor Ride. Each cell has its own complete scene; do not merge cells. 1) Mia, Ben and Joe arrive at a sunny apple farm with a barn and orchard on Saturday, an adult farmer stands by a stationary tractor; 2) The farmer drives a small tractor pulling a passenger trailer; Mia, Ben and Joe are seated securely inside the trailer with side rails; 3) The tractor has stopped at the orchard and Joe helps the children step down only after the farmer has parked; 4) The children gently pick ripe red apples from low branches while Joe watches beside them; 5) Ben sets a split paper bag on the grass and three apples have fallen beside it, everyone is standing still away from the tractor; 6) Joe asks a friendly farm helper for a sturdy wicker basket beside the parked trailer; 7) The children collect their fallen apples gently into the strong basket while Joe helps; 8) Mia and Ben sort the apples by colour into two baskets on a low farm table with Joe; 9) The farmer drives them back slowly with everyone seated in the passenger trailer, baskets secure on the trailer floor; 10) The group stand by the farm barn with their filled basket and smile after the tractor ride. All protective clothing must be appropriate and consistent in every activity scene. No decorative text.",
+    "method": "Built-in image_gen tool",
+    "deployment": "apple-farm/assets/illustrations/scenes.png"
+  },
+  {
+    "slug": "apple-farm",
+    "kind": "objects",
+    "prompt": "Use case: scientific-educational. Original warm Pixar-style polished 3D animated family-film illustration. Clear large subjects, tactile materials, soft light, no letters, words, numbers, labels, panel borders or watermark. Exact 4-column by 4-row atlas of SIXTEEN equal square cells on an ivory background, each object centred and isolated, whole and clearly identifiable, generous margins. Objects for reading instruction in Apple Farm and Tractor Ride. Read left to right then next row: 1) plain red colour swatch; 2) brown paper bag; 3) apple tree with low branches; 4) small tuft of green grass; 5) blue cup; 6) yellow sunhat; 7) broad wooden trailer step; 8) three apples as a group of fruit; 9) wooden fruit box; 10) green farm tractor with large black tires; 11) strong wicker apple basket; 12) single red apple; 13) red farm barn; 14) wooden farm gate; 15) large tractor wheel; 16) passenger farm trailer with benches and side rails. Only the requested object in each cell, no extra props unless specified, no typography.",
+    "method": "Built-in image_gen tool",
+    "deployment": "apple-farm/assets/illustrations/objects.png"
+  },
+  {
+    "slug": "apple-farm",
+    "kind": "compounds",
+    "prompt": "Use case: scientific-educational. Original warm Pixar-style polished 3D animated family-film illustration. Clear large subjects, tactile materials, soft light, no letters, words, numbers, labels, panel borders or watermark. Exact 3-column by 3-row atlas of NINE equal square complete illustrations with ivory backgrounds. One large unambiguous illustration for each compound word. Read left to right then next row: 1) farmyard; 2) applesauce; 3) haystack; 4) sunhat; 5) raincoat; 6) backpack; 7) treetop; 8) sunlight (sunbeams falling on the ground); 9) gatepost. Do not split an individual compound illustration into two separate objects.",
+    "method": "Built-in image_gen tool",
+    "deployment": "apple-farm/assets/illustrations/compounds.png"
+  },
+  {
+    "slug": "apple-farm",
+    "kind": "diagram",
+    "prompt": "Use case: scientific-educational. Original warm Pixar-style polished 3D animated family-film illustration. Clear large subjects, tactile materials, soft light, no letters, words, numbers, labels, panel borders or watermark. One wide landscape 16:9 illustration for a child to label. A stationary green farm tractor attached to a passenger trailer with side rails in a sunny farmyard, no people. Six distinct targets: tractor body at left, trailer at right, large tractor wheel lower left, wicker basket front centre, one red apple clearly separated on the ground next to basket, wooden gate at far right background. No writing, labels or numbers. Entire scene in frame, each of the six named targets large and unobscured, use the available space. A clean inviting educational 3D scene.",
+    "method": "Built-in image_gen tool",
+    "deployment": "apple-farm/assets/illustrations/diagram.png"
+  }
+]

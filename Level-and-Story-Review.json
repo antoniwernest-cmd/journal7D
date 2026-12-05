@@ -1,0 +1,816 @@
+{
+  "date": "2026-12-05",
+  "levelLabelsOnly": true,
+  "reviewAreas": [
+    "word meaning",
+    "sentence structure",
+    "story sequence",
+    "picture support",
+    "text organization",
+    "question and answer evidence"
+  ],
+  "profiles": {
+    "E": "Short, concrete statements with repeated sentence forms and direct picture support. Picture captions describe one visible action.",
+    "F": "The same clear story sequence with extra concrete setting and action details.",
+    "G": "More connected detail, a wider set of familiar words and explicit event sequencing.",
+    "H": "The E–G activity pathway with longer connected passages and increasing independence.",
+    "I": "Connected events and reasons, more descriptive language and questions grounded in the passage.",
+    "L": "Longer sentences and linked actions, with practice in grammar, tense and language relationships.",
+    "M": "Selected explanations of decisions and outcomes, with shorter overall passages and less reliance on picture matching.",
+    "N": "More cause-and-effect detail and reflection, with answers supported by the text.",
+    "P": "Expanded narrative and reasoning, divided into ten shorter reading pages to support sustained reading.",
+    "R": "The expanded narrative in four longer reading pages, requiring more sustained independent reading and integration."
+  },
+  "stories": [
+    {
+      "slug": "white-water-rafting",
+      "title": "White Water Rafting",
+      "problem": "Their raft needs to turn away from a rock.",
+      "solution": "They follow Joe’s call and paddle together.",
+      "levels": {
+        "E": {
+          "label": "Reading level E",
+          "words": 155,
+          "readingPages": 4,
+          "meanSentenceWords": 5.8,
+          "allCoreAnswersSupported": true,
+          "maximumPictureCaptionWords": 4
+        },
+        "F": {
+          "label": "Reading level F",
+          "words": 235,
+          "readingPages": 4,
+          "meanSentenceWords": 6.8,
+          "allCoreAnswersSupported": true
+        },
+        "G": {
+          "label": "Reading level G",
+          "words": 308,
+          "readingPages": 4,
+          "meanSentenceWords": 7.2,
+          "allCoreAnswersSupported": true
+        },
+        "H": {
+          "label": "Reading level H",
+          "words": 390,
+          "readingPages": 4,
+          "meanSentenceWords": 7.7,
+          "allCoreAnswersSupported": true
+        },
+        "I": {
+          "label": "Reading level I",
+          "words": 472,
+          "readingPages": 4,
+          "meanSentenceWords": 8.2,
+          "allCoreAnswersSupported": true
+        },
+        "L": {
+          "label": "Reading level L",
+          "words": 399,
+          "readingPages": 4,
+          "meanSentenceWords": 8,
+          "allCoreAnswersSupported": true
+        },
+        "M": {
+          "label": "Reading level M",
+          "words": 408,
+          "readingPages": 4,
+          "meanSentenceWords": 8,
+          "allCoreAnswersSupported": true
+        },
+        "N": {
+          "label": "Reading level N",
+          "words": 481,
+          "readingPages": 4,
+          "meanSentenceWords": 8.3,
+          "allCoreAnswersSupported": true
+        },
+        "P": {
+          "label": "Reading level P",
+          "words": 563,
+          "readingPages": 10,
+          "meanSentenceWords": 8.6,
+          "allCoreAnswersSupported": true
+        },
+        "R": {
+          "label": "Reading level R",
+          "words": 563,
+          "readingPages": 4,
+          "meanSentenceWords": 8.6,
+          "allCoreAnswersSupported": true
+        }
+      }
+    },
+    {
+      "slug": "outdoor-city-painting",
+      "title": "Outdoor City Painting",
+      "problem": "Mia’s wet blue paint runs down the wall.",
+      "solution": "They let the paint dry, then turn the drip into a stream that joins the river.",
+      "levels": {
+        "E": {
+          "label": "Reading level E",
+          "words": 165,
+          "readingPages": 4,
+          "meanSentenceWords": 6.1,
+          "allCoreAnswersSupported": true,
+          "maximumPictureCaptionWords": 4
+        },
+        "F": {
+          "label": "Reading level F",
+          "words": 250,
+          "readingPages": 4,
+          "meanSentenceWords": 7.2,
+          "allCoreAnswersSupported": true
+        },
+        "G": {
+          "label": "Reading level G",
+          "words": 326,
+          "readingPages": 4,
+          "meanSentenceWords": 7.6,
+          "allCoreAnswersSupported": true
+        },
+        "H": {
+          "label": "Reading level H",
+          "words": 406,
+          "readingPages": 4,
+          "meanSentenceWords": 8.1,
+          "allCoreAnswersSupported": true
+        },
+        "I": {
+          "label": "Reading level I",
+          "words": 485,
+          "readingPages": 4,
+          "meanSentenceWords": 8.4,
+          "allCoreAnswersSupported": true
+        },
+        "L": {
+          "label": "Reading level L",
+          "words": 409,
+          "readingPages": 4,
+          "meanSentenceWords": 8.2,
+          "allCoreAnswersSupported": true
+        },
+        "M": {
+          "label": "Reading level M",
+          "words": 428,
+          "readingPages": 4,
+          "meanSentenceWords": 8.4,
+          "allCoreAnswersSupported": true
+        },
+        "N": {
+          "label": "Reading level N",
+          "words": 503,
+          "readingPages": 4,
+          "meanSentenceWords": 8.4,
+          "allCoreAnswersSupported": true
+        },
+        "P": {
+          "label": "Reading level P",
+          "words": 583,
+          "readingPages": 10,
+          "meanSentenceWords": 8.7,
+          "allCoreAnswersSupported": true
+        },
+        "R": {
+          "label": "Reading level R",
+          "words": 583,
+          "readingPages": 4,
+          "meanSentenceWords": 8.7,
+          "allCoreAnswersSupported": true
+        }
+      }
+    },
+    {
+      "slug": "the-subway-system",
+      "title": "The Subway System",
+      "problem": "They are waiting on the blue line platform but need the red line.",
+      "solution": "They check the line map with Joe and follow the correct signs.",
+      "levels": {
+        "E": {
+          "label": "Reading level E",
+          "words": 169,
+          "readingPages": 4,
+          "meanSentenceWords": 6.5,
+          "allCoreAnswersSupported": true,
+          "maximumPictureCaptionWords": 4
+        },
+        "F": {
+          "label": "Reading level F",
+          "words": 252,
+          "readingPages": 4,
+          "meanSentenceWords": 7.4,
+          "allCoreAnswersSupported": true
+        },
+        "G": {
+          "label": "Reading level G",
+          "words": 338,
+          "readingPages": 4,
+          "meanSentenceWords": 8.1,
+          "allCoreAnswersSupported": true
+        },
+        "H": {
+          "label": "Reading level H",
+          "words": 425,
+          "readingPages": 4,
+          "meanSentenceWords": 8.7,
+          "allCoreAnswersSupported": true
+        },
+        "I": {
+          "label": "Reading level I",
+          "words": 506,
+          "readingPages": 4,
+          "meanSentenceWords": 8.9,
+          "allCoreAnswersSupported": true
+        },
+        "L": {
+          "label": "Reading level L",
+          "words": 420,
+          "readingPages": 4,
+          "meanSentenceWords": 8.6,
+          "allCoreAnswersSupported": true
+        },
+        "M": {
+          "label": "Reading level M",
+          "words": 439,
+          "readingPages": 4,
+          "meanSentenceWords": 9,
+          "allCoreAnswersSupported": true
+        },
+        "N": {
+          "label": "Reading level N",
+          "words": 519,
+          "readingPages": 4,
+          "meanSentenceWords": 9,
+          "allCoreAnswersSupported": true
+        },
+        "P": {
+          "label": "Reading level P",
+          "words": 606,
+          "readingPages": 10,
+          "meanSentenceWords": 9.3,
+          "allCoreAnswersSupported": true
+        },
+        "R": {
+          "label": "Reading level R",
+          "words": 606,
+          "readingPages": 4,
+          "meanSentenceWords": 9.3,
+          "allCoreAnswersSupported": true
+        }
+      }
+    },
+    {
+      "slug": "exploring-caves",
+      "title": "Exploring Caves",
+      "problem": "Ben’s lamp becomes dim.",
+      "solution": "They stop together and Joe replaces the lamp before they continue.",
+      "levels": {
+        "E": {
+          "label": "Reading level E",
+          "words": 159,
+          "readingPages": 4,
+          "meanSentenceWords": 6.1,
+          "allCoreAnswersSupported": true,
+          "maximumPictureCaptionWords": 4
+        },
+        "F": {
+          "label": "Reading level F",
+          "words": 242,
+          "readingPages": 4,
+          "meanSentenceWords": 7.3,
+          "allCoreAnswersSupported": true
+        },
+        "G": {
+          "label": "Reading level G",
+          "words": 320,
+          "readingPages": 4,
+          "meanSentenceWords": 8,
+          "allCoreAnswersSupported": true
+        },
+        "H": {
+          "label": "Reading level H",
+          "words": 405,
+          "readingPages": 4,
+          "meanSentenceWords": 8.3,
+          "allCoreAnswersSupported": true
+        },
+        "I": {
+          "label": "Reading level I",
+          "words": 481,
+          "readingPages": 4,
+          "meanSentenceWords": 8.7,
+          "allCoreAnswersSupported": true
+        },
+        "L": {
+          "label": "Reading level L",
+          "words": 403,
+          "readingPages": 4,
+          "meanSentenceWords": 8.4,
+          "allCoreAnswersSupported": true
+        },
+        "M": {
+          "label": "Reading level M",
+          "words": 434,
+          "readingPages": 4,
+          "meanSentenceWords": 8.7,
+          "allCoreAnswersSupported": true
+        },
+        "N": {
+          "label": "Reading level N",
+          "words": 503,
+          "readingPages": 4,
+          "meanSentenceWords": 9.3,
+          "allCoreAnswersSupported": true
+        },
+        "P": {
+          "label": "Reading level P",
+          "words": 588,
+          "readingPages": 10,
+          "meanSentenceWords": 9.3,
+          "allCoreAnswersSupported": true
+        },
+        "R": {
+          "label": "Reading level R",
+          "words": 588,
+          "readingPages": 4,
+          "meanSentenceWords": 9.3,
+          "allCoreAnswersSupported": true
+        }
+      }
+    },
+    {
+      "slug": "snowshoeing",
+      "title": "Snowshoeing",
+      "problem": "A low branch blocks part of the trail.",
+      "solution": "They stop and Joe leads them around it on the marked trail.",
+      "levels": {
+        "E": {
+          "label": "Reading level E",
+          "words": 160,
+          "readingPages": 4,
+          "meanSentenceWords": 6.7,
+          "allCoreAnswersSupported": true,
+          "maximumPictureCaptionWords": 4
+        },
+        "F": {
+          "label": "Reading level F",
+          "words": 245,
+          "readingPages": 4,
+          "meanSentenceWords": 7.9,
+          "allCoreAnswersSupported": true
+        },
+        "G": {
+          "label": "Reading level G",
+          "words": 325,
+          "readingPages": 4,
+          "meanSentenceWords": 8.3,
+          "allCoreAnswersSupported": true
+        },
+        "H": {
+          "label": "Reading level H",
+          "words": 398,
+          "readingPages": 4,
+          "meanSentenceWords": 8.7,
+          "allCoreAnswersSupported": true
+        },
+        "I": {
+          "label": "Reading level I",
+          "words": 494,
+          "readingPages": 4,
+          "meanSentenceWords": 9.1,
+          "allCoreAnswersSupported": true
+        },
+        "L": {
+          "label": "Reading level L",
+          "words": 414,
+          "readingPages": 4,
+          "meanSentenceWords": 9,
+          "allCoreAnswersSupported": true
+        },
+        "M": {
+          "label": "Reading level M",
+          "words": 411,
+          "readingPages": 4,
+          "meanSentenceWords": 8.9,
+          "allCoreAnswersSupported": true
+        },
+        "N": {
+          "label": "Reading level N",
+          "words": 514,
+          "readingPages": 4,
+          "meanSentenceWords": 9.3,
+          "allCoreAnswersSupported": true
+        },
+        "P": {
+          "label": "Reading level P",
+          "words": 587,
+          "readingPages": 10,
+          "meanSentenceWords": 9.5,
+          "allCoreAnswersSupported": true
+        },
+        "R": {
+          "label": "Reading level R",
+          "words": 587,
+          "readingPages": 4,
+          "meanSentenceWords": 9.5,
+          "allCoreAnswersSupported": true
+        }
+      }
+    },
+    {
+      "slug": "ice-fishing",
+      "title": "Ice Fishing",
+      "problem": "Ben’s fishing line becomes tangled.",
+      "solution": "He stops pulling and Joe helps loosen the loop.",
+      "levels": {
+        "E": {
+          "label": "Reading level E",
+          "words": 164,
+          "readingPages": 4,
+          "meanSentenceWords": 6.1,
+          "allCoreAnswersSupported": true,
+          "maximumPictureCaptionWords": 4
+        },
+        "F": {
+          "label": "Reading level F",
+          "words": 246,
+          "readingPages": 4,
+          "meanSentenceWords": 7.3,
+          "allCoreAnswersSupported": true
+        },
+        "G": {
+          "label": "Reading level G",
+          "words": 312,
+          "readingPages": 4,
+          "meanSentenceWords": 7.6,
+          "allCoreAnswersSupported": true
+        },
+        "H": {
+          "label": "Reading level H",
+          "words": 395,
+          "readingPages": 4,
+          "meanSentenceWords": 8.1,
+          "allCoreAnswersSupported": true
+        },
+        "I": {
+          "label": "Reading level I",
+          "words": 484,
+          "readingPages": 4,
+          "meanSentenceWords": 8.5,
+          "allCoreAnswersSupported": true
+        },
+        "L": {
+          "label": "Reading level L",
+          "words": 418,
+          "readingPages": 4,
+          "meanSentenceWords": 8.4,
+          "allCoreAnswersSupported": true
+        },
+        "M": {
+          "label": "Reading level M",
+          "words": 423,
+          "readingPages": 4,
+          "meanSentenceWords": 8.3,
+          "allCoreAnswersSupported": true
+        },
+        "N": {
+          "label": "Reading level N",
+          "words": 495,
+          "readingPages": 4,
+          "meanSentenceWords": 8.6,
+          "allCoreAnswersSupported": true
+        },
+        "P": {
+          "label": "Reading level P",
+          "words": 578,
+          "readingPages": 10,
+          "meanSentenceWords": 8.8,
+          "allCoreAnswersSupported": true
+        },
+        "R": {
+          "label": "Reading level R",
+          "words": 578,
+          "readingPages": 4,
+          "meanSentenceWords": 8.8,
+          "allCoreAnswersSupported": true
+        }
+      }
+    },
+    {
+      "slug": "street-car",
+      "title": "Street Car",
+      "problem": "The first streetcar goes the wrong way for their trip.",
+      "solution": "They ask the driver, check the map and use the stop across the street.",
+      "levels": {
+        "E": {
+          "label": "Reading level E",
+          "words": 169,
+          "readingPages": 4,
+          "meanSentenceWords": 5.7,
+          "allCoreAnswersSupported": true,
+          "maximumPictureCaptionWords": 5
+        },
+        "F": {
+          "label": "Reading level F",
+          "words": 240,
+          "readingPages": 4,
+          "meanSentenceWords": 6.3,
+          "allCoreAnswersSupported": true
+        },
+        "G": {
+          "label": "Reading level G",
+          "words": 310,
+          "readingPages": 4,
+          "meanSentenceWords": 6.8,
+          "allCoreAnswersSupported": true
+        },
+        "H": {
+          "label": "Reading level H",
+          "words": 393,
+          "readingPages": 4,
+          "meanSentenceWords": 7.4,
+          "allCoreAnswersSupported": true
+        },
+        "I": {
+          "label": "Reading level I",
+          "words": 465,
+          "readingPages": 4,
+          "meanSentenceWords": 7.6,
+          "allCoreAnswersSupported": true
+        },
+        "L": {
+          "label": "Reading level L",
+          "words": 395,
+          "readingPages": 4,
+          "meanSentenceWords": 7.5,
+          "allCoreAnswersSupported": true
+        },
+        "M": {
+          "label": "Reading level M",
+          "words": 402,
+          "readingPages": 4,
+          "meanSentenceWords": 7.9,
+          "allCoreAnswersSupported": true
+        },
+        "N": {
+          "label": "Reading level N",
+          "words": 461,
+          "readingPages": 4,
+          "meanSentenceWords": 7.7,
+          "allCoreAnswersSupported": true
+        },
+        "P": {
+          "label": "Reading level P",
+          "words": 544,
+          "readingPages": 10,
+          "meanSentenceWords": 8.1,
+          "allCoreAnswersSupported": true
+        },
+        "R": {
+          "label": "Reading level R",
+          "words": 544,
+          "readingPages": 4,
+          "meanSentenceWords": 8.1,
+          "allCoreAnswersSupported": true
+        }
+      }
+    },
+    {
+      "slug": "museum",
+      "title": "Museum",
+      "problem": "The children follow a bird sign into the wrong hall.",
+      "solution": "A museum helper shows them the green route to the dinosaur hall.",
+      "levels": {
+        "E": {
+          "label": "Reading level E",
+          "words": 168,
+          "readingPages": 4,
+          "meanSentenceWords": 6.8,
+          "allCoreAnswersSupported": true,
+          "maximumPictureCaptionWords": 5
+        },
+        "F": {
+          "label": "Reading level F",
+          "words": 259,
+          "readingPages": 4,
+          "meanSentenceWords": 7.9,
+          "allCoreAnswersSupported": true
+        },
+        "G": {
+          "label": "Reading level G",
+          "words": 343,
+          "readingPages": 4,
+          "meanSentenceWords": 8.4,
+          "allCoreAnswersSupported": true
+        },
+        "H": {
+          "label": "Reading level H",
+          "words": 421,
+          "readingPages": 4,
+          "meanSentenceWords": 8.8,
+          "allCoreAnswersSupported": true
+        },
+        "I": {
+          "label": "Reading level I",
+          "words": 494,
+          "readingPages": 4,
+          "meanSentenceWords": 9,
+          "allCoreAnswersSupported": true
+        },
+        "L": {
+          "label": "Reading level L",
+          "words": 410,
+          "readingPages": 4,
+          "meanSentenceWords": 8.7,
+          "allCoreAnswersSupported": true
+        },
+        "M": {
+          "label": "Reading level M",
+          "words": 423,
+          "readingPages": 4,
+          "meanSentenceWords": 9,
+          "allCoreAnswersSupported": true
+        },
+        "N": {
+          "label": "Reading level N",
+          "words": 502,
+          "readingPages": 4,
+          "meanSentenceWords": 9.1,
+          "allCoreAnswersSupported": true
+        },
+        "P": {
+          "label": "Reading level P",
+          "words": 580,
+          "readingPages": 10,
+          "meanSentenceWords": 9.4,
+          "allCoreAnswersSupported": true
+        },
+        "R": {
+          "label": "Reading level R",
+          "words": 580,
+          "readingPages": 4,
+          "meanSentenceWords": 9.4,
+          "allCoreAnswersSupported": true
+        }
+      }
+    },
+    {
+      "slug": "apple-farm",
+      "title": "Apple Farm and Tractor Ride",
+      "problem": "Ben’s paper bag splits and the apples fall onto the grass.",
+      "solution": "Joe gets a strong basket and they collect the apples carefully.",
+      "levels": {
+        "E": {
+          "label": "Reading level E",
+          "words": 173,
+          "readingPages": 4,
+          "meanSentenceWords": 7.2,
+          "allCoreAnswersSupported": true,
+          "maximumPictureCaptionWords": 5
+        },
+        "F": {
+          "label": "Reading level F",
+          "words": 249,
+          "readingPages": 4,
+          "meanSentenceWords": 7.8,
+          "allCoreAnswersSupported": true
+        },
+        "G": {
+          "label": "Reading level G",
+          "words": 327,
+          "readingPages": 4,
+          "meanSentenceWords": 8.2,
+          "allCoreAnswersSupported": true
+        },
+        "H": {
+          "label": "Reading level H",
+          "words": 410,
+          "readingPages": 4,
+          "meanSentenceWords": 8.5,
+          "allCoreAnswersSupported": true
+        },
+        "I": {
+          "label": "Reading level I",
+          "words": 486,
+          "readingPages": 4,
+          "meanSentenceWords": 8.7,
+          "allCoreAnswersSupported": true
+        },
+        "L": {
+          "label": "Reading level L",
+          "words": 408,
+          "readingPages": 4,
+          "meanSentenceWords": 8.5,
+          "allCoreAnswersSupported": true
+        },
+        "M": {
+          "label": "Reading level M",
+          "words": 425,
+          "readingPages": 4,
+          "meanSentenceWords": 9,
+          "allCoreAnswersSupported": true
+        },
+        "N": {
+          "label": "Reading level N",
+          "words": 496,
+          "readingPages": 4,
+          "meanSentenceWords": 9,
+          "allCoreAnswersSupported": true
+        },
+        "P": {
+          "label": "Reading level P",
+          "words": 579,
+          "readingPages": 10,
+          "meanSentenceWords": 9.2,
+          "allCoreAnswersSupported": true
+        },
+        "R": {
+          "label": "Reading level R",
+          "words": 579,
+          "readingPages": 4,
+          "meanSentenceWords": 9.2,
+          "allCoreAnswersSupported": true
+        }
+      }
+    },
+    {
+      "slug": "visiting-the-trading-card-show",
+      "title": "Visiting the Trading Card Show",
+      "problem": "Ben cannot see the robot card he just traded for.",
+      "solution": "They check one pocket at a time and find the robot card behind a star card.",
+      "levels": {
+        "E": {
+          "label": "Reading level E",
+          "words": 176,
+          "readingPages": 4,
+          "meanSentenceWords": 6.6,
+          "allCoreAnswersSupported": true,
+          "maximumPictureCaptionWords": 5
+        },
+        "F": {
+          "label": "Reading level F",
+          "words": 260,
+          "readingPages": 4,
+          "meanSentenceWords": 7.5,
+          "allCoreAnswersSupported": true
+        },
+        "G": {
+          "label": "Reading level G",
+          "words": 339,
+          "readingPages": 4,
+          "meanSentenceWords": 8.1,
+          "allCoreAnswersSupported": true
+        },
+        "H": {
+          "label": "Reading level H",
+          "words": 416,
+          "readingPages": 4,
+          "meanSentenceWords": 8.3,
+          "allCoreAnswersSupported": true
+        },
+        "I": {
+          "label": "Reading level I",
+          "words": 500,
+          "readingPages": 4,
+          "meanSentenceWords": 8.6,
+          "allCoreAnswersSupported": true
+        },
+        "L": {
+          "label": "Reading level L",
+          "words": 421,
+          "readingPages": 4,
+          "meanSentenceWords": 8.3,
+          "allCoreAnswersSupported": true
+        },
+        "M": {
+          "label": "Reading level M",
+          "words": 442,
+          "readingPages": 4,
+          "meanSentenceWords": 8.7,
+          "allCoreAnswersSupported": true
+        },
+        "N": {
+          "label": "Reading level N",
+          "words": 528,
+          "readingPages": 4,
+          "meanSentenceWords": 9.1,
+          "allCoreAnswersSupported": true
+        },
+        "P": {
+          "label": "Reading level P",
+          "words": 605,
+          "readingPages": 10,
+          "meanSentenceWords": 9.2,
+          "allCoreAnswersSupported": true
+        },
+        "R": {
+          "label": "Reading level R",
+          "words": 605,
+          "readingPages": 4,
+          "meanSentenceWords": 9.2,
+          "allCoreAnswersSupported": true
+        }
+      }
+    }
+  ]
+}

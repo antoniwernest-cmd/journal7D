@@ -1,0 +1,47 @@
+{
+  "method": "Built-in image generation",
+  "reference": "Consistent Mia, Ben and Joe cast artwork",
+  "covers": [
+    {
+      "story": "White Water Rafting",
+      "file": "white-water-rafting/assets/illustrations/title-cover-v1.png"
+    },
+    {
+      "story": "Outdoor City Painting",
+      "file": "outdoor-city-painting/assets/illustrations/title-cover-v1.png"
+    },
+    {
+      "story": "The Subway System",
+      "file": "the-subway-system/assets/illustrations/title-cover-v1.png"
+    },
+    {
+      "story": "Exploring Caves",
+      "file": "exploring-caves/assets/illustrations/title-cover-v1.png"
+    },
+    {
+      "story": "Snowshoeing",
+      "file": "snowshoeing/assets/illustrations/title-cover-v1.png"
+    },
+    {
+      "story": "Ice Fishing",
+      "file": "ice-fishing/assets/illustrations/title-cover-v1.png"
+    },
+    {
+      "story": "Street Car",
+      "file": "street-car/assets/illustrations/title-cover-v1.png"
+    },
+    {
+      "story": "Museum",
+      "file": "museum/assets/illustrations/title-cover-v1.png"
+    },
+    {
+      "story": "Apple Farm and Tractor Ride",
+      "file": "apple-farm/assets/illustrations/title-cover-v1.png"
+    },
+    {
+      "story": "Visiting the Trading Card Show",
+      "file": "visiting-the-trading-card-show/assets/illustrations/title-cover-v1.png"
+    }
+  ],
+  "prompts": "Story-Title-Prompts.json"
+}

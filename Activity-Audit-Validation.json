@@ -1,0 +1,449 @@
+{
+  "date": "2026-12-05",
+  "stories": 10,
+  "levels": [
+    "E",
+    "F",
+    "G",
+    "H",
+    "I",
+    "L",
+    "M",
+    "N",
+    "P",
+    "R"
+  ],
+  "gameCardStory": {
+    "slug": "visiting-the-trading-card-show",
+    "theme": "Original robot, dragon, wizard and knight game characters",
+    "textAndQuestions": "The robot card is hidden behind a star card; the children check one pocket at a time.",
+    "newArtworkAssets": 6,
+    "gameArtworkRevisions": 5,
+    "dragonVocabularyUsesDragonPicture": true
+  },
+  "covers": {
+    "versions": 100,
+    "viewportChecks": 400,
+    "largeIllustrations": true,
+    "oneStartButton": true,
+    "resumeDoesNotRestartCover": true
+  },
+  "progression": {
+    "versions": 100,
+    "readingSaveClicks": 3730,
+    "finalDiagrams": 100,
+    "fixturesUsedBeforeRealLockHandlers": true,
+    "nativeGameStudentRoute": {
+      "slug": "visiting-the-trading-card-show",
+      "level": "E",
+      "pages": 4,
+      "activities": 33,
+      "history": [
+        {
+          "chapter": 0,
+          "group": "characters",
+          "saveAutomaticallyContinues": true,
+          "pictureAnytime": true
+        },
+        {
+          "chapter": 0,
+          "group": "glossary",
+          "saveAutomaticallyContinues": true,
+          "pictureAnytime": true
+        },
+        {
+          "chapter": 0,
+          "group": "contentWords",
+          "saveAutomaticallyContinues": true,
+          "pictureAnytime": true
+        },
+        {
+          "chapter": 0,
+          "group": "wordParts",
+          "saveAutomaticallyContinues": true,
+          "pictureAnytime": true
+        },
+        {
+          "chapter": 0,
+          "group": "compoundWords",
+          "saveAutomaticallyContinues": true,
+          "pictureAnytime": true
+        },
+        {
+          "chapter": 0,
+          "group": "listenSentences",
+          "saveAutomaticallyContinues": true,
+          "pictureAnytime": true
+        },
+        {
+          "chapter": 0,
+          "group": "readSentences",
+          "saveAutomaticallyContinues": true,
+          "pictureAnytime": true
+        },
+        {
+          "chapter": 0,
+          "group": "listenFill",
+          "saveAutomaticallyContinues": true,
+          "pictureAnytime": true
+        },
+        {
+          "chapter": 0,
+          "group": "listenFillNext",
+          "saveAutomaticallyContinues": true,
+          "pictureAnytime": true
+        },
+        {
+          "chapter": 0,
+          "group": "scenes",
+          "saveAutomaticallyContinues": true,
+          "pictureAnytime": true
+        },
+        {
+          "chapter": 0,
+          "group": "spelling",
+          "saveAutomaticallyContinues": true,
+          "pictureAnytime": true
+        },
+        {
+          "chapter": 0,
+          "group": "questions",
+          "saveAutomaticallyContinues": true,
+          "pictureAnytime": true
+        },
+        {
+          "chapter": 0,
+          "group": "language",
+          "saveAutomaticallyContinues": true,
+          "pictureAnytime": true
+        },
+        {
+          "chapter": 0,
+          "group": "pictures",
+          "saveAutomaticallyContinues": true,
+          "pictureAnytime": true
+        },
+        {
+          "chapter": 0,
+          "group": "descriptions",
+          "saveAutomaticallyContinues": true,
+          "pictureAnytime": true
+        },
+        {
+          "chapter": 0,
+          "group": "why",
+          "saveAutomaticallyContinues": true,
+          "pictureAnytime": true
+        },
+        {
+          "chapter": 1,
+          "group": "questions",
+          "saveAutomaticallyContinues": true,
+          "pictureAnytime": true
+        },
+        {
+          "chapter": 1,
+          "group": "language",
+          "saveAutomaticallyContinues": true,
+          "pictureAnytime": true
+        },
+        {
+          "chapter": 1,
+          "group": "pictures",
+          "saveAutomaticallyContinues": true,
+          "pictureAnytime": true
+        },
+        {
+          "chapter": 1,
+          "group": "descriptions",
+          "saveAutomaticallyContinues": true,
+          "pictureAnytime": true
+        },
+        {
+          "chapter": 1,
+          "group": "why",
+          "saveAutomaticallyContinues": true,
+          "pictureAnytime": true
+        },
+        {
+          "chapter": 1,
+          "group": "spelling",
+          "saveAutomaticallyContinues": true,
+          "pictureAnytime": true
+        },
+        {
+          "chapter": 2,
+          "group": "questions",
+          "saveAutomaticallyContinues": true,
+          "pictureAnytime": true
+        },
+        {
+          "chapter": 2,
+          "group": "language",
+          "saveAutomaticallyContinues": true,
+          "pictureAnytime": true
+        },
+        {
+          "chapter": 2,
+          "group": "pictures",
+          "saveAutomaticallyContinues": true,
+          "pictureAnytime": true
+        },
+        {
+          "chapter": 2,
+          "group": "descriptions",
+          "saveAutomaticallyContinues": true,
+          "pictureAnytime": true
+        },
+        {
+          "chapter": 2,
+          "group": "why",
+          "saveAutomaticallyContinues": true,
+          "pictureAnytime": true
+        },
+        {
+          "chapter": 3,
+          "group": "questions",
+          "saveAutomaticallyContinues": true,
+          "pictureAnytime": true
+        },
+        {
+          "chapter": 3,
+          "group": "language",
+          "saveAutomaticallyContinues": true,
+          "pictureAnytime": true
+        },
+        {
+          "chapter": 3,
+          "group": "pictures",
+          "saveAutomaticallyContinues": true,
+          "pictureAnytime": true
+        },
+        {
+          "chapter": 3,
+          "group": "descriptions",
+          "saveAutomaticallyContinues": true,
+          "pictureAnytime": true
+        },
+        {
+          "chapter": 3,
+          "group": "why",
+          "saveAutomaticallyContinues": true,
+          "pictureAnytime": true
+        },
+        {
+          "chapter": 3,
+          "group": "review",
+          "saveAutomaticallyContinues": true,
+          "pictureAnytime": true
+        }
+      ],
+      "diagram": 6
+    },
+    "completedReturnAndResumeChecks": [
+      {
+        "slug": "white-water-rafting",
+        "doneHasVisibleReturn": true,
+        "menuSelectsSameStory": true,
+        "completedWorkRetained": true
+      },
+      {
+        "slug": "outdoor-city-painting",
+        "doneHasVisibleReturn": true,
+        "menuSelectsSameStory": true,
+        "completedWorkRetained": true
+      },
+      {
+        "slug": "the-subway-system",
+        "doneHasVisibleReturn": true,
+        "menuSelectsSameStory": true,
+        "completedWorkRetained": true
+      },
+      {
+        "slug": "exploring-caves",
+        "doneHasVisibleReturn": true,
+        "menuSelectsSameStory": true,
+        "completedWorkRetained": true
+      },
+      {
+        "slug": "snowshoeing",
+        "doneHasVisibleReturn": true,
+        "menuSelectsSameStory": true,
+        "completedWorkRetained": true
+      },
+      {
+        "slug": "ice-fishing",
+        "doneHasVisibleReturn": true,
+        "menuSelectsSameStory": true,
+        "completedWorkRetained": true
+      },
+      {
+        "slug": "street-car",
+        "doneHasVisibleReturn": true,
+        "menuSelectsSameStory": true,
+        "completedWorkRetained": true
+      },
+      {
+        "slug": "museum",
+        "doneHasVisibleReturn": true,
+        "menuSelectsSameStory": true,
+        "completedWorkRetained": true
+      },
+      {
+        "slug": "apple-farm",
+        "doneHasVisibleReturn": true,
+        "menuSelectsSameStory": true,
+        "completedWorkRetained": true
+      },
+      {
+        "slug": "visiting-the-trading-card-show",
+        "doneHasVisibleReturn": true,
+        "menuSelectsSameStory": true,
+        "completedWorkRetained": true
+      }
+    ]
+  },
+  "layout": {
+    "clozeChecks": 400,
+    "clozesPerPage": 6,
+    "draggablesPerPage": 7,
+    "pictureClueForEveryGap": true,
+    "additionalReadingChecks": 936,
+    "newStoryChecks": 916,
+    "diagramChecks": 100,
+    "poolsAtTopAndBottom": 360,
+    "distinctEndingColour": true,
+    "nativeTouchChecks": 4,
+    "oneScreen": true
+  },
+  "preservedWork": {
+    "migrationCases": 9,
+    "originalPassagesAndTeacherWordMarksRetained": true,
+    "completedRecordsRetained": true,
+    "optionalClozeAudioIsNotACompletionGate": true
+  },
+  "reports": {
+    "masterBooks": [
+      {
+        "slug": "white-water-rafting",
+        "levels": 10,
+        "pages": 371,
+        "questions": 1616,
+        "contentsEntries": 66,
+        "everyStoryParagraphAndQuestionVerified": true
+      },
+      {
+        "slug": "outdoor-city-painting",
+        "levels": 10,
+        "pages": 371,
+        "questions": 1607,
+        "contentsEntries": 66,
+        "everyStoryParagraphAndQuestionVerified": true
+      },
+      {
+        "slug": "the-subway-system",
+        "levels": 10,
+        "pages": 370,
+        "questions": 1608,
+        "contentsEntries": 66,
+        "everyStoryParagraphAndQuestionVerified": true
+      },
+      {
+        "slug": "exploring-caves",
+        "levels": 10,
+        "pages": 370,
+        "questions": 1606,
+        "contentsEntries": 66,
+        "everyStoryParagraphAndQuestionVerified": true
+      },
+      {
+        "slug": "snowshoeing",
+        "levels": 10,
+        "pages": 371,
+        "questions": 1612,
+        "contentsEntries": 66,
+        "everyStoryParagraphAndQuestionVerified": true
+      },
+      {
+        "slug": "ice-fishing",
+        "levels": 10,
+        "pages": 372,
+        "questions": 1618,
+        "contentsEntries": 66,
+        "everyStoryParagraphAndQuestionVerified": true
+      },
+      {
+        "slug": "street-car",
+        "levels": 10,
+        "pages": 372,
+        "questions": 1623,
+        "contentsEntries": 66,
+        "everyStoryParagraphAndQuestionVerified": true
+      },
+      {
+        "slug": "apple-farm",
+        "levels": 10,
+        "pages": 371,
+        "questions": 1614,
+        "contentsEntries": 66,
+        "everyStoryParagraphAndQuestionVerified": true
+      },
+      {
+        "slug": "museum",
+        "levels": 10,
+        "pages": 370,
+        "questions": 1611,
+        "contentsEntries": 66,
+        "everyStoryParagraphAndQuestionVerified": true
+      },
+      {
+        "slug": "visiting-the-trading-card-show",
+        "levels": 10,
+        "pages": 371,
+        "questions": 1612,
+        "contentsEntries": 66,
+        "everyStoryParagraphAndQuestionVerified": true
+      }
+    ],
+    "questionCount": 16127,
+    "vocabularyStories": 10,
+    "vocabularyWordsEach": 20,
+    "vocabularyCombinedPages": 52,
+    "studentPagesPerBeforeOrAfterPacket": 20,
+    "matchingBeforeAndAfter": true,
+    "teacherKeys": true,
+    "linkedContents": true,
+    "detailedSnapshotChecks": [
+      {
+        "pdf": "tmp/six-reading-dec4/coherence-current-E.pdf",
+        "pages": 35,
+        "allOriginalText": true,
+        "everyQuestionAndKey": true,
+        "wordMarksRecorded": true,
+        "retainedEarlierAnswers": false,
+        "captureDidNotChangeWork": true
+      },
+      {
+        "pdf": "tmp/six-reading-dec4/coherence-earlier-G.pdf",
+        "pages": 65,
+        "allOriginalText": true,
+        "everyQuestionAndKey": true,
+        "wordMarksRecorded": true,
+        "retainedEarlierAnswers": true,
+        "captureDidNotChangeWork": true
+      }
+    ]
+  },
+  "coherence": {
+    "versions": 100,
+    "evidencedReadingQuestions": 4087,
+    "exactRestoredClozeGaps": 1600,
+    "letterLevelLabelsOnly": true
+  },
+  "assets": {
+    "requiredOfflineRecordings": 820,
+    "compiledReferencesChecked": 8350,
+    "menuLibraryAndResumeChecks": 50
+  },
+  "errors": []
+}

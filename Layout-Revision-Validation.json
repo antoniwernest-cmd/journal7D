@@ -1,0 +1,2940 @@
+{
+  "date": "2026-12-04",
+  "scope": "All nine stories and all ten levels; spelling and simplified review in E/F/G/H/I.",
+  "sentenceLayouts": {
+    "checks": 4140,
+    "readingPages": 414,
+    "versions": 90,
+    "viewports": [
+      [
+        1733,
+        933
+      ],
+      [
+        1366,
+        768
+      ],
+      [
+        1366,
+        600
+      ],
+      [
+        1024,
+        768
+      ],
+      [
+        768,
+        1024
+      ]
+    ],
+    "emptyAndLongestSelectedOptions": true,
+    "allSentenceRowsVisible": true,
+    "singleLineSentences": true,
+    "controlsFitSelectedText": true,
+    "noPageOrPanelScrolling": true,
+    "minimumRenderedFont": 10
+  },
+  "spelling": {
+    "levels": [
+      "E",
+      "F",
+      "G",
+      "H",
+      "I"
+    ],
+    "layouts": 3600,
+    "allCurrentWordsAndBothChapters": true,
+    "noOverlaps": true
+  },
+  "review": {
+    "layouts": 360,
+    "numberedWhoWhatWhereWhyWhenLabelsRemoved": true,
+    "allSentencesAndAnswerButtonsRetained": true,
+    "optionalQuestionOnlyHeadphonesRetained": true
+  },
+  "diagrams": {
+    "layouts": 900,
+    "versions": 90,
+    "enlargedArtwork": true,
+    "pointerFromEachPadToCorrectObject": true,
+    "noOverlappingPads": true,
+    "wordBankAndExitControlsVisible": true
+  },
+  "studentControls": {
+    "checks": 315,
+    "validCompletedPrerequisiteFixtures": true,
+    "liveAnswerAndSaveControls": true,
+    "mouseDraggingAndRedragging": true,
+    "keyboard": true,
+    "answersRetainedAfterReload": true,
+    "oneSaveAdvancesOrFinishes": true,
+    "details": [
+      {
+        "slug": "white-water-rafting",
+        "level": "E",
+        "activity": "sentences",
+        "retainedAfterReload": true,
+        "oneSaveAdvances": true
+      },
+      {
+        "slug": "white-water-rafting",
+        "level": "E",
+        "chapter": 0,
+        "activity": "spelling",
+        "words": 3,
+        "mouseDragAndRedrag": true,
+        "keyboard": true,
+        "retainedAfterReload": true,
+        "oneSaveAdvances": true
+      },
+      {
+        "slug": "white-water-rafting",
+        "level": "E",
+        "chapter": 1,
+        "activity": "spelling",
+        "words": 3,
+        "mouseDragAndRedrag": true,
+        "keyboard": true,
+        "retainedAfterReload": true,
+        "oneSaveAdvances": true
+      },
+      {
+        "slug": "white-water-rafting",
+        "level": "E",
+        "activity": "review",
+        "labelsRemoved": true,
+        "oneSaveAdvancesToDiagram": true
+      },
+      {
+        "slug": "white-water-rafting",
+        "level": "E",
+        "activity": "diagram",
+        "correctPointers": 6,
+        "mouseDrag": true,
+        "keyboard": true,
+        "retainedAfterReload": true,
+        "oneSaveFinishes": true
+      },
+      {
+        "slug": "white-water-rafting",
+        "level": "F",
+        "activity": "sentences",
+        "retainedAfterReload": true,
+        "oneSaveAdvances": true
+      },
+      {
+        "slug": "white-water-rafting",
+        "level": "F",
+        "chapter": 0,
+        "activity": "spelling",
+        "words": 3,
+        "mouseDragAndRedrag": true,
+        "keyboard": true,
+        "retainedAfterReload": true,
+        "oneSaveAdvances": true
+      },
+      {
+        "slug": "white-water-rafting",
+        "level": "F",
+        "chapter": 1,
+        "activity": "spelling",
+        "words": 3,
+        "mouseDragAndRedrag": true,
+        "keyboard": true,
+        "retainedAfterReload": true,
+        "oneSaveAdvances": true
+      },
+      {
+        "slug": "white-water-rafting",
+        "level": "F",
+        "activity": "review",
+        "labelsRemoved": true,
+        "oneSaveAdvancesToDiagram": true
+      },
+      {
+        "slug": "white-water-rafting",
+        "level": "F",
+        "activity": "diagram",
+        "correctPointers": 6,
+        "mouseDrag": true,
+        "keyboard": true,
+        "retainedAfterReload": true,
+        "oneSaveFinishes": true
+      },
+      {
+        "slug": "white-water-rafting",
+        "level": "G",
+        "activity": "sentences",
+        "retainedAfterReload": true,
+        "oneSaveAdvances": true
+      },
+      {
+        "slug": "white-water-rafting",
+        "level": "G",
+        "chapter": 0,
+        "activity": "spelling",
+        "words": 3,
+        "mouseDragAndRedrag": true,
+        "keyboard": true,
+        "retainedAfterReload": true,
+        "oneSaveAdvances": true
+      },
+      {
+        "slug": "white-water-rafting",
+        "level": "G",
+        "chapter": 1,
+        "activity": "spelling",
+        "words": 3,
+        "mouseDragAndRedrag": true,
+        "keyboard": true,
+        "retainedAfterReload": true,
+        "oneSaveAdvances": true
+      },
+      {
+        "slug": "white-water-rafting",
+        "level": "G",
+        "activity": "review",
+        "labelsRemoved": true,
+        "oneSaveAdvancesToDiagram": true
+      },
+      {
+        "slug": "white-water-rafting",
+        "level": "G",
+        "activity": "diagram",
+        "correctPointers": 6,
+        "mouseDrag": true,
+        "keyboard": true,
+        "retainedAfterReload": true,
+        "oneSaveFinishes": true
+      },
+      {
+        "slug": "white-water-rafting",
+        "level": "H",
+        "activity": "sentences",
+        "retainedAfterReload": true,
+        "oneSaveAdvances": true
+      },
+      {
+        "slug": "white-water-rafting",
+        "level": "H",
+        "chapter": 0,
+        "activity": "spelling",
+        "words": 8,
+        "mouseDragAndRedrag": true,
+        "keyboard": true,
+        "retainedAfterReload": true,
+        "oneSaveAdvances": true
+      },
+      {
+        "slug": "white-water-rafting",
+        "level": "H",
+        "chapter": 1,
+        "activity": "spelling",
+        "words": 8,
+        "mouseDragAndRedrag": true,
+        "keyboard": true,
+        "retainedAfterReload": true,
+        "oneSaveAdvances": true
+      },
+      {
+        "slug": "white-water-rafting",
+        "level": "H",
+        "activity": "review",
+        "labelsRemoved": true,
+        "oneSaveAdvancesToDiagram": true
+      },
+      {
+        "slug": "white-water-rafting",
+        "level": "H",
+        "activity": "diagram",
+        "correctPointers": 6,
+        "mouseDrag": true,
+        "keyboard": true,
+        "retainedAfterReload": true,
+        "oneSaveFinishes": true
+      },
+      {
+        "slug": "white-water-rafting",
+        "level": "I",
+        "activity": "sentences",
+        "retainedAfterReload": true,
+        "oneSaveAdvances": true
+      },
+      {
+        "slug": "white-water-rafting",
+        "level": "I",
+        "chapter": 0,
+        "activity": "spelling",
+        "words": 8,
+        "mouseDragAndRedrag": true,
+        "keyboard": true,
+        "retainedAfterReload": true,
+        "oneSaveAdvances": true
+      },
+      {
+        "slug": "white-water-rafting",
+        "level": "I",
+        "chapter": 1,
+        "activity": "spelling",
+        "words": 8,
+        "mouseDragAndRedrag": true,
+        "keyboard": true,
+        "retainedAfterReload": true,
+        "oneSaveAdvances": true
+      },
+      {
+        "slug": "white-water-rafting",
+        "level": "I",
+        "activity": "review",
+        "labelsRemoved": true,
+        "oneSaveAdvancesToDiagram": true
+      },
+      {
+        "slug": "white-water-rafting",
+        "level": "I",
+        "activity": "diagram",
+        "correctPointers": 6,
+        "mouseDrag": true,
+        "keyboard": true,
+        "retainedAfterReload": true,
+        "oneSaveFinishes": true
+      },
+      {
+        "slug": "white-water-rafting",
+        "level": "L",
+        "activity": "sentences",
+        "retainedAfterReload": true,
+        "oneSaveAdvances": true
+      },
+      {
+        "slug": "white-water-rafting",
+        "level": "L",
+        "activity": "diagram",
+        "correctPointers": 6,
+        "mouseDrag": true,
+        "keyboard": true,
+        "retainedAfterReload": true,
+        "oneSaveFinishes": true
+      },
+      {
+        "slug": "white-water-rafting",
+        "level": "M",
+        "activity": "sentences",
+        "retainedAfterReload": true,
+        "oneSaveAdvances": true
+      },
+      {
+        "slug": "white-water-rafting",
+        "level": "M",
+        "activity": "diagram",
+        "correctPointers": 6,
+        "mouseDrag": true,
+        "keyboard": true,
+        "retainedAfterReload": true,
+        "oneSaveFinishes": true
+      },
+      {
+        "slug": "white-water-rafting",
+        "level": "N",
+        "activity": "sentences",
+        "retainedAfterReload": true,
+        "oneSaveAdvances": true
+      },
+      {
+        "slug": "white-water-rafting",
+        "level": "N",
+        "activity": "diagram",
+        "correctPointers": 6,
+        "mouseDrag": true,
+        "keyboard": true,
+        "retainedAfterReload": true,
+        "oneSaveFinishes": true
+      },
+      {
+        "slug": "white-water-rafting",
+        "level": "P",
+        "activity": "sentences",
+        "retainedAfterReload": true,
+        "oneSaveAdvances": true
+      },
+      {
+        "slug": "white-water-rafting",
+        "level": "P",
+        "activity": "diagram",
+        "correctPointers": 6,
+        "mouseDrag": true,
+        "keyboard": true,
+        "retainedAfterReload": true,
+        "oneSaveFinishes": true
+      },
+      {
+        "slug": "white-water-rafting",
+        "level": "R",
+        "activity": "sentences",
+        "retainedAfterReload": true,
+        "oneSaveAdvances": true
+      },
+      {
+        "slug": "white-water-rafting",
+        "level": "R",
+        "activity": "diagram",
+        "correctPointers": 6,
+        "mouseDrag": true,
+        "keyboard": true,
+        "retainedAfterReload": true,
+        "oneSaveFinishes": true
+      },
+      {
+        "slug": "outdoor-city-painting",
+        "level": "E",
+        "activity": "sentences",
+        "retainedAfterReload": true,
+        "oneSaveAdvances": true
+      },
+      {
+        "slug": "outdoor-city-painting",
+        "level": "E",
+        "chapter": 0,
+        "activity": "spelling",
+        "words": 3,
+        "mouseDragAndRedrag": true,
+        "keyboard": true,
+        "retainedAfterReload": true,
+        "oneSaveAdvances": true
+      },
+      {
+        "slug": "outdoor-city-painting",
+        "level": "E",
+        "chapter": 1,
+        "activity": "spelling",
+        "words": 3,
+        "mouseDragAndRedrag": true,
+        "keyboard": true,
+        "retainedAfterReload": true,
+        "oneSaveAdvances": true
+      },
+      {
+        "slug": "outdoor-city-painting",
+        "level": "E",
+        "activity": "review",
+        "labelsRemoved": true,
+        "oneSaveAdvancesToDiagram": true
+      },
+      {
+        "slug": "outdoor-city-painting",
+        "level": "E",
+        "activity": "diagram",
+        "correctPointers": 6,
+        "mouseDrag": true,
+        "keyboard": true,
+        "retainedAfterReload": true,
+        "oneSaveFinishes": true
+      },
+      {
+        "slug": "outdoor-city-painting",
+        "level": "F",
+        "activity": "sentences",
+        "retainedAfterReload": true,
+        "oneSaveAdvances": true
+      },
+      {
+        "slug": "outdoor-city-painting",
+        "level": "F",
+        "chapter": 0,
+        "activity": "spelling",
+        "words": 3,
+        "mouseDragAndRedrag": true,
+        "keyboard": true,
+        "retainedAfterReload": true,
+        "oneSaveAdvances": true
+      },
+      {
+        "slug": "outdoor-city-painting",
+        "level": "F",
+        "chapter": 1,
+        "activity": "spelling",
+        "words": 3,
+        "mouseDragAndRedrag": true,
+        "keyboard": true,
+        "retainedAfterReload": true,
+        "oneSaveAdvances": true
+      },
+      {
+        "slug": "outdoor-city-painting",
+        "level": "F",
+        "activity": "review",
+        "labelsRemoved": true,
+        "oneSaveAdvancesToDiagram": true
+      },
+      {
+        "slug": "outdoor-city-painting",
+        "level": "F",
+        "activity": "diagram",
+        "correctPointers": 6,
+        "mouseDrag": true,
+        "keyboard": true,
+        "retainedAfterReload": true,
+        "oneSaveFinishes": true
+      },
+      {
+        "slug": "outdoor-city-painting",
+        "level": "G",
+        "activity": "sentences",
+        "retainedAfterReload": true,
+        "oneSaveAdvances": true
+      },
+      {
+        "slug": "outdoor-city-painting",
+        "level": "G",
+        "chapter": 0,
+        "activity": "spelling",
+        "words": 3,
+        "mouseDragAndRedrag": true,
+        "keyboard": true,
+        "retainedAfterReload": true,
+        "oneSaveAdvances": true
+      },
+      {
+        "slug": "outdoor-city-painting",
+        "level": "G",
+        "chapter": 1,
+        "activity": "spelling",
+        "words": 3,
+        "mouseDragAndRedrag": true,
+        "keyboard": true,
+        "retainedAfterReload": true,
+        "oneSaveAdvances": true
+      },
+      {
+        "slug": "outdoor-city-painting",
+        "level": "G",
+        "activity": "review",
+        "labelsRemoved": true,
+        "oneSaveAdvancesToDiagram": true
+      },
+      {
+        "slug": "outdoor-city-painting",
+        "level": "G",
+        "activity": "diagram",
+        "correctPointers": 6,
+        "mouseDrag": true,
+        "keyboard": true,
+        "retainedAfterReload": true,
+        "oneSaveFinishes": true
+      },
+      {
+        "slug": "outdoor-city-painting",
+        "level": "H",
+        "activity": "sentences",
+        "retainedAfterReload": true,
+        "oneSaveAdvances": true
+      },
+      {
+        "slug": "outdoor-city-painting",
+        "level": "H",
+        "chapter": 0,
+        "activity": "spelling",
+        "words": 8,
+        "mouseDragAndRedrag": true,
+        "keyboard": true,
+        "retainedAfterReload": true,
+        "oneSaveAdvances": true
+      },
+      {
+        "slug": "outdoor-city-painting",
+        "level": "H",
+        "chapter": 1,
+        "activity": "spelling",
+        "words": 8,
+        "mouseDragAndRedrag": true,
+        "keyboard": true,
+        "retainedAfterReload": true,
+        "oneSaveAdvances": true
+      },
+      {
+        "slug": "outdoor-city-painting",
+        "level": "H",
+        "activity": "review",
+        "labelsRemoved": true,
+        "oneSaveAdvancesToDiagram": true
+      },
+      {
+        "slug": "outdoor-city-painting",
+        "level": "H",
+        "activity": "diagram",
+        "correctPointers": 6,
+        "mouseDrag": true,
+        "keyboard": true,
+        "retainedAfterReload": true,
+        "oneSaveFinishes": true
+      },
+      {
+        "slug": "outdoor-city-painting",
+        "level": "I",
+        "activity": "sentences",
+        "retainedAfterReload": true,
+        "oneSaveAdvances": true
+      },
+      {
+        "slug": "outdoor-city-painting",
+        "level": "I",
+        "chapter": 0,
+        "activity": "spelling",
+        "words": 8,
+        "mouseDragAndRedrag": true,
+        "keyboard": true,
+        "retainedAfterReload": true,
+        "oneSaveAdvances": true
+      },
+      {
+        "slug": "outdoor-city-painting",
+        "level": "I",
+        "chapter": 1,
+        "activity": "spelling",
+        "words": 8,
+        "mouseDragAndRedrag": true,
+        "keyboard": true,
+        "retainedAfterReload": true,
+        "oneSaveAdvances": true
+      },
+      {
+        "slug": "outdoor-city-painting",
+        "level": "I",
+        "activity": "review",
+        "labelsRemoved": true,
+        "oneSaveAdvancesToDiagram": true
+      },
+      {
+        "slug": "outdoor-city-painting",
+        "level": "I",
+        "activity": "diagram",
+        "correctPointers": 6,
+        "mouseDrag": true,
+        "keyboard": true,
+        "retainedAfterReload": true,
+        "oneSaveFinishes": true
+      },
+      {
+        "slug": "outdoor-city-painting",
+        "level": "L",
+        "activity": "sentences",
+        "retainedAfterReload": true,
+        "oneSaveAdvances": true
+      },
+      {
+        "slug": "outdoor-city-painting",
+        "level": "L",
+        "activity": "diagram",
+        "correctPointers": 6,
+        "mouseDrag": true,
+        "keyboard": true,
+        "retainedAfterReload": true,
+        "oneSaveFinishes": true
+      },
+      {
+        "slug": "outdoor-city-painting",
+        "level": "M",
+        "activity": "sentences",
+        "retainedAfterReload": true,
+        "oneSaveAdvances": true
+      },
+      {
+        "slug": "outdoor-city-painting",
+        "level": "M",
+        "activity": "diagram",
+        "correctPointers": 6,
+        "mouseDrag": true,
+        "keyboard": true,
+        "retainedAfterReload": true,
+        "oneSaveFinishes": true
+      },
+      {
+        "slug": "outdoor-city-painting",
+        "level": "N",
+        "activity": "sentences",
+        "retainedAfterReload": true,
+        "oneSaveAdvances": true
+      },
+      {
+        "slug": "outdoor-city-painting",
+        "level": "N",
+        "activity": "diagram",
+        "correctPointers": 6,
+        "mouseDrag": true,
+        "keyboard": true,
+        "retainedAfterReload": true,
+        "oneSaveFinishes": true
+      },
+      {
+        "slug": "outdoor-city-painting",
+        "level": "P",
+        "activity": "sentences",
+        "retainedAfterReload": true,
+        "oneSaveAdvances": true
+      },
+      {
+        "slug": "outdoor-city-painting",
+        "level": "P",
+        "activity": "diagram",
+        "correctPointers": 6,
+        "mouseDrag": true,
+        "keyboard": true,
+        "retainedAfterReload": true,
+        "oneSaveFinishes": true
+      },
+      {
+        "slug": "outdoor-city-painting",
+        "level": "R",
+        "activity": "sentences",
+        "retainedAfterReload": true,
+        "oneSaveAdvances": true
+      },
+      {
+        "slug": "outdoor-city-painting",
+        "level": "R",
+        "activity": "diagram",
+        "correctPointers": 6,
+        "mouseDrag": true,
+        "keyboard": true,
+        "retainedAfterReload": true,
+        "oneSaveFinishes": true
+      },
+      {
+        "slug": "the-subway-system",
+        "level": "E",
+        "activity": "sentences",
+        "retainedAfterReload": true,
+        "oneSaveAdvances": true
+      },
+      {
+        "slug": "the-subway-system",
+        "level": "E",
+        "chapter": 0,
+        "activity": "spelling",
+        "words": 3,
+        "mouseDragAndRedrag": true,
+        "keyboard": true,
+        "retainedAfterReload": true,
+        "oneSaveAdvances": true
+      },
+      {
+        "slug": "the-subway-system",
+        "level": "E",
+        "chapter": 1,
+        "activity": "spelling",
+        "words": 3,
+        "mouseDragAndRedrag": true,
+        "keyboard": true,
+        "retainedAfterReload": true,
+        "oneSaveAdvances": true
+      },
+      {
+        "slug": "the-subway-system",
+        "level": "E",
+        "activity": "review",
+        "labelsRemoved": true,
+        "oneSaveAdvancesToDiagram": true
+      },
+      {
+        "slug": "the-subway-system",
+        "level": "E",
+        "activity": "diagram",
+        "correctPointers": 6,
+        "mouseDrag": true,
+        "keyboard": true,
+        "retainedAfterReload": true,
+        "oneSaveFinishes": true
+      },
+      {
+        "slug": "the-subway-system",
+        "level": "F",
+        "activity": "sentences",
+        "retainedAfterReload": true,
+        "oneSaveAdvances": true
+      },
+      {
+        "slug": "the-subway-system",
+        "level": "F",
+        "chapter": 0,
+        "activity": "spelling",
+        "words": 3,
+        "mouseDragAndRedrag": true,
+        "keyboard": true,
+        "retainedAfterReload": true,
+        "oneSaveAdvances": true
+      },
+      {
+        "slug": "the-subway-system",
+        "level": "F",
+        "chapter": 1,
+        "activity": "spelling",
+        "words": 3,
+        "mouseDragAndRedrag": true,
+        "keyboard": true,
+        "retainedAfterReload": true,
+        "oneSaveAdvances": true
+      },
+      {
+        "slug": "the-subway-system",
+        "level": "F",
+        "activity": "review",
+        "labelsRemoved": true,
+        "oneSaveAdvancesToDiagram": true
+      },
+      {
+        "slug": "the-subway-system",
+        "level": "F",
+        "activity": "diagram",
+        "correctPointers": 6,
+        "mouseDrag": true,
+        "keyboard": true,
+        "retainedAfterReload": true,
+        "oneSaveFinishes": true
+      },
+      {
+        "slug": "the-subway-system",
+        "level": "G",
+        "activity": "sentences",
+        "retainedAfterReload": true,
+        "oneSaveAdvances": true
+      },
+      {
+        "slug": "the-subway-system",
+        "level": "G",
+        "chapter": 0,
+        "activity": "spelling",
+        "words": 3,
+        "mouseDragAndRedrag": true,
+        "keyboard": true,
+        "retainedAfterReload": true,
+        "oneSaveAdvances": true
+      },
+      {
+        "slug": "the-subway-system",
+        "level": "G",
+        "chapter": 1,
+        "activity": "spelling",
+        "words": 3,
+        "mouseDragAndRedrag": true,
+        "keyboard": true,
+        "retainedAfterReload": true,
+        "oneSaveAdvances": true
+      },
+      {
+        "slug": "the-subway-system",
+        "level": "G",
+        "activity": "review",
+        "labelsRemoved": true,
+        "oneSaveAdvancesToDiagram": true
+      },
+      {
+        "slug": "the-subway-system",
+        "level": "G",
+        "activity": "diagram",
+        "correctPointers": 6,
+        "mouseDrag": true,
+        "keyboard": true,
+        "retainedAfterReload": true,
+        "oneSaveFinishes": true
+      },
+      {
+        "slug": "the-subway-system",
+        "level": "H",
+        "activity": "sentences",
+        "retainedAfterReload": true,
+        "oneSaveAdvances": true
+      },
+      {
+        "slug": "the-subway-system",
+        "level": "H",
+        "chapter": 0,
+        "activity": "spelling",
+        "words": 8,
+        "mouseDragAndRedrag": true,
+        "keyboard": true,
+        "retainedAfterReload": true,
+        "oneSaveAdvances": true
+      },
+      {
+        "slug": "the-subway-system",
+        "level": "H",
+        "chapter": 1,
+        "activity": "spelling",
+        "words": 8,
+        "mouseDragAndRedrag": true,
+        "keyboard": true,
+        "retainedAfterReload": true,
+        "oneSaveAdvances": true
+      },
+      {
+        "slug": "the-subway-system",
+        "level": "H",
+        "activity": "review",
+        "labelsRemoved": true,
+        "oneSaveAdvancesToDiagram": true
+      },
+      {
+        "slug": "the-subway-system",
+        "level": "H",
+        "activity": "diagram",
+        "correctPointers": 6,
+        "mouseDrag": true,
+        "keyboard": true,
+        "retainedAfterReload": true,
+        "oneSaveFinishes": true
+      },
+      {
+        "slug": "the-subway-system",
+        "level": "I",
+        "activity": "sentences",
+        "retainedAfterReload": true,
+        "oneSaveAdvances": true
+      },
+      {
+        "slug": "the-subway-system",
+        "level": "I",
+        "chapter": 0,
+        "activity": "spelling",
+        "words": 8,
+        "mouseDragAndRedrag": true,
+        "keyboard": true,
+        "retainedAfterReload": true,
+        "oneSaveAdvances": true
+      },
+      {
+        "slug": "the-subway-system",
+        "level": "I",
+        "chapter": 1,
+        "activity": "spelling",
+        "words": 8,
+        "mouseDragAndRedrag": true,
+        "keyboard": true,
+        "retainedAfterReload": true,
+        "oneSaveAdvances": true
+      },
+      {
+        "slug": "the-subway-system",
+        "level": "I",
+        "activity": "review",
+        "labelsRemoved": true,
+        "oneSaveAdvancesToDiagram": true
+      },
+      {
+        "slug": "the-subway-system",
+        "level": "I",
+        "activity": "diagram",
+        "correctPointers": 6,
+        "mouseDrag": true,
+        "keyboard": true,
+        "retainedAfterReload": true,
+        "oneSaveFinishes": true
+      },
+      {
+        "slug": "the-subway-system",
+        "level": "L",
+        "activity": "sentences",
+        "retainedAfterReload": true,
+        "oneSaveAdvances": true
+      },
+      {
+        "slug": "the-subway-system",
+        "level": "L",
+        "activity": "diagram",
+        "correctPointers": 6,
+        "mouseDrag": true,
+        "keyboard": true,
+        "retainedAfterReload": true,
+        "oneSaveFinishes": true
+      },
+      {
+        "slug": "the-subway-system",
+        "level": "M",
+        "activity": "sentences",
+        "retainedAfterReload": true,
+        "oneSaveAdvances": true
+      },
+      {
+        "slug": "the-subway-system",
+        "level": "M",
+        "activity": "diagram",
+        "correctPointers": 6,
+        "mouseDrag": true,
+        "keyboard": true,
+        "retainedAfterReload": true,
+        "oneSaveFinishes": true
+      },
+      {
+        "slug": "the-subway-system",
+        "level": "N",
+        "activity": "sentences",
+        "retainedAfterReload": true,
+        "oneSaveAdvances": true
+      },
+      {
+        "slug": "the-subway-system",
+        "level": "N",
+        "activity": "diagram",
+        "correctPointers": 6,
+        "mouseDrag": true,
+        "keyboard": true,
+        "retainedAfterReload": true,
+        "oneSaveFinishes": true
+      },
+      {
+        "slug": "the-subway-system",
+        "level": "P",
+        "activity": "sentences",
+        "retainedAfterReload": true,
+        "oneSaveAdvances": true
+      },
+      {
+        "slug": "the-subway-system",
+        "level": "P",
+        "activity": "diagram",
+        "correctPointers": 6,
+        "mouseDrag": true,
+        "keyboard": true,
+        "retainedAfterReload": true,
+        "oneSaveFinishes": true
+      },
+      {
+        "slug": "the-subway-system",
+        "level": "R",
+        "activity": "sentences",
+        "retainedAfterReload": true,
+        "oneSaveAdvances": true
+      },
+      {
+        "slug": "the-subway-system",
+        "level": "R",
+        "activity": "diagram",
+        "correctPointers": 6,
+        "mouseDrag": true,
+        "keyboard": true,
+        "retainedAfterReload": true,
+        "oneSaveFinishes": true
+      },
+      {
+        "slug": "exploring-caves",
+        "level": "E",
+        "activity": "sentences",
+        "retainedAfterReload": true,
+        "oneSaveAdvances": true
+      },
+      {
+        "slug": "exploring-caves",
+        "level": "E",
+        "chapter": 0,
+        "activity": "spelling",
+        "words": 3,
+        "mouseDragAndRedrag": true,
+        "keyboard": true,
+        "retainedAfterReload": true,
+        "oneSaveAdvances": true
+      },
+      {
+        "slug": "exploring-caves",
+        "level": "E",
+        "chapter": 1,
+        "activity": "spelling",
+        "words": 3,
+        "mouseDragAndRedrag": true,
+        "keyboard": true,
+        "retainedAfterReload": true,
+        "oneSaveAdvances": true
+      },
+      {
+        "slug": "exploring-caves",
+        "level": "E",
+        "activity": "review",
+        "labelsRemoved": true,
+        "oneSaveAdvancesToDiagram": true
+      },
+      {
+        "slug": "exploring-caves",
+        "level": "E",
+        "activity": "diagram",
+        "correctPointers": 6,
+        "mouseDrag": true,
+        "keyboard": true,
+        "retainedAfterReload": true,
+        "oneSaveFinishes": true
+      },
+      {
+        "slug": "exploring-caves",
+        "level": "F",
+        "activity": "sentences",
+        "retainedAfterReload": true,
+        "oneSaveAdvances": true
+      },
+      {
+        "slug": "exploring-caves",
+        "level": "F",
+        "chapter": 0,
+        "activity": "spelling",
+        "words": 3,
+        "mouseDragAndRedrag": true,
+        "keyboard": true,
+        "retainedAfterReload": true,
+        "oneSaveAdvances": true
+      },
+      {
+        "slug": "exploring-caves",
+        "level": "F",
+        "chapter": 1,
+        "activity": "spelling",
+        "words": 3,
+        "mouseDragAndRedrag": true,
+        "keyboard": true,
+        "retainedAfterReload": true,
+        "oneSaveAdvances": true
+      },
+      {
+        "slug": "exploring-caves",
+        "level": "F",
+        "activity": "review",
+        "labelsRemoved": true,
+        "oneSaveAdvancesToDiagram": true
+      },
+      {
+        "slug": "exploring-caves",
+        "level": "F",
+        "activity": "diagram",
+        "correctPointers": 6,
+        "mouseDrag": true,
+        "keyboard": true,
+        "retainedAfterReload": true,
+        "oneSaveFinishes": true
+      },
+      {
+        "slug": "exploring-caves",
+        "level": "G",
+        "activity": "sentences",
+        "retainedAfterReload": true,
+        "oneSaveAdvances": true
+      },
+      {
+        "slug": "exploring-caves",
+        "level": "G",
+        "chapter": 0,
+        "activity": "spelling",
+        "words": 3,
+        "mouseDragAndRedrag": true,
+        "keyboard": true,
+        "retainedAfterReload": true,
+        "oneSaveAdvances": true
+      },
+      {
+        "slug": "exploring-caves",
+        "level": "G",
+        "chapter": 1,
+        "activity": "spelling",
+        "words": 3,
+        "mouseDragAndRedrag": true,
+        "keyboard": true,
+        "retainedAfterReload": true,
+        "oneSaveAdvances": true
+      },
+      {
+        "slug": "exploring-caves",
+        "level": "G",
+        "activity": "review",
+        "labelsRemoved": true,
+        "oneSaveAdvancesToDiagram": true
+      },
+      {
+        "slug": "exploring-caves",
+        "level": "G",
+        "activity": "diagram",
+        "correctPointers": 6,
+        "mouseDrag": true,
+        "keyboard": true,
+        "retainedAfterReload": true,
+        "oneSaveFinishes": true
+      },
+      {
+        "slug": "exploring-caves",
+        "level": "H",
+        "activity": "sentences",
+        "retainedAfterReload": true,
+        "oneSaveAdvances": true
+      },
+      {
+        "slug": "exploring-caves",
+        "level": "H",
+        "chapter": 0,
+        "activity": "spelling",
+        "words": 8,
+        "mouseDragAndRedrag": true,
+        "keyboard": true,
+        "retainedAfterReload": true,
+        "oneSaveAdvances": true
+      },
+      {
+        "slug": "exploring-caves",
+        "level": "H",
+        "chapter": 1,
+        "activity": "spelling",
+        "words": 8,
+        "mouseDragAndRedrag": true,
+        "keyboard": true,
+        "retainedAfterReload": true,
+        "oneSaveAdvances": true
+      },
+      {
+        "slug": "exploring-caves",
+        "level": "H",
+        "activity": "review",
+        "labelsRemoved": true,
+        "oneSaveAdvancesToDiagram": true
+      },
+      {
+        "slug": "exploring-caves",
+        "level": "H",
+        "activity": "diagram",
+        "correctPointers": 6,
+        "mouseDrag": true,
+        "keyboard": true,
+        "retainedAfterReload": true,
+        "oneSaveFinishes": true
+      },
+      {
+        "slug": "exploring-caves",
+        "level": "I",
+        "activity": "sentences",
+        "retainedAfterReload": true,
+        "oneSaveAdvances": true
+      },
+      {
+        "slug": "exploring-caves",
+        "level": "I",
+        "chapter": 0,
+        "activity": "spelling",
+        "words": 8,
+        "mouseDragAndRedrag": true,
+        "keyboard": true,
+        "retainedAfterReload": true,
+        "oneSaveAdvances": true
+      },
+      {
+        "slug": "exploring-caves",
+        "level": "I",
+        "chapter": 1,
+        "activity": "spelling",
+        "words": 8,
+        "mouseDragAndRedrag": true,
+        "keyboard": true,
+        "retainedAfterReload": true,
+        "oneSaveAdvances": true
+      },
+      {
+        "slug": "exploring-caves",
+        "level": "I",
+        "activity": "review",
+        "labelsRemoved": true,
+        "oneSaveAdvancesToDiagram": true
+      },
+      {
+        "slug": "exploring-caves",
+        "level": "I",
+        "activity": "diagram",
+        "correctPointers": 6,
+        "mouseDrag": true,
+        "keyboard": true,
+        "retainedAfterReload": true,
+        "oneSaveFinishes": true
+      },
+      {
+        "slug": "exploring-caves",
+        "level": "L",
+        "activity": "sentences",
+        "retainedAfterReload": true,
+        "oneSaveAdvances": true
+      },
+      {
+        "slug": "exploring-caves",
+        "level": "L",
+        "activity": "diagram",
+        "correctPointers": 6,
+        "mouseDrag": true,
+        "keyboard": true,
+        "retainedAfterReload": true,
+        "oneSaveFinishes": true
+      },
+      {
+        "slug": "exploring-caves",
+        "level": "M",
+        "activity": "sentences",
+        "retainedAfterReload": true,
+        "oneSaveAdvances": true
+      },
+      {
+        "slug": "exploring-caves",
+        "level": "M",
+        "activity": "diagram",
+        "correctPointers": 6,
+        "mouseDrag": true,
+        "keyboard": true,
+        "retainedAfterReload": true,
+        "oneSaveFinishes": true
+      },
+      {
+        "slug": "exploring-caves",
+        "level": "N",
+        "activity": "sentences",
+        "retainedAfterReload": true,
+        "oneSaveAdvances": true
+      },
+      {
+        "slug": "exploring-caves",
+        "level": "N",
+        "activity": "diagram",
+        "correctPointers": 6,
+        "mouseDrag": true,
+        "keyboard": true,
+        "retainedAfterReload": true,
+        "oneSaveFinishes": true
+      },
+      {
+        "slug": "exploring-caves",
+        "level": "P",
+        "activity": "sentences",
+        "retainedAfterReload": true,
+        "oneSaveAdvances": true
+      },
+      {
+        "slug": "exploring-caves",
+        "level": "P",
+        "activity": "diagram",
+        "correctPointers": 6,
+        "mouseDrag": true,
+        "keyboard": true,
+        "retainedAfterReload": true,
+        "oneSaveFinishes": true
+      },
+      {
+        "slug": "exploring-caves",
+        "level": "R",
+        "activity": "sentences",
+        "retainedAfterReload": true,
+        "oneSaveAdvances": true
+      },
+      {
+        "slug": "exploring-caves",
+        "level": "R",
+        "activity": "diagram",
+        "correctPointers": 6,
+        "mouseDrag": true,
+        "keyboard": true,
+        "retainedAfterReload": true,
+        "oneSaveFinishes": true
+      },
+      {
+        "slug": "snowshoeing",
+        "level": "E",
+        "activity": "sentences",
+        "retainedAfterReload": true,
+        "oneSaveAdvances": true
+      },
+      {
+        "slug": "snowshoeing",
+        "level": "E",
+        "chapter": 0,
+        "activity": "spelling",
+        "words": 3,
+        "mouseDragAndRedrag": true,
+        "keyboard": true,
+        "retainedAfterReload": true,
+        "oneSaveAdvances": true
+      },
+      {
+        "slug": "snowshoeing",
+        "level": "E",
+        "chapter": 1,
+        "activity": "spelling",
+        "words": 3,
+        "mouseDragAndRedrag": true,
+        "keyboard": true,
+        "retainedAfterReload": true,
+        "oneSaveAdvances": true
+      },
+      {
+        "slug": "snowshoeing",
+        "level": "E",
+        "activity": "review",
+        "labelsRemoved": true,
+        "oneSaveAdvancesToDiagram": true
+      },
+      {
+        "slug": "snowshoeing",
+        "level": "E",
+        "activity": "diagram",
+        "correctPointers": 6,
+        "mouseDrag": true,
+        "keyboard": true,
+        "retainedAfterReload": true,
+        "oneSaveFinishes": true
+      },
+      {
+        "slug": "snowshoeing",
+        "level": "F",
+        "activity": "sentences",
+        "retainedAfterReload": true,
+        "oneSaveAdvances": true
+      },
+      {
+        "slug": "snowshoeing",
+        "level": "F",
+        "chapter": 0,
+        "activity": "spelling",
+        "words": 3,
+        "mouseDragAndRedrag": true,
+        "keyboard": true,
+        "retainedAfterReload": true,
+        "oneSaveAdvances": true
+      },
+      {
+        "slug": "snowshoeing",
+        "level": "F",
+        "chapter": 1,
+        "activity": "spelling",
+        "words": 3,
+        "mouseDragAndRedrag": true,
+        "keyboard": true,
+        "retainedAfterReload": true,
+        "oneSaveAdvances": true
+      },
+      {
+        "slug": "snowshoeing",
+        "level": "F",
+        "activity": "review",
+        "labelsRemoved": true,
+        "oneSaveAdvancesToDiagram": true
+      },
+      {
+        "slug": "snowshoeing",
+        "level": "F",
+        "activity": "diagram",
+        "correctPointers": 6,
+        "mouseDrag": true,
+        "keyboard": true,
+        "retainedAfterReload": true,
+        "oneSaveFinishes": true
+      },
+      {
+        "slug": "snowshoeing",
+        "level": "G",
+        "activity": "sentences",
+        "retainedAfterReload": true,
+        "oneSaveAdvances": true
+      },
+      {
+        "slug": "snowshoeing",
+        "level": "G",
+        "chapter": 0,
+        "activity": "spelling",
+        "words": 3,
+        "mouseDragAndRedrag": true,
+        "keyboard": true,
+        "retainedAfterReload": true,
+        "oneSaveAdvances": true
+      },
+      {
+        "slug": "snowshoeing",
+        "level": "G",
+        "chapter": 1,
+        "activity": "spelling",
+        "words": 3,
+        "mouseDragAndRedrag": true,
+        "keyboard": true,
+        "retainedAfterReload": true,
+        "oneSaveAdvances": true
+      },
+      {
+        "slug": "snowshoeing",
+        "level": "G",
+        "activity": "review",
+        "labelsRemoved": true,
+        "oneSaveAdvancesToDiagram": true
+      },
+      {
+        "slug": "snowshoeing",
+        "level": "G",
+        "activity": "diagram",
+        "correctPointers": 6,
+        "mouseDrag": true,
+        "keyboard": true,
+        "retainedAfterReload": true,
+        "oneSaveFinishes": true
+      },
+      {
+        "slug": "snowshoeing",
+        "level": "H",
+        "activity": "sentences",
+        "retainedAfterReload": true,
+        "oneSaveAdvances": true
+      },
+      {
+        "slug": "snowshoeing",
+        "level": "H",
+        "chapter": 0,
+        "activity": "spelling",
+        "words": 8,
+        "mouseDragAndRedrag": true,
+        "keyboard": true,
+        "retainedAfterReload": true,
+        "oneSaveAdvances": true
+      },
+      {
+        "slug": "snowshoeing",
+        "level": "H",
+        "chapter": 1,
+        "activity": "spelling",
+        "words": 8,
+        "mouseDragAndRedrag": true,
+        "keyboard": true,
+        "retainedAfterReload": true,
+        "oneSaveAdvances": true
+      },
+      {
+        "slug": "snowshoeing",
+        "level": "H",
+        "activity": "review",
+        "labelsRemoved": true,
+        "oneSaveAdvancesToDiagram": true
+      },
+      {
+        "slug": "snowshoeing",
+        "level": "H",
+        "activity": "diagram",
+        "correctPointers": 6,
+        "mouseDrag": true,
+        "keyboard": true,
+        "retainedAfterReload": true,
+        "oneSaveFinishes": true
+      },
+      {
+        "slug": "snowshoeing",
+        "level": "I",
+        "activity": "sentences",
+        "retainedAfterReload": true,
+        "oneSaveAdvances": true
+      },
+      {
+        "slug": "snowshoeing",
+        "level": "I",
+        "chapter": 0,
+        "activity": "spelling",
+        "words": 8,
+        "mouseDragAndRedrag": true,
+        "keyboard": true,
+        "retainedAfterReload": true,
+        "oneSaveAdvances": true
+      },
+      {
+        "slug": "snowshoeing",
+        "level": "I",
+        "chapter": 1,
+        "activity": "spelling",
+        "words": 8,
+        "mouseDragAndRedrag": true,
+        "keyboard": true,
+        "retainedAfterReload": true,
+        "oneSaveAdvances": true
+      },
+      {
+        "slug": "snowshoeing",
+        "level": "I",
+        "activity": "review",
+        "labelsRemoved": true,
+        "oneSaveAdvancesToDiagram": true
+      },
+      {
+        "slug": "snowshoeing",
+        "level": "I",
+        "activity": "diagram",
+        "correctPointers": 6,
+        "mouseDrag": true,
+        "keyboard": true,
+        "retainedAfterReload": true,
+        "oneSaveFinishes": true
+      },
+      {
+        "slug": "snowshoeing",
+        "level": "L",
+        "activity": "sentences",
+        "retainedAfterReload": true,
+        "oneSaveAdvances": true
+      },
+      {
+        "slug": "snowshoeing",
+        "level": "L",
+        "activity": "diagram",
+        "correctPointers": 6,
+        "mouseDrag": true,
+        "keyboard": true,
+        "retainedAfterReload": true,
+        "oneSaveFinishes": true
+      },
+      {
+        "slug": "snowshoeing",
+        "level": "M",
+        "activity": "sentences",
+        "retainedAfterReload": true,
+        "oneSaveAdvances": true
+      },
+      {
+        "slug": "snowshoeing",
+        "level": "M",
+        "activity": "diagram",
+        "correctPointers": 6,
+        "mouseDrag": true,
+        "keyboard": true,
+        "retainedAfterReload": true,
+        "oneSaveFinishes": true
+      },
+      {
+        "slug": "snowshoeing",
+        "level": "N",
+        "activity": "sentences",
+        "retainedAfterReload": true,
+        "oneSaveAdvances": true
+      },
+      {
+        "slug": "snowshoeing",
+        "level": "N",
+        "activity": "diagram",
+        "correctPointers": 6,
+        "mouseDrag": true,
+        "keyboard": true,
+        "retainedAfterReload": true,
+        "oneSaveFinishes": true
+      },
+      {
+        "slug": "snowshoeing",
+        "level": "P",
+        "activity": "sentences",
+        "retainedAfterReload": true,
+        "oneSaveAdvances": true
+      },
+      {
+        "slug": "snowshoeing",
+        "level": "P",
+        "activity": "diagram",
+        "correctPointers": 6,
+        "mouseDrag": true,
+        "keyboard": true,
+        "retainedAfterReload": true,
+        "oneSaveFinishes": true
+      },
+      {
+        "slug": "snowshoeing",
+        "level": "R",
+        "activity": "sentences",
+        "retainedAfterReload": true,
+        "oneSaveAdvances": true
+      },
+      {
+        "slug": "snowshoeing",
+        "level": "R",
+        "activity": "diagram",
+        "correctPointers": 6,
+        "mouseDrag": true,
+        "keyboard": true,
+        "retainedAfterReload": true,
+        "oneSaveFinishes": true
+      },
+      {
+        "slug": "ice-fishing",
+        "level": "E",
+        "activity": "sentences",
+        "retainedAfterReload": true,
+        "oneSaveAdvances": true
+      },
+      {
+        "slug": "ice-fishing",
+        "level": "E",
+        "chapter": 0,
+        "activity": "spelling",
+        "words": 3,
+        "mouseDragAndRedrag": true,
+        "keyboard": true,
+        "retainedAfterReload": true,
+        "oneSaveAdvances": true
+      },
+      {
+        "slug": "ice-fishing",
+        "level": "E",
+        "chapter": 1,
+        "activity": "spelling",
+        "words": 3,
+        "mouseDragAndRedrag": true,
+        "keyboard": true,
+        "retainedAfterReload": true,
+        "oneSaveAdvances": true
+      },
+      {
+        "slug": "ice-fishing",
+        "level": "E",
+        "activity": "review",
+        "labelsRemoved": true,
+        "oneSaveAdvancesToDiagram": true
+      },
+      {
+        "slug": "ice-fishing",
+        "level": "E",
+        "activity": "diagram",
+        "correctPointers": 6,
+        "mouseDrag": true,
+        "keyboard": true,
+        "retainedAfterReload": true,
+        "oneSaveFinishes": true
+      },
+      {
+        "slug": "ice-fishing",
+        "level": "F",
+        "activity": "sentences",
+        "retainedAfterReload": true,
+        "oneSaveAdvances": true
+      },
+      {
+        "slug": "ice-fishing",
+        "level": "F",
+        "chapter": 0,
+        "activity": "spelling",
+        "words": 3,
+        "mouseDragAndRedrag": true,
+        "keyboard": true,
+        "retainedAfterReload": true,
+        "oneSaveAdvances": true
+      },
+      {
+        "slug": "ice-fishing",
+        "level": "F",
+        "chapter": 1,
+        "activity": "spelling",
+        "words": 3,
+        "mouseDragAndRedrag": true,
+        "keyboard": true,
+        "retainedAfterReload": true,
+        "oneSaveAdvances": true
+      },
+      {
+        "slug": "ice-fishing",
+        "level": "F",
+        "activity": "review",
+        "labelsRemoved": true,
+        "oneSaveAdvancesToDiagram": true
+      },
+      {
+        "slug": "ice-fishing",
+        "level": "F",
+        "activity": "diagram",
+        "correctPointers": 6,
+        "mouseDrag": true,
+        "keyboard": true,
+        "retainedAfterReload": true,
+        "oneSaveFinishes": true
+      },
+      {
+        "slug": "ice-fishing",
+        "level": "G",
+        "activity": "sentences",
+        "retainedAfterReload": true,
+        "oneSaveAdvances": true
+      },
+      {
+        "slug": "ice-fishing",
+        "level": "G",
+        "chapter": 0,
+        "activity": "spelling",
+        "words": 3,
+        "mouseDragAndRedrag": true,
+        "keyboard": true,
+        "retainedAfterReload": true,
+        "oneSaveAdvances": true
+      },
+      {
+        "slug": "ice-fishing",
+        "level": "G",
+        "chapter": 1,
+        "activity": "spelling",
+        "words": 3,
+        "mouseDragAndRedrag": true,
+        "keyboard": true,
+        "retainedAfterReload": true,
+        "oneSaveAdvances": true
+      },
+      {
+        "slug": "ice-fishing",
+        "level": "G",
+        "activity": "review",
+        "labelsRemoved": true,
+        "oneSaveAdvancesToDiagram": true
+      },
+      {
+        "slug": "ice-fishing",
+        "level": "G",
+        "activity": "diagram",
+        "correctPointers": 6,
+        "mouseDrag": true,
+        "keyboard": true,
+        "retainedAfterReload": true,
+        "oneSaveFinishes": true
+      },
+      {
+        "slug": "ice-fishing",
+        "level": "H",
+        "activity": "sentences",
+        "retainedAfterReload": true,
+        "oneSaveAdvances": true
+      },
+      {
+        "slug": "ice-fishing",
+        "level": "H",
+        "chapter": 0,
+        "activity": "spelling",
+        "words": 8,
+        "mouseDragAndRedrag": true,
+        "keyboard": true,
+        "retainedAfterReload": true,
+        "oneSaveAdvances": true
+      },
+      {
+        "slug": "ice-fishing",
+        "level": "H",
+        "chapter": 1,
+        "activity": "spelling",
+        "words": 8,
+        "mouseDragAndRedrag": true,
+        "keyboard": true,
+        "retainedAfterReload": true,
+        "oneSaveAdvances": true
+      },
+      {
+        "slug": "ice-fishing",
+        "level": "H",
+        "activity": "review",
+        "labelsRemoved": true,
+        "oneSaveAdvancesToDiagram": true
+      },
+      {
+        "slug": "ice-fishing",
+        "level": "H",
+        "activity": "diagram",
+        "correctPointers": 6,
+        "mouseDrag": true,
+        "keyboard": true,
+        "retainedAfterReload": true,
+        "oneSaveFinishes": true
+      },
+      {
+        "slug": "ice-fishing",
+        "level": "I",
+        "activity": "sentences",
+        "retainedAfterReload": true,
+        "oneSaveAdvances": true
+      },
+      {
+        "slug": "ice-fishing",
+        "level": "I",
+        "chapter": 0,
+        "activity": "spelling",
+        "words": 8,
+        "mouseDragAndRedrag": true,
+        "keyboard": true,
+        "retainedAfterReload": true,
+        "oneSaveAdvances": true
+      },
+      {
+        "slug": "ice-fishing",
+        "level": "I",
+        "chapter": 1,
+        "activity": "spelling",
+        "words": 8,
+        "mouseDragAndRedrag": true,
+        "keyboard": true,
+        "retainedAfterReload": true,
+        "oneSaveAdvances": true
+      },
+      {
+        "slug": "ice-fishing",
+        "level": "I",
+        "activity": "review",
+        "labelsRemoved": true,
+        "oneSaveAdvancesToDiagram": true
+      },
+      {
+        "slug": "ice-fishing",
+        "level": "I",
+        "activity": "diagram",
+        "correctPointers": 6,
+        "mouseDrag": true,
+        "keyboard": true,
+        "retainedAfterReload": true,
+        "oneSaveFinishes": true
+      },
+      {
+        "slug": "ice-fishing",
+        "level": "L",
+        "activity": "sentences",
+        "retainedAfterReload": true,
+        "oneSaveAdvances": true
+      },
+      {
+        "slug": "ice-fishing",
+        "level": "L",
+        "activity": "diagram",
+        "correctPointers": 6,
+        "mouseDrag": true,
+        "keyboard": true,
+        "retainedAfterReload": true,
+        "oneSaveFinishes": true
+      },
+      {
+        "slug": "ice-fishing",
+        "level": "M",
+        "activity": "sentences",
+        "retainedAfterReload": true,
+        "oneSaveAdvances": true
+      },
+      {
+        "slug": "ice-fishing",
+        "level": "M",
+        "activity": "diagram",
+        "correctPointers": 6,
+        "mouseDrag": true,
+        "keyboard": true,
+        "retainedAfterReload": true,
+        "oneSaveFinishes": true
+      },
+      {
+        "slug": "ice-fishing",
+        "level": "N",
+        "activity": "sentences",
+        "retainedAfterReload": true,
+        "oneSaveAdvances": true
+      },
+      {
+        "slug": "ice-fishing",
+        "level": "N",
+        "activity": "diagram",
+        "correctPointers": 6,
+        "mouseDrag": true,
+        "keyboard": true,
+        "retainedAfterReload": true,
+        "oneSaveFinishes": true
+      },
+      {
+        "slug": "ice-fishing",
+        "level": "P",
+        "activity": "sentences",
+        "retainedAfterReload": true,
+        "oneSaveAdvances": true
+      },
+      {
+        "slug": "ice-fishing",
+        "level": "P",
+        "activity": "diagram",
+        "correctPointers": 6,
+        "mouseDrag": true,
+        "keyboard": true,
+        "retainedAfterReload": true,
+        "oneSaveFinishes": true
+      },
+      {
+        "slug": "ice-fishing",
+        "level": "R",
+        "activity": "sentences",
+        "retainedAfterReload": true,
+        "oneSaveAdvances": true
+      },
+      {
+        "slug": "ice-fishing",
+        "level": "R",
+        "activity": "diagram",
+        "correctPointers": 6,
+        "mouseDrag": true,
+        "keyboard": true,
+        "retainedAfterReload": true,
+        "oneSaveFinishes": true
+      },
+      {
+        "slug": "street-car",
+        "level": "E",
+        "activity": "sentences",
+        "retainedAfterReload": true,
+        "oneSaveAdvances": true
+      },
+      {
+        "slug": "street-car",
+        "level": "E",
+        "chapter": 0,
+        "activity": "spelling",
+        "words": 3,
+        "mouseDragAndRedrag": true,
+        "keyboard": true,
+        "retainedAfterReload": true,
+        "oneSaveAdvances": true
+      },
+      {
+        "slug": "street-car",
+        "level": "E",
+        "chapter": 1,
+        "activity": "spelling",
+        "words": 3,
+        "mouseDragAndRedrag": true,
+        "keyboard": true,
+        "retainedAfterReload": true,
+        "oneSaveAdvances": true
+      },
+      {
+        "slug": "street-car",
+        "level": "E",
+        "activity": "review",
+        "labelsRemoved": true,
+        "oneSaveAdvancesToDiagram": true
+      },
+      {
+        "slug": "street-car",
+        "level": "E",
+        "activity": "diagram",
+        "correctPointers": 6,
+        "mouseDrag": true,
+        "keyboard": true,
+        "retainedAfterReload": true,
+        "oneSaveFinishes": true
+      },
+      {
+        "slug": "street-car",
+        "level": "F",
+        "activity": "sentences",
+        "retainedAfterReload": true,
+        "oneSaveAdvances": true
+      },
+      {
+        "slug": "street-car",
+        "level": "F",
+        "chapter": 0,
+        "activity": "spelling",
+        "words": 3,
+        "mouseDragAndRedrag": true,
+        "keyboard": true,
+        "retainedAfterReload": true,
+        "oneSaveAdvances": true
+      },
+      {
+        "slug": "street-car",
+        "level": "F",
+        "chapter": 1,
+        "activity": "spelling",
+        "words": 3,
+        "mouseDragAndRedrag": true,
+        "keyboard": true,
+        "retainedAfterReload": true,
+        "oneSaveAdvances": true
+      },
+      {
+        "slug": "street-car",
+        "level": "F",
+        "activity": "review",
+        "labelsRemoved": true,
+        "oneSaveAdvancesToDiagram": true
+      },
+      {
+        "slug": "street-car",
+        "level": "F",
+        "activity": "diagram",
+        "correctPointers": 6,
+        "mouseDrag": true,
+        "keyboard": true,
+        "retainedAfterReload": true,
+        "oneSaveFinishes": true
+      },
+      {
+        "slug": "street-car",
+        "level": "G",
+        "activity": "sentences",
+        "retainedAfterReload": true,
+        "oneSaveAdvances": true
+      },
+      {
+        "slug": "street-car",
+        "level": "G",
+        "chapter": 0,
+        "activity": "spelling",
+        "words": 3,
+        "mouseDragAndRedrag": true,
+        "keyboard": true,
+        "retainedAfterReload": true,
+        "oneSaveAdvances": true
+      },
+      {
+        "slug": "street-car",
+        "level": "G",
+        "chapter": 1,
+        "activity": "spelling",
+        "words": 3,
+        "mouseDragAndRedrag": true,
+        "keyboard": true,
+        "retainedAfterReload": true,
+        "oneSaveAdvances": true
+      },
+      {
+        "slug": "street-car",
+        "level": "G",
+        "activity": "review",
+        "labelsRemoved": true,
+        "oneSaveAdvancesToDiagram": true
+      },
+      {
+        "slug": "street-car",
+        "level": "G",
+        "activity": "diagram",
+        "correctPointers": 6,
+        "mouseDrag": true,
+        "keyboard": true,
+        "retainedAfterReload": true,
+        "oneSaveFinishes": true
+      },
+      {
+        "slug": "street-car",
+        "level": "H",
+        "activity": "sentences",
+        "retainedAfterReload": true,
+        "oneSaveAdvances": true
+      },
+      {
+        "slug": "street-car",
+        "level": "H",
+        "chapter": 0,
+        "activity": "spelling",
+        "words": 8,
+        "mouseDragAndRedrag": true,
+        "keyboard": true,
+        "retainedAfterReload": true,
+        "oneSaveAdvances": true
+      },
+      {
+        "slug": "street-car",
+        "level": "H",
+        "chapter": 1,
+        "activity": "spelling",
+        "words": 8,
+        "mouseDragAndRedrag": true,
+        "keyboard": true,
+        "retainedAfterReload": true,
+        "oneSaveAdvances": true
+      },
+      {
+        "slug": "street-car",
+        "level": "H",
+        "activity": "review",
+        "labelsRemoved": true,
+        "oneSaveAdvancesToDiagram": true
+      },
+      {
+        "slug": "street-car",
+        "level": "H",
+        "activity": "diagram",
+        "correctPointers": 6,
+        "mouseDrag": true,
+        "keyboard": true,
+        "retainedAfterReload": true,
+        "oneSaveFinishes": true
+      },
+      {
+        "slug": "street-car",
+        "level": "I",
+        "activity": "sentences",
+        "retainedAfterReload": true,
+        "oneSaveAdvances": true
+      },
+      {
+        "slug": "street-car",
+        "level": "I",
+        "chapter": 0,
+        "activity": "spelling",
+        "words": 8,
+        "mouseDragAndRedrag": true,
+        "keyboard": true,
+        "retainedAfterReload": true,
+        "oneSaveAdvances": true
+      },
+      {
+        "slug": "street-car",
+        "level": "I",
+        "chapter": 1,
+        "activity": "spelling",
+        "words": 8,
+        "mouseDragAndRedrag": true,
+        "keyboard": true,
+        "retainedAfterReload": true,
+        "oneSaveAdvances": true
+      },
+      {
+        "slug": "street-car",
+        "level": "I",
+        "activity": "review",
+        "labelsRemoved": true,
+        "oneSaveAdvancesToDiagram": true
+      },
+      {
+        "slug": "street-car",
+        "level": "I",
+        "activity": "diagram",
+        "correctPointers": 6,
+        "mouseDrag": true,
+        "keyboard": true,
+        "retainedAfterReload": true,
+        "oneSaveFinishes": true
+      },
+      {
+        "slug": "street-car",
+        "level": "L",
+        "activity": "sentences",
+        "retainedAfterReload": true,
+        "oneSaveAdvances": true
+      },
+      {
+        "slug": "street-car",
+        "level": "L",
+        "activity": "diagram",
+        "correctPointers": 6,
+        "mouseDrag": true,
+        "keyboard": true,
+        "retainedAfterReload": true,
+        "oneSaveFinishes": true
+      },
+      {
+        "slug": "street-car",
+        "level": "M",
+        "activity": "sentences",
+        "retainedAfterReload": true,
+        "oneSaveAdvances": true
+      },
+      {
+        "slug": "street-car",
+        "level": "M",
+        "activity": "diagram",
+        "correctPointers": 6,
+        "mouseDrag": true,
+        "keyboard": true,
+        "retainedAfterReload": true,
+        "oneSaveFinishes": true
+      },
+      {
+        "slug": "street-car",
+        "level": "N",
+        "activity": "sentences",
+        "retainedAfterReload": true,
+        "oneSaveAdvances": true
+      },
+      {
+        "slug": "street-car",
+        "level": "N",
+        "activity": "diagram",
+        "correctPointers": 6,
+        "mouseDrag": true,
+        "keyboard": true,
+        "retainedAfterReload": true,
+        "oneSaveFinishes": true
+      },
+      {
+        "slug": "street-car",
+        "level": "P",
+        "activity": "sentences",
+        "retainedAfterReload": true,
+        "oneSaveAdvances": true
+      },
+      {
+        "slug": "street-car",
+        "level": "P",
+        "activity": "diagram",
+        "correctPointers": 6,
+        "mouseDrag": true,
+        "keyboard": true,
+        "retainedAfterReload": true,
+        "oneSaveFinishes": true
+      },
+      {
+        "slug": "street-car",
+        "level": "R",
+        "activity": "sentences",
+        "retainedAfterReload": true,
+        "oneSaveAdvances": true
+      },
+      {
+        "slug": "street-car",
+        "level": "R",
+        "activity": "diagram",
+        "correctPointers": 6,
+        "mouseDrag": true,
+        "keyboard": true,
+        "retainedAfterReload": true,
+        "oneSaveFinishes": true
+      },
+      {
+        "slug": "museum",
+        "level": "E",
+        "activity": "sentences",
+        "retainedAfterReload": true,
+        "oneSaveAdvances": true
+      },
+      {
+        "slug": "museum",
+        "level": "E",
+        "chapter": 0,
+        "activity": "spelling",
+        "words": 3,
+        "mouseDragAndRedrag": true,
+        "keyboard": true,
+        "retainedAfterReload": true,
+        "oneSaveAdvances": true
+      },
+      {
+        "slug": "museum",
+        "level": "E",
+        "chapter": 1,
+        "activity": "spelling",
+        "words": 3,
+        "mouseDragAndRedrag": true,
+        "keyboard": true,
+        "retainedAfterReload": true,
+        "oneSaveAdvances": true
+      },
+      {
+        "slug": "museum",
+        "level": "E",
+        "activity": "review",
+        "labelsRemoved": true,
+        "oneSaveAdvancesToDiagram": true
+      },
+      {
+        "slug": "museum",
+        "level": "E",
+        "activity": "diagram",
+        "correctPointers": 6,
+        "mouseDrag": true,
+        "keyboard": true,
+        "retainedAfterReload": true,
+        "oneSaveFinishes": true
+      },
+      {
+        "slug": "museum",
+        "level": "F",
+        "activity": "sentences",
+        "retainedAfterReload": true,
+        "oneSaveAdvances": true
+      },
+      {
+        "slug": "museum",
+        "level": "F",
+        "chapter": 0,
+        "activity": "spelling",
+        "words": 3,
+        "mouseDragAndRedrag": true,
+        "keyboard": true,
+        "retainedAfterReload": true,
+        "oneSaveAdvances": true
+      },
+      {
+        "slug": "museum",
+        "level": "F",
+        "chapter": 1,
+        "activity": "spelling",
+        "words": 3,
+        "mouseDragAndRedrag": true,
+        "keyboard": true,
+        "retainedAfterReload": true,
+        "oneSaveAdvances": true
+      },
+      {
+        "slug": "museum",
+        "level": "F",
+        "activity": "review",
+        "labelsRemoved": true,
+        "oneSaveAdvancesToDiagram": true
+      },
+      {
+        "slug": "museum",
+        "level": "F",
+        "activity": "diagram",
+        "correctPointers": 6,
+        "mouseDrag": true,
+        "keyboard": true,
+        "retainedAfterReload": true,
+        "oneSaveFinishes": true
+      },
+      {
+        "slug": "museum",
+        "level": "G",
+        "activity": "sentences",
+        "retainedAfterReload": true,
+        "oneSaveAdvances": true
+      },
+      {
+        "slug": "museum",
+        "level": "G",
+        "chapter": 0,
+        "activity": "spelling",
+        "words": 3,
+        "mouseDragAndRedrag": true,
+        "keyboard": true,
+        "retainedAfterReload": true,
+        "oneSaveAdvances": true
+      },
+      {
+        "slug": "museum",
+        "level": "G",
+        "chapter": 1,
+        "activity": "spelling",
+        "words": 3,
+        "mouseDragAndRedrag": true,
+        "keyboard": true,
+        "retainedAfterReload": true,
+        "oneSaveAdvances": true
+      },
+      {
+        "slug": "museum",
+        "level": "G",
+        "activity": "review",
+        "labelsRemoved": true,
+        "oneSaveAdvancesToDiagram": true
+      },
+      {
+        "slug": "museum",
+        "level": "G",
+        "activity": "diagram",
+        "correctPointers": 6,
+        "mouseDrag": true,
+        "keyboard": true,
+        "retainedAfterReload": true,
+        "oneSaveFinishes": true
+      },
+      {
+        "slug": "museum",
+        "level": "H",
+        "activity": "sentences",
+        "retainedAfterReload": true,
+        "oneSaveAdvances": true
+      },
+      {
+        "slug": "museum",
+        "level": "H",
+        "chapter": 0,
+        "activity": "spelling",
+        "words": 8,
+        "mouseDragAndRedrag": true,
+        "keyboard": true,
+        "retainedAfterReload": true,
+        "oneSaveAdvances": true
+      },
+      {
+        "slug": "museum",
+        "level": "H",
+        "chapter": 1,
+        "activity": "spelling",
+        "words": 8,
+        "mouseDragAndRedrag": true,
+        "keyboard": true,
+        "retainedAfterReload": true,
+        "oneSaveAdvances": true
+      },
+      {
+        "slug": "museum",
+        "level": "H",
+        "activity": "review",
+        "labelsRemoved": true,
+        "oneSaveAdvancesToDiagram": true
+      },
+      {
+        "slug": "museum",
+        "level": "H",
+        "activity": "diagram",
+        "correctPointers": 6,
+        "mouseDrag": true,
+        "keyboard": true,
+        "retainedAfterReload": true,
+        "oneSaveFinishes": true
+      },
+      {
+        "slug": "museum",
+        "level": "I",
+        "activity": "sentences",
+        "retainedAfterReload": true,
+        "oneSaveAdvances": true
+      },
+      {
+        "slug": "museum",
+        "level": "I",
+        "chapter": 0,
+        "activity": "spelling",
+        "words": 8,
+        "mouseDragAndRedrag": true,
+        "keyboard": true,
+        "retainedAfterReload": true,
+        "oneSaveAdvances": true
+      },
+      {
+        "slug": "museum",
+        "level": "I",
+        "chapter": 1,
+        "activity": "spelling",
+        "words": 8,
+        "mouseDragAndRedrag": true,
+        "keyboard": true,
+        "retainedAfterReload": true,
+        "oneSaveAdvances": true
+      },
+      {
+        "slug": "museum",
+        "level": "I",
+        "activity": "review",
+        "labelsRemoved": true,
+        "oneSaveAdvancesToDiagram": true
+      },
+      {
+        "slug": "museum",
+        "level": "I",
+        "activity": "diagram",
+        "correctPointers": 6,
+        "mouseDrag": true,
+        "keyboard": true,
+        "retainedAfterReload": true,
+        "oneSaveFinishes": true
+      },
+      {
+        "slug": "museum",
+        "level": "L",
+        "activity": "sentences",
+        "retainedAfterReload": true,
+        "oneSaveAdvances": true
+      },
+      {
+        "slug": "museum",
+        "level": "L",
+        "activity": "diagram",
+        "correctPointers": 6,
+        "mouseDrag": true,
+        "keyboard": true,
+        "retainedAfterReload": true,
+        "oneSaveFinishes": true
+      },
+      {
+        "slug": "museum",
+        "level": "M",
+        "activity": "sentences",
+        "retainedAfterReload": true,
+        "oneSaveAdvances": true
+      },
+      {
+        "slug": "museum",
+        "level": "M",
+        "activity": "diagram",
+        "correctPointers": 6,
+        "mouseDrag": true,
+        "keyboard": true,
+        "retainedAfterReload": true,
+        "oneSaveFinishes": true
+      },
+      {
+        "slug": "museum",
+        "level": "N",
+        "activity": "sentences",
+        "retainedAfterReload": true,
+        "oneSaveAdvances": true
+      },
+      {
+        "slug": "museum",
+        "level": "N",
+        "activity": "diagram",
+        "correctPointers": 6,
+        "mouseDrag": true,
+        "keyboard": true,
+        "retainedAfterReload": true,
+        "oneSaveFinishes": true
+      },
+      {
+        "slug": "museum",
+        "level": "P",
+        "activity": "sentences",
+        "retainedAfterReload": true,
+        "oneSaveAdvances": true
+      },
+      {
+        "slug": "museum",
+        "level": "P",
+        "activity": "diagram",
+        "correctPointers": 6,
+        "mouseDrag": true,
+        "keyboard": true,
+        "retainedAfterReload": true,
+        "oneSaveFinishes": true
+      },
+      {
+        "slug": "museum",
+        "level": "R",
+        "activity": "sentences",
+        "retainedAfterReload": true,
+        "oneSaveAdvances": true
+      },
+      {
+        "slug": "museum",
+        "level": "R",
+        "activity": "diagram",
+        "correctPointers": 6,
+        "mouseDrag": true,
+        "keyboard": true,
+        "retainedAfterReload": true,
+        "oneSaveFinishes": true
+      },
+      {
+        "slug": "apple-farm",
+        "level": "E",
+        "activity": "sentences",
+        "retainedAfterReload": true,
+        "oneSaveAdvances": true
+      },
+      {
+        "slug": "apple-farm",
+        "level": "E",
+        "chapter": 0,
+        "activity": "spelling",
+        "words": 3,
+        "mouseDragAndRedrag": true,
+        "keyboard": true,
+        "retainedAfterReload": true,
+        "oneSaveAdvances": true
+      },
+      {
+        "slug": "apple-farm",
+        "level": "E",
+        "chapter": 1,
+        "activity": "spelling",
+        "words": 3,
+        "mouseDragAndRedrag": true,
+        "keyboard": true,
+        "retainedAfterReload": true,
+        "oneSaveAdvances": true
+      },
+      {
+        "slug": "apple-farm",
+        "level": "E",
+        "activity": "review",
+        "labelsRemoved": true,
+        "oneSaveAdvancesToDiagram": true
+      },
+      {
+        "slug": "apple-farm",
+        "level": "E",
+        "activity": "diagram",
+        "correctPointers": 6,
+        "mouseDrag": true,
+        "keyboard": true,
+        "retainedAfterReload": true,
+        "oneSaveFinishes": true
+      },
+      {
+        "slug": "apple-farm",
+        "level": "F",
+        "activity": "sentences",
+        "retainedAfterReload": true,
+        "oneSaveAdvances": true
+      },
+      {
+        "slug": "apple-farm",
+        "level": "F",
+        "chapter": 0,
+        "activity": "spelling",
+        "words": 3,
+        "mouseDragAndRedrag": true,
+        "keyboard": true,
+        "retainedAfterReload": true,
+        "oneSaveAdvances": true
+      },
+      {
+        "slug": "apple-farm",
+        "level": "F",
+        "chapter": 1,
+        "activity": "spelling",
+        "words": 3,
+        "mouseDragAndRedrag": true,
+        "keyboard": true,
+        "retainedAfterReload": true,
+        "oneSaveAdvances": true
+      },
+      {
+        "slug": "apple-farm",
+        "level": "F",
+        "activity": "review",
+        "labelsRemoved": true,
+        "oneSaveAdvancesToDiagram": true
+      },
+      {
+        "slug": "apple-farm",
+        "level": "F",
+        "activity": "diagram",
+        "correctPointers": 6,
+        "mouseDrag": true,
+        "keyboard": true,
+        "retainedAfterReload": true,
+        "oneSaveFinishes": true
+      },
+      {
+        "slug": "apple-farm",
+        "level": "G",
+        "activity": "sentences",
+        "retainedAfterReload": true,
+        "oneSaveAdvances": true
+      },
+      {
+        "slug": "apple-farm",
+        "level": "G",
+        "chapter": 0,
+        "activity": "spelling",
+        "words": 3,
+        "mouseDragAndRedrag": true,
+        "keyboard": true,
+        "retainedAfterReload": true,
+        "oneSaveAdvances": true
+      },
+      {
+        "slug": "apple-farm",
+        "level": "G",
+        "chapter": 1,
+        "activity": "spelling",
+        "words": 3,
+        "mouseDragAndRedrag": true,
+        "keyboard": true,
+        "retainedAfterReload": true,
+        "oneSaveAdvances": true
+      },
+      {
+        "slug": "apple-farm",
+        "level": "G",
+        "activity": "review",
+        "labelsRemoved": true,
+        "oneSaveAdvancesToDiagram": true
+      },
+      {
+        "slug": "apple-farm",
+        "level": "G",
+        "activity": "diagram",
+        "correctPointers": 6,
+        "mouseDrag": true,
+        "keyboard": true,
+        "retainedAfterReload": true,
+        "oneSaveFinishes": true
+      },
+      {
+        "slug": "apple-farm",
+        "level": "H",
+        "activity": "sentences",
+        "retainedAfterReload": true,
+        "oneSaveAdvances": true
+      },
+      {
+        "slug": "apple-farm",
+        "level": "H",
+        "chapter": 0,
+        "activity": "spelling",
+        "words": 8,
+        "mouseDragAndRedrag": true,
+        "keyboard": true,
+        "retainedAfterReload": true,
+        "oneSaveAdvances": true
+      },
+      {
+        "slug": "apple-farm",
+        "level": "H",
+        "chapter": 1,
+        "activity": "spelling",
+        "words": 8,
+        "mouseDragAndRedrag": true,
+        "keyboard": true,
+        "retainedAfterReload": true,
+        "oneSaveAdvances": true
+      },
+      {
+        "slug": "apple-farm",
+        "level": "H",
+        "activity": "review",
+        "labelsRemoved": true,
+        "oneSaveAdvancesToDiagram": true
+      },
+      {
+        "slug": "apple-farm",
+        "level": "H",
+        "activity": "diagram",
+        "correctPointers": 6,
+        "mouseDrag": true,
+        "keyboard": true,
+        "retainedAfterReload": true,
+        "oneSaveFinishes": true
+      },
+      {
+        "slug": "apple-farm",
+        "level": "I",
+        "activity": "sentences",
+        "retainedAfterReload": true,
+        "oneSaveAdvances": true
+      },
+      {
+        "slug": "apple-farm",
+        "level": "I",
+        "chapter": 0,
+        "activity": "spelling",
+        "words": 8,
+        "mouseDragAndRedrag": true,
+        "keyboard": true,
+        "retainedAfterReload": true,
+        "oneSaveAdvances": true
+      },
+      {
+        "slug": "apple-farm",
+        "level": "I",
+        "chapter": 1,
+        "activity": "spelling",
+        "words": 8,
+        "mouseDragAndRedrag": true,
+        "keyboard": true,
+        "retainedAfterReload": true,
+        "oneSaveAdvances": true
+      },
+      {
+        "slug": "apple-farm",
+        "level": "I",
+        "activity": "review",
+        "labelsRemoved": true,
+        "oneSaveAdvancesToDiagram": true
+      },
+      {
+        "slug": "apple-farm",
+        "level": "I",
+        "activity": "diagram",
+        "correctPointers": 6,
+        "mouseDrag": true,
+        "keyboard": true,
+        "retainedAfterReload": true,
+        "oneSaveFinishes": true
+      },
+      {
+        "slug": "apple-farm",
+        "level": "L",
+        "activity": "sentences",
+        "retainedAfterReload": true,
+        "oneSaveAdvances": true
+      },
+      {
+        "slug": "apple-farm",
+        "level": "L",
+        "activity": "diagram",
+        "correctPointers": 6,
+        "mouseDrag": true,
+        "keyboard": true,
+        "retainedAfterReload": true,
+        "oneSaveFinishes": true
+      },
+      {
+        "slug": "apple-farm",
+        "level": "M",
+        "activity": "sentences",
+        "retainedAfterReload": true,
+        "oneSaveAdvances": true
+      },
+      {
+        "slug": "apple-farm",
+        "level": "M",
+        "activity": "diagram",
+        "correctPointers": 6,
+        "mouseDrag": true,
+        "keyboard": true,
+        "retainedAfterReload": true,
+        "oneSaveFinishes": true
+      },
+      {
+        "slug": "apple-farm",
+        "level": "N",
+        "activity": "sentences",
+        "retainedAfterReload": true,
+        "oneSaveAdvances": true
+      },
+      {
+        "slug": "apple-farm",
+        "level": "N",
+        "activity": "diagram",
+        "correctPointers": 6,
+        "mouseDrag": true,
+        "keyboard": true,
+        "retainedAfterReload": true,
+        "oneSaveFinishes": true
+      },
+      {
+        "slug": "apple-farm",
+        "level": "P",
+        "activity": "sentences",
+        "retainedAfterReload": true,
+        "oneSaveAdvances": true
+      },
+      {
+        "slug": "apple-farm",
+        "level": "P",
+        "activity": "diagram",
+        "correctPointers": 6,
+        "mouseDrag": true,
+        "keyboard": true,
+        "retainedAfterReload": true,
+        "oneSaveFinishes": true
+      },
+      {
+        "slug": "apple-farm",
+        "level": "R",
+        "activity": "sentences",
+        "retainedAfterReload": true,
+        "oneSaveAdvances": true
+      },
+      {
+        "slug": "apple-farm",
+        "level": "R",
+        "activity": "diagram",
+        "correctPointers": 6,
+        "mouseDrag": true,
+        "keyboard": true,
+        "retainedAfterReload": true,
+        "oneSaveFinishes": true
+      }
+    ]
+  },
+  "errors": [],
+  "nativeTabletTouch": {
+    "checks": [
+      {
+        "slug": "white-water-rafting",
+        "level": "E",
+        "activity": "spelling",
+        "nativeTouchDragRedragAndReload": true
+      },
+      {
+        "slug": "white-water-rafting",
+        "level": "E",
+        "activity": "diagram",
+        "nativeTouchDragAndReload": true
+      },
+      {
+        "slug": "ice-fishing",
+        "level": "I",
+        "activity": "spelling",
+        "nativeTouchDragRedragAndReload": true
+      },
+      {
+        "slug": "ice-fishing",
+        "level": "I",
+        "activity": "diagram",
+        "nativeTouchDragAndReload": true
+      }
+    ],
+    "realTouchEvents": true,
+    "dragRedragAndReload": true
+  }
+}

@@ -1,0 +1,129 @@
+{
+  "newArtwork": {
+    "assets": 36,
+    "method": "Built-in image_gen tool",
+    "prompts": "Artwork-Prompts.json",
+    "paths": [
+      "white-water-rafting/assets/illustrations/scenes.png",
+      "white-water-rafting/assets/illustrations/objects.png",
+      "white-water-rafting/assets/illustrations/compounds.png",
+      "white-water-rafting/assets/illustrations/diagram.png",
+      "outdoor-city-painting/assets/illustrations/scenes.png",
+      "outdoor-city-painting/assets/illustrations/objects.png",
+      "outdoor-city-painting/assets/illustrations/compounds.png",
+      "outdoor-city-painting/assets/illustrations/diagram.png",
+      "the-subway-system/assets/illustrations/scenes.png",
+      "the-subway-system/assets/illustrations/objects.png",
+      "the-subway-system/assets/illustrations/compounds.png",
+      "the-subway-system/assets/illustrations/diagram.png",
+      "exploring-caves/assets/illustrations/scenes.png",
+      "exploring-caves/assets/illustrations/objects.png",
+      "exploring-caves/assets/illustrations/compounds.png",
+      "exploring-caves/assets/illustrations/diagram.png",
+      "snowshoeing/assets/illustrations/scenes.png",
+      "snowshoeing/assets/illustrations/objects.png",
+      "snowshoeing/assets/illustrations/compounds.png",
+      "snowshoeing/assets/illustrations/diagram.png",
+      "ice-fishing/assets/illustrations/scenes.png",
+      "ice-fishing/assets/illustrations/objects.png",
+      "ice-fishing/assets/illustrations/compounds.png",
+      "ice-fishing/assets/illustrations/diagram.png",
+      "street-car/assets/illustrations/scenes.png",
+      "street-car/assets/illustrations/objects.png",
+      "street-car/assets/illustrations/compounds.png",
+      "street-car/assets/illustrations/diagram.png",
+      "museum/assets/illustrations/scenes.png",
+      "museum/assets/illustrations/objects.png",
+      "museum/assets/illustrations/compounds.png",
+      "museum/assets/illustrations/diagram.png",
+      "apple-farm/assets/illustrations/scenes.png",
+      "apple-farm/assets/illustrations/objects.png",
+      "apple-farm/assets/illustrations/compounds.png",
+      "apple-farm/assets/illustrations/diagram.png"
+    ]
+  },
+  "reusedArtwork": [
+    {
+      "description": "Bundled Mia, Ben and Joe portrait atlas reused from the existing project.",
+      "paths": [
+        "white-water-rafting/assets/illustrations/cast.png",
+        "outdoor-city-painting/assets/illustrations/cast.png",
+        "the-subway-system/assets/illustrations/cast.png",
+        "exploring-caves/assets/illustrations/cast.png",
+        "snowshoeing/assets/illustrations/cast.png",
+        "ice-fishing/assets/illustrations/cast.png",
+        "street-car/assets/illustrations/cast.png",
+        "museum/assets/illustrations/cast.png",
+        "apple-farm/assets/illustrations/cast.png"
+      ]
+    },
+    {
+      "description": "Existing reading-assessment UI art and Andika fonts are bundled locally."
+    }
+  ],
+  "additionalListeningArtwork": {
+    "assets": 10,
+    "wordPictures": 100,
+    "method": "Built-in image_gen tool",
+    "prompts": "Listening-Artwork-Prompts.json",
+    "paths": [
+      "white-water-rafting/assets/illustrations/content-words-v1.png",
+      "outdoor-city-painting/assets/illustrations/content-words-v1.png",
+      "the-subway-system/assets/illustrations/content-words-v1.png",
+      "exploring-caves/assets/illustrations/content-words-v1.png",
+      "snowshoeing/assets/illustrations/content-words-v1.png",
+      "ice-fishing/assets/illustrations/content-words-v1.png",
+      "street-car/assets/illustrations/content-words-v1.png",
+      "museum/assets/illustrations/content-words-v1.png",
+      "apple-farm/assets/illustrations/content-words-v1.png",
+      "visiting-the-trading-card-show/assets/illustrations/content-words-game-v2.png"
+    ]
+  },
+  "tradingCardShow": {
+    "method": "Built-in image generation",
+    "assets": [
+      {
+        "file": "visiting-the-trading-card-show/assets/illustrations/scenes.png",
+        "prompt": "Edit the FIRST reference. Keep the polished warm 3D animated family-film art, existing exact image dimensions and cell grid/composition. This must now be a GAME TRADING CARD SHOW with cool ORIGINAL fantasy game characters, NOT ordinary bird/fish/animal picture cards. All cards have bold colourful game-style frames and small non-text elemental icons. Hero set: a silver-and-blue ROBOT HERO with luminous blue eyes and cool rounded armour; an orange DRAGON HERO with wings and small purple cape; an original green-robed wizard and a friendly armoured knight. No commercial franchise characters, logos, writing, numbers, statistics or watermarks. No weapons or combat. Keep the same Mia in yellow, Ben in blue with RED CAP, and Joe with glasses in green. The second reference gives the original cast; use only its top row. Keep EXACT 5x2 equal square scene cells. Redraw each scene clearly: 1) Mia, Ben and Joe arrive at a community GAME TRADING CARD SHOW with original robot, dragon, wizard and knight character cards displayed at tables; Ben wears a red cap; 2) The three look at original animal picture cards on a table, Joe close by; 3) Ben shows a spare orange dragon card to an unnamed child at a trading table; 4) Both children happily agree to exchange one dragon card for one blue robot card, Joe supervising; 5) Ben looks into his open blue card album and cannot see the new robot card; a gold star card faces forward; 6) Joe points to one clear album pocket while Ben and Mia look carefully; 7) They check one clear pocket at a time, gently lifting a gold star card; 8) Ben reveals the blue robot card behind the gold star card in the same pocket; 9) Ben puts the blue robot card and gold star card in separate clear album pockets, Mia watches; 10) Mia, Ben and Joe leave the community hall smiling with the closed card book and a tan bag. Replace EVERY former fish card with the orange DRAGON hero card, every former bird card with the blue ROBOT hero card. Scene 4 Ben receives the robot hero in exchange for his dragon hero. Scene 5 robot is hidden behind a gold STAR card. Scene 8 he lifts the star to reveal ROBOT. Scene 9 robot and star in separate pockets. No ordinary animal cards anywhere."
+      },
+      {
+        "file": "visiting-the-trading-card-show/assets/illustrations/objects.png",
+        "prompt": "Edit the FIRST reference. Keep the polished warm 3D animated family-film art, existing exact image dimensions and cell grid/composition. This must now be a GAME TRADING CARD SHOW with cool ORIGINAL fantasy game characters, NOT ordinary bird/fish/animal picture cards. All cards have bold colourful game-style frames and small non-text elemental icons. Hero set: a silver-and-blue ROBOT HERO with luminous blue eyes and cool rounded armour; an orange DRAGON HERO with wings and small purple cape; an original green-robed wizard and a friendly armoured knight. No commercial franchise characters, logos, writing, numbers, statistics or watermarks. No weapons or combat. Keep the same Mia in yellow, Ben in blue with RED CAP, and Joe with glasses in green. The second reference gives the original cast; use only its top row. EXACT 4x4 equal square grid. REPLACE and reorder all sixteen cells left to right, row by row, as these isolated large objects on clean off-white: 1) one trading game card showing an original silver-and-blue robot hero with luminous blue eyes and angular shoulder armour; 2) open blue game-card album with clear pockets; 3) tan shoulder bag; 4) small cardboard box filled with colourful original game hero cards; 5) blue pen; 6) plain green card-game play mat; 7) red baseball cap; 8) gold five-point star; 9) open child hand; 10) full-body original friendly silver-and-blue robot hero, glowing blue eyes, cool rounded armour, no logo; 11) full-body original friendly orange dragon hero, small purple cape, horns and wings, bold adventurous pose; 12) wooden card trading table; 13) clear protective game-card sleeve; 14) admission ticket without writing; 15) arrow direction sign without writing; 16) simple blue chair. Card in cell 1 must be unmistakably a cool robot GAME CARD. Cell 10 a full ROBOT hero, cell 11 full ORANGE DRAGON hero. No animal cards."
+      },
+      {
+        "file": "visiting-the-trading-card-show/assets/illustrations/compounds.png",
+        "prompt": "Original polished warm 3D animated family-film illustration for beginning readers. Clear large subjects, tactile materials, rounded expressive characters and soft inviting light. Same reference cast, using ONLY the top row of reference: Mia is the dark-skinned girl with curly black hair in a high puff and yellow jacket; Ben is the brown-haired boy in a blue hoodie; Joe is their adult male guide with glasses and a green jacket. Ignore the bottom row of reference. All cards feature simple original animal or star pictures, never commercial franchise characters, logos, legible writing, numbers, UI, labels, watermarks or panel borders. EXACT 3 columns by 3 rows square contact atlas, nine equal square cells, full isolated object in each off-white cell. Read left to right: 1 notebook; 2 backpack; 3 postcard with original bird picture; 4 cardboard sheet and small cardboard box; 5 wooden tabletop; 6 open doorway; 7 sunlight shining through a window; 8 bookmark partly in book; 9 orange starfish. No text or numbers."
+      },
+      {
+        "file": "visiting-the-trading-card-show/assets/illustrations/diagram.png",
+        "prompt": "Edit the FIRST reference. Keep the polished warm 3D animated family-film art, existing exact image dimensions and cell grid/composition. This must now be a GAME TRADING CARD SHOW with cool ORIGINAL fantasy game characters, NOT ordinary bird/fish/animal picture cards. All cards have bold colourful game-style frames and small non-text elemental icons. Hero set: a silver-and-blue ROBOT HERO with luminous blue eyes and cool rounded armour; an orange DRAGON HERO with wings and small purple cape; an original green-robed wizard and a friendly armoured knight. No commercial franchise characters, logos, writing, numbers, statistics or watermarks. No weapons or combat. Keep the same Mia in yellow, Ben in blue with RED CAP, and Joe with glasses in green. The second reference gives the original cast; use only its top row. A tidy GAME TRADING CARD table, no people or writing. Six separate targets: open blue album centre back filled with original cool robot, dragon, wizard and knight character cards; a separate blue robot-hero game card lower left; empty clear protective sleeve upper left; cardboard game-card box upper right; blue pen lower centre; tan shoulder bag lower right. No ordinary animal picture cards or commercial franchise designs. Preserve the same six object positions as the first reference so the numbered pointers will still work. Replace all animal cards inside the book/box and separate lower-left card with the original game hero cards. The separate lower-left card must show the blue robot hero."
+      },
+      {
+        "file": "visiting-the-trading-card-show/assets/illustrations/content-words-v1.png",
+        "prompt": "Edit the FIRST reference. Keep the polished warm 3D animated family-film art, existing exact image dimensions and cell grid/composition. This must now be a GAME TRADING CARD SHOW with cool ORIGINAL fantasy game characters, NOT ordinary bird/fish/animal picture cards. All cards have bold colourful game-style frames and small non-text elemental icons. Hero set: a silver-and-blue ROBOT HERO with luminous blue eyes and cool rounded armour; an orange DRAGON HERO with wings and small purple cape; an original green-robed wizard and a friendly armoured knight. No commercial franchise characters, logos, writing, numbers, statistics or watermarks. No weapons or combat. Keep the same Mia in yellow, Ben in blue with RED CAP, and Joe with glasses in green. The second reference gives the original cast; use only its top row. Keep EXACT 5x2 ten equal cells, 1959x803 canvas. REPLACE cells in this exact order: 1 DRAGON: original orange dragon hero with wings and purple cape, full body. 2 GAME: two children playing a friendly tabletop game using original hero cards on a mat. 3 TRADE: two children exchanging a dragon hero card and a robot hero card. 4 SPARE: two matching dragon hero cards together plus one identical extra card off to the side. 5 POCKET: a clear album pocket with a robot hero card halfway inserted. 6 SLEEVE: clear protective sleeve next to one robot game card. 7 BEHIND: robot game card partly hidden behind a gold star card. 8 AGREE: two children smile and give thumbs up beside the two trade cards, Joe nearby. 9 SORT: hands group robot game cards on the left and dragon game cards on the right. 10 CAREFULLY: hands hold the robot hero game card gently by its edges. No text, numerals or labels."
+      },
+      {
+        "file": "visiting-the-trading-card-show/assets/illustrations/title-cover-v1.png",
+        "prompt": "Edit the FIRST reference. Keep the polished warm 3D animated family-film art, existing exact image dimensions and cell grid/composition. This must now be a GAME TRADING CARD SHOW with cool ORIGINAL fantasy game characters, NOT ordinary bird/fish/animal picture cards. All cards have bold colourful game-style frames and small non-text elemental icons. Hero set: a silver-and-blue ROBOT HERO with luminous blue eyes and cool rounded armour; an orange DRAGON HERO with wings and small purple cape; an original green-robed wizard and a friendly armoured knight. No commercial franchise characters, logos, writing, numbers, statistics or watermarks. No weapons or combat. Keep the same Mia in yellow, Ben in blue with RED CAP, and Joe with glasses in green. The second reference gives the original cast; use only its top row. Keep the large welcoming book-cover composition. Main foreground characters Mia, Ben and Joe at a game trading card table. Ben proudly holds a BLUE ROBOT HERO GAME CARD, Mia holds an ORANGE DRAGON HERO GAME CARD. Joe points to the clear pockets of an open blue game-card album. Other robot, dragon, wizard and knight game cards on green mat, tan bag beside table. The background is a community GAME TRADING CARD SHOW with friendly families playing and trading hero game cards. Big expressive faces, cool exciting game characters filling the cards, bright premium colour. No lettering because HTML will add the title. No ordinary animal picture cards."
+      }
+    ],
+    "cast": "visiting-the-trading-card-show/assets/illustrations/cast.png"
+  },
+  "storyTitleArtwork": {
+    "method": "Built-in image generation",
+    "covers": 10,
+    "prompts": "Story-Title-Prompts.json",
+    "paths": [
+      "white-water-rafting/assets/illustrations/title-cover-v1.png",
+      "outdoor-city-painting/assets/illustrations/title-cover-v1.png",
+      "the-subway-system/assets/illustrations/title-cover-v1.png",
+      "exploring-caves/assets/illustrations/title-cover-v1.png",
+      "snowshoeing/assets/illustrations/title-cover-v1.png",
+      "ice-fishing/assets/illustrations/title-cover-v1.png",
+      "street-car/assets/illustrations/title-cover-v1.png",
+      "museum/assets/illustrations/title-cover-v1.png",
+      "apple-farm/assets/illustrations/title-cover-v1.png",
+      "visiting-the-trading-card-show/assets/illustrations/title-cover-game-v2.png"
+    ]
+  }
+}

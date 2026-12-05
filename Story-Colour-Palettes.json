@@ -1,0 +1,112 @@
+[
+  {
+    "story": "White Water Rafting",
+    "slug": "white-water-rafting",
+    "palette": "River teal",
+    "background": "#d8f3f3",
+    "main": "#146b75",
+    "soft": "#b8e3e6",
+    "ink": "#153e49",
+    "edge": "#83c6cc",
+    "accent": "#f5cb68"
+  },
+  {
+    "story": "Outdoor City Painting",
+    "slug": "outdoor-city-painting",
+    "palette": "Artist rose",
+    "background": "#fde4f0",
+    "main": "#a23d75",
+    "soft": "#f2bdd8",
+    "ink": "#532541",
+    "edge": "#daa1bc",
+    "accent": "#b9a3e0"
+  },
+  {
+    "story": "The Subway System",
+    "slug": "the-subway-system",
+    "palette": "Metro indigo",
+    "background": "#e1e8ff",
+    "main": "#3d4c98",
+    "soft": "#c5d0ff",
+    "ink": "#283563",
+    "edge": "#9aaadd",
+    "accent": "#f2c65e"
+  },
+  {
+    "story": "Exploring Caves",
+    "slug": "exploring-caves",
+    "palette": "Cave slate and copper",
+    "background": "#e2e9ee",
+    "main": "#4b5b68",
+    "soft": "#c7d2dd",
+    "ink": "#2c3b48",
+    "edge": "#9eb2c0",
+    "accent": "#c89d60"
+  },
+  {
+    "story": "Snowshoeing",
+    "slug": "snowshoeing",
+    "palette": "Snow sky blue",
+    "background": "#e0f4ff",
+    "main": "#236c9d",
+    "soft": "#bbdef3",
+    "ink": "#234a65",
+    "edge": "#96bedb",
+    "accent": "#c8bcf5"
+  },
+  {
+    "story": "Ice Fishing",
+    "slug": "ice-fishing",
+    "palette": "Ice fishing mint",
+    "background": "#dff5eb",
+    "main": "#206858",
+    "soft": "#bce6d5",
+    "ink": "#224b40",
+    "edge": "#98c9b7",
+    "accent": "#97c3dc"
+  },
+  {
+    "story": "Street Car",
+    "slug": "street-car",
+    "palette": "Streetcar coral",
+    "background": "#ffe3dc",
+    "main": "#a83e39",
+    "soft": "#f7c2b5",
+    "ink": "#632e2a",
+    "edge": "#dca399",
+    "accent": "#f7d49b"
+  },
+  {
+    "story": "Museum",
+    "slug": "museum",
+    "palette": "Museum gold",
+    "background": "#fff0cd",
+    "main": "#80582a",
+    "soft": "#ecd49b",
+    "ink": "#503c24",
+    "edge": "#cfb781",
+    "accent": "#bfcfea"
+  },
+  {
+    "story": "Apple Farm and Tractor Ride",
+    "slug": "apple-farm",
+    "palette": "Apple orchard lime",
+    "background": "#e9f5ca",
+    "main": "#507729",
+    "soft": "#cfdfa3",
+    "ink": "#354c27",
+    "edge": "#aec783",
+    "accent": "#eaa0a7"
+  },
+  {
+    "story": "Visiting the Trading Card Show",
+    "slug": "visiting-the-trading-card-show",
+    "palette": "Game card violet",
+    "background": "#f0e7fc",
+    "main": "#5d428f",
+    "soft": "#d9c4f2",
+    "ink": "#3e2d61",
+    "edge": "#b19acf",
+    "accent": "#9edce9"
+  }
+]

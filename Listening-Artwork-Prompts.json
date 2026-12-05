@@ -1,0 +1,155 @@
+[
+  {
+    "slug": "white-water-rafting",
+    "words": [
+      "guide",
+      "paddle",
+      "point",
+      "beside",
+      "sleeve",
+      "together",
+      "boathouse",
+      "listen",
+      "bank",
+      "turn"
+    ],
+    "prompt": "Use case: illustration-story. Create one production-ready vocabulary illustration atlas for a children’s reading app. Style: polished Pixar-like 3D animated family-film illustration, appealing rounded forms, rich but calm colours, believable objects, clear silhouettes and soft studio lighting. EXACT GRID: five columns and two rows, TEN equally sized independent cells in reading order, wide canvas ideally 2500 by 1000 pixels. Every subject must remain entirely inside its own cell with a small safe margin. Fill each cell with large artwork; no tiny inset thumbnails. Plain warm-white backdrop in every cell, with only the minimal ground/setting needed to explain the word. No text, letters, numerals, watermarks, grid lines or cell borders. Do not add headphones or UI. If characters are needed: Joe is a friendly brown-haired adult man with glasses and an olive-green jacket; Mia is a child with brown skin, black curly hair and a yellow jacket; Ben is a child with light-brown skin, short dark hair and a blue jacket. Keep them consistent. Draw each specified word distinctly; these pictures teach word meanings, so actions and spatial relationships must be unmistakable. Cells, left to right in the top row and then the bottom row:\n1. Meaning guide: A friendly adult male river guide with brown hair, glasses, green outdoor jacket and blue helmet, holding a simple river map; close portrait, no children.\n2. Meaning paddle: One yellow-bladed rafting paddle, shown large diagonally.\n3. Meaning point: Close view of the guide extending his index finger to point at a large grey rock beside a red raft; the pointing gesture must be unmistakable.\n4. Meaning beside: A child standing directly beside a red raft on a pebbled bank; show the side-by-side relationship clearly, no busy scenery.\n5. Meaning sleeve: Close-up of a yellow jacket sleeve with a cuff and a few water drops.\n6. Meaning together: Mia and Ben side by side paddling a red raft at the same time; both wear helmets and orange life vests and stay seated.\n7. Meaning boathouse: A small wooden boathouse with its doors open and a boat visibly stored inside; focus on the building.\n8. Meaning listen: Mia cups a hand behind her ear and looks attentively at the guide who is speaking; focus on listening, no text or speech bubble.\n9. Meaning bank: A close view of a pebbled riverbank meeting blue river water, with grass on the land; no people.\n10. Meaning turn: Top view of a red raft turning along a curved blue-water route; one clear curved yellow arrow shows the turn.",
+    "destination": "white-water-rafting/assets/illustrations/content-words-v1.png"
+  },
+  {
+    "slug": "outdoor-city-painting",
+    "words": [
+      "plan",
+      "river",
+      "drip",
+      "dry",
+      "stream",
+      "grass",
+      "flower",
+      "bucket",
+      "proud",
+      "wash"
+    ],
+    "prompt": "Use case: illustration-story. Create one production-ready vocabulary illustration atlas for a children’s reading app. Style: polished Pixar-like 3D animated family-film illustration, appealing rounded forms, rich but calm colours, believable objects, clear silhouettes and soft studio lighting. EXACT GRID: five columns and two rows, TEN equally sized independent cells in reading order, wide canvas ideally 2500 by 1000 pixels. Every subject must remain entirely inside its own cell with a small safe margin. Fill each cell with large artwork; no tiny inset thumbnails. Plain warm-white backdrop in every cell, with only the minimal ground/setting needed to explain the word. No text, letters, numerals, watermarks, grid lines or cell borders. Do not add headphones or UI. If characters are needed: Joe is a friendly brown-haired adult man with glasses and an olive-green jacket; Mia is a child with brown skin, black curly hair and a yellow jacket; Ben is a child with light-brown skin, short dark hair and a blue jacket. Keep them consistent. Draw each specified word distinctly; these pictures teach word meanings, so actions and spatial relationships must be unmistakable. Cells, left to right in the top row and then the bottom row:\n1. Meaning plan: A large paper sketch of a simple mural with a tree, sun and river, with a pencil beside it; no writing.\n2. Meaning river: A broad blue river between green banks, shown as a simple cheerful illustrated landscape.\n3. Meaning drip: A thick blue paint drop running down a pale vertical art wall, with a blue brush above it.\n4. Meaning dry: A close view of a completely dry matte blue painted stroke on a wall, a dry clean brush nearby; no liquid drops or wet shine.\n5. Meaning stream: A small narrow blue stream winding through grass and joining a wider river.\n6. Meaning grass: A large lush tuft of green grass, isolated and detailed.\n7. Meaning flower: One bright red flower with green stem and leaves.\n8. Meaning bucket: One sturdy blue paint-washing bucket with a handle.\n9. Meaning proud: Mia and Ben smiling proudly beside their finished tree-and-river mural, hands on hips, no other people.\n10. Meaning wash: Close view of hands washing blue paint from a brush under a running tap into a bucket.",
+    "destination": "outdoor-city-painting/assets/illustrations/content-words-v1.png"
+  },
+  {
+    "slug": "the-subway-system",
+    "words": [
+      "station",
+      "museum",
+      "platform",
+      "passage",
+      "sign",
+      "doorway",
+      "handrail",
+      "follow",
+      "together",
+      "check"
+    ],
+    "prompt": "Use case: illustration-story. Create one production-ready vocabulary illustration atlas for a children’s reading app. Style: polished Pixar-like 3D animated family-film illustration, appealing rounded forms, rich but calm colours, believable objects, clear silhouettes and soft studio lighting. EXACT GRID: five columns and two rows, TEN equally sized independent cells in reading order, wide canvas ideally 2500 by 1000 pixels. Every subject must remain entirely inside its own cell with a small safe margin. Fill each cell with large artwork; no tiny inset thumbnails. Plain warm-white backdrop in every cell, with only the minimal ground/setting needed to explain the word. No text, letters, numerals, watermarks, grid lines or cell borders. Do not add headphones or UI. If characters are needed: Joe is a friendly brown-haired adult man with glasses and an olive-green jacket; Mia is a child with brown skin, black curly hair and a yellow jacket; Ben is a child with light-brown skin, short dark hair and a blue jacket. Keep them consistent. Draw each specified word distinctly; these pictures teach word meanings, so actions and spatial relationships must be unmistakable. Cells, left to right in the top row and then the bottom row:\n1. Meaning station: A subway station entrance with stairs leading down and a train visible below; no lettering.\n2. Meaning museum: A welcoming museum building with a dinosaur skeleton visible inside its entrance; no lettering.\n3. Meaning platform: A broad clean subway platform beside a stopped train, with a clear yellow safety edge; no people on tracks.\n4. Meaning passage: An indoor subway passage connecting two platforms, clearly a corridor with steps and handrail.\n5. Meaning sign: A large subway route sign on a pole with a red line and a simple arrow, no writing or numerals.\n6. Meaning doorway: An open station doorway framing daylight outside; focus on the door frame and opening.\n7. Meaning handrail: Close view of one sturdy metal handrail along a short set of station steps.\n8. Meaning follow: Mia and Ben walking behind Joe along a red route arrow; show clearly that they follow him.\n9. Meaning together: Mia, Ben and Joe standing close together safely on a subway platform; all three clearly visible.\n10. Meaning check: Joe and the children compare a red-line route map with a red route sign; focus on careful checking.",
+    "destination": "the-subway-system/assets/illustrations/content-words-v1.png"
+  },
+  {
+    "slug": "exploring-caves",
+    "words": [
+      "guide",
+      "cave",
+      "path",
+      "rail",
+      "dim",
+      "bright",
+      "spare",
+      "beside",
+      "together",
+      "daylight"
+    ],
+    "prompt": "Use case: illustration-story. Create one production-ready vocabulary illustration atlas for a children’s reading app. Style: polished Pixar-like 3D animated family-film illustration, appealing rounded forms, rich but calm colours, believable objects, clear silhouettes and soft studio lighting. EXACT GRID: five columns and two rows, TEN equally sized independent cells in reading order, wide canvas ideally 2500 by 1000 pixels. Every subject must remain entirely inside its own cell with a small safe margin. Fill each cell with large artwork; no tiny inset thumbnails. Plain warm-white backdrop in every cell, with only the minimal ground/setting needed to explain the word. No text, letters, numerals, watermarks, grid lines or cell borders. Do not add headphones or UI. If characters are needed: Joe is a friendly brown-haired adult man with glasses and an olive-green jacket; Mia is a child with brown skin, black curly hair and a yellow jacket; Ben is a child with light-brown skin, short dark hair and a blue jacket. Keep them consistent. Draw each specified word distinctly; these pictures teach word meanings, so actions and spatial relationships must be unmistakable. Cells, left to right in the top row and then the bottom row:\n1. Meaning guide: Friendly adult male cave guide with brown hair, glasses, green jacket and helmet lamp, holding a cave map.\n2. Meaning cave: A clear rocky cave entrance with a visitor path leading inside; daylight outside.\n3. Meaning path: A clearly defined smooth visitor path inside a cave with rock walls on either side.\n4. Meaning rail: A short sturdy metal safety rail along a cave visitor walkway; close view.\n5. Meaning dim: A helmet lamp giving a visibly weak, small pale beam inside a cave; the lamp is the large central object.\n6. Meaning bright: A helmet lamp giving a strong broad warm-yellow beam inside the same simple cave setting.\n7. Meaning spare: An extra complete helmet lamp being taken from an open guide bag while a second lamp sits beside it; show a backup lamp clearly.\n8. Meaning beside: Mia waiting directly beside the cave handrail, helmet on; show her next to the rail.\n9. Meaning together: Mia, Ben and Joe walking close together on one cave path, all wearing helmets and lamps.\n10. Meaning daylight: Bright sunlit outdoors seen through a cave entrance, with a clear sun and green grass beyond.",
+    "destination": "exploring-caves/assets/illustrations/content-words-v1.png"
+  },
+  {
+    "slug": "snowshoeing",
+    "words": [
+      "trail",
+      "snowshoes",
+      "mittens",
+      "fasten",
+      "warm",
+      "around",
+      "marked",
+      "pinecone",
+      "together",
+      "follow"
+    ],
+    "prompt": "Use case: illustration-story. Create one production-ready vocabulary illustration atlas for a children’s reading app. Style: polished Pixar-like 3D animated family-film illustration, appealing rounded forms, rich but calm colours, believable objects, clear silhouettes and soft studio lighting. EXACT GRID: five columns and two rows, TEN equally sized independent cells in reading order, wide canvas ideally 2500 by 1000 pixels. Every subject must remain entirely inside its own cell with a small safe margin. Fill each cell with large artwork; no tiny inset thumbnails. Plain warm-white backdrop in every cell, with only the minimal ground/setting needed to explain the word. No text, letters, numerals, watermarks, grid lines or cell borders. Do not add headphones or UI. If characters are needed: Joe is a friendly brown-haired adult man with glasses and an olive-green jacket; Mia is a child with brown skin, black curly hair and a yellow jacket; Ben is a child with light-brown skin, short dark hair and a blue jacket. Keep them consistent. Draw each specified word distinctly; these pictures teach word meanings, so actions and spatial relationships must be unmistakable. Cells, left to right in the top row and then the bottom row:\n1. Meaning trail: A snowy walking trail with broad snowshoe tracks and a clear blue route marker.\n2. Meaning snowshoes: One pair of wide orange snowshoes, large isolated objects with clear bindings.\n3. Meaning mittens: One pair of warm green winter mittens, thumb shapes clearly visible.\n4. Meaning fasten: Close-up of gloved hands fastening a snowshoe buckle around a boot.\n5. Meaning warm: Mittened hands holding a warm cup with gentle steam and a cosy scarf nearby.\n6. Meaning around: Footprints curve around a fallen brown branch on a snowy marked trail, with one curved arrow clearly showing around.\n7. Meaning marked: A snowy trail clearly marked by blue circular route markers on wooden posts; no writing.\n8. Meaning pinecone: One large detailed brown pinecone with a little snow on its scales.\n9. Meaning together: Mia, Ben and Joe walking together in snowshoes on the same snowy trail, wearing warm coats, hats and mittens.\n10. Meaning follow: One child following Joe’s snowshoe footprints along a marked snowy trail; show the leader and follower.",
+    "destination": "snowshoeing/assets/illustrations/content-words-v1.png"
+  },
+  {
+    "slug": "ice-fishing",
+    "words": [
+      "hut",
+      "line",
+      "loop",
+      "tangled",
+      "smooth",
+      "pulling",
+      "chair",
+      "wait",
+      "gently",
+      "pack"
+    ],
+    "prompt": "Use case: illustration-story. Create one production-ready vocabulary illustration atlas for a children’s reading app. Style: polished Pixar-like 3D animated family-film illustration, appealing rounded forms, rich but calm colours, believable objects, clear silhouettes and soft studio lighting. EXACT GRID: five columns and two rows, TEN equally sized independent cells in reading order, wide canvas ideally 2500 by 1000 pixels. Every subject must remain entirely inside its own cell with a small safe margin. Fill each cell with large artwork; no tiny inset thumbnails. Plain warm-white backdrop in every cell, with only the minimal ground/setting needed to explain the word. No text, letters, numerals, watermarks, grid lines or cell borders. Do not add headphones or UI. If characters are needed: Joe is a friendly brown-haired adult man with glasses and an olive-green jacket; Mia is a child with brown skin, black curly hair and a yellow jacket; Ben is a child with light-brown skin, short dark hair and a blue jacket. Keep them consistent. Draw each specified word distinctly; these pictures teach word meanings, so actions and spatial relationships must be unmistakable. Cells, left to right in the top row and then the bottom row:\n1. Meaning hut: One small yellow wooden ice-fishing hut with a door and window, on a supervised frozen pond; no text.\n2. Meaning line: A straight dark fishing line hanging clearly from a short fishing rod, close up against pale blue water.\n3. Meaning loop: A loose circular loop in a fishing line beside the rod handle, large and easy to see.\n4. Meaning tangled: A large visibly tangled fishing-line knot near a rod handle, close up, no hooks.\n5. Meaning smooth: A straight untangled fishing line held gently between two hands; focus on a line running freely with no knots.\n6. Meaning pulling: Close view of Ben’s two hands pulling a fishing line near a small loop; show the pulling action gently, no hooks.\n7. Meaning chair: One sturdy blue folding fishing chair, isolated.\n8. Meaning wait: Ben sitting patiently with his fishing rod inside the hut, with a simple small clock pictogram with no numerals.\n9. Meaning gently: Joe gently lowering a small silver fish from a wet net back into the fishing hole, carefully supported hands, no hooks.\n10. Meaning pack: Mia placing a cup and a fishing rod neatly into a red sled beside the yellow hut.",
+    "destination": "ice-fishing/assets/illustrations/content-words-v1.png"
+  },
+  {
+    "slug": "street-car",
+    "words": [
+      "streetcar",
+      "driver",
+      "direction",
+      "crossing",
+      "signal",
+      "library",
+      "rail",
+      "shelter",
+      "together",
+      "button"
+    ],
+    "prompt": "Use case: illustration-story. Create one production-ready vocabulary illustration atlas for a children’s reading app. Style: polished Pixar-like 3D animated family-film illustration, appealing rounded forms, rich but calm colours, believable objects, clear silhouettes and soft studio lighting. EXACT GRID: five columns and two rows, TEN equally sized independent cells in reading order, wide canvas ideally 2500 by 1000 pixels. Every subject must remain entirely inside its own cell with a small safe margin. Fill each cell with large artwork; no tiny inset thumbnails. Plain warm-white backdrop in every cell, with only the minimal ground/setting needed to explain the word. No text, letters, numerals, watermarks, grid lines or cell borders. Do not add headphones or UI. If characters are needed: Joe is a friendly brown-haired adult man with glasses and an olive-green jacket; Mia is a child with brown skin, black curly hair and a yellow jacket; Ben is a child with light-brown skin, short dark hair and a blue jacket. Keep them consistent. Draw each specified word distinctly; these pictures teach word meanings, so actions and spatial relationships must be unmistakable. Cells, left to right in the top row and then the bottom row:\n1. Meaning streetcar: One complete friendly red streetcar on rails with a wire above; no letters or destination text.\n2. Meaning driver: A friendly adult streetcar driver at the controls inside the cab, wearing a simple driver uniform.\n3. Meaning direction: A red streetcar and a clear arrow pointing towards a library building with books visible; no text.\n4. Meaning crossing: A clearly marked zebra pedestrian crossing across a quiet street; no people in traffic.\n5. Meaning signal: Close-up of a pedestrian signal displaying a green walking-person pictogram.\n6. Meaning library: A welcoming library entrance with shelves of colourful books visible through the windows; no lettering.\n7. Meaning rail: A close view of two steel streetcar rails running along the street.\n8. Meaning shelter: A glass-roofed streetcar-stop shelter with a bench, no text or ads.\n9. Meaning together: Mia, Ben and Joe standing together on a sidewalk, holding hands and waiting safely.\n10. Meaning button: A hand pressing a large round yellow streetcar stop-request button with a small bell pictogram; no writing.",
+    "destination": "street-car/assets/illustrations/content-words-v1.png"
+  },
+  {
+    "slug": "museum",
+    "words": [
+      "museum",
+      "dinosaur",
+      "bones",
+      "pencil",
+      "footprints",
+      "helper",
+      "hall",
+      "floor",
+      "draw",
+      "exit"
+    ],
+    "prompt": "Use case: illustration-story. Create one production-ready vocabulary illustration atlas for a children’s reading app. Style: polished Pixar-like 3D animated family-film illustration, appealing rounded forms, rich but calm colours, believable objects, clear silhouettes and soft studio lighting. EXACT GRID: five columns and two rows, TEN equally sized independent cells in reading order, wide canvas ideally 2500 by 1000 pixels. Every subject must remain entirely inside its own cell with a small safe margin. Fill each cell with large artwork; no tiny inset thumbnails. Plain warm-white backdrop in every cell, with only the minimal ground/setting needed to explain the word. No text, letters, numerals, watermarks, grid lines or cell borders. Do not add headphones or UI. If characters are needed: Joe is a friendly brown-haired adult man with glasses and an olive-green jacket; Mia is a child with brown skin, black curly hair and a yellow jacket; Ben is a child with light-brown skin, short dark hair and a blue jacket. Keep them consistent. Draw each specified word distinctly; these pictures teach word meanings, so actions and spatial relationships must be unmistakable. Cells, left to right in the top row and then the bottom row:\n1. Meaning museum: A museum entrance with a dinosaur skeleton display visible inside; no lettering.\n2. Meaning dinosaur: A complete large dinosaur skeleton on a museum support, clearly dinosaur-shaped, no people.\n3. Meaning bones: Two large pale dinosaur fossil bones on a simple museum display stand, close up.\n4. Meaning pencil: One large yellow drawing pencil with a graphite tip, no brand or lettering.\n5. Meaning footprints: Three large green three-toed dinosaur footprints in a clear trail across a pale floor.\n6. Meaning helper: A friendly adult woman museum helper with a blank staff badge, pointing helpfully towards green footprints.\n7. Meaning hall: A wide clean museum hall with doorways and glass display cases, no writing.\n8. Meaning floor: A close view of a smooth tiled museum floor with two green dinosaur footprints; low viewing angle.\n9. Meaning draw: A child’s hand using a pencil to draw a dinosaur tail in an open notebook; no writing.\n10. Meaning exit: A museum exit doorway open to daylight with a simple green arrow pictogram above it; no English lettering.",
+    "destination": "museum/assets/illustrations/content-words-v1.png"
+  },
+  {
+    "slug": "apple-farm",
+    "words": [
+      "orchard",
+      "tractor",
+      "trailer",
+      "basket",
+      "farmer",
+      "barn",
+      "gate",
+      "gently",
+      "split",
+      "colour"
+    ],
+    "prompt": "Use case: illustration-story. Create one production-ready vocabulary illustration atlas for a children’s reading app. Style: polished Pixar-like 3D animated family-film illustration, appealing rounded forms, rich but calm colours, believable objects, clear silhouettes and soft studio lighting. EXACT GRID: five columns and two rows, TEN equally sized independent cells in reading order, wide canvas ideally 2500 by 1000 pixels. Every subject must remain entirely inside its own cell with a small safe margin. Fill each cell with large artwork; no tiny inset thumbnails. Plain warm-white backdrop in every cell, with only the minimal ground/setting needed to explain the word. No text, letters, numerals, watermarks, grid lines or cell borders. Do not add headphones or UI. If characters are needed: Joe is a friendly brown-haired adult man with glasses and an olive-green jacket; Mia is a child with brown skin, black curly hair and a yellow jacket; Ben is a child with light-brown skin, short dark hair and a blue jacket. Keep them consistent. Draw each specified word distinctly; these pictures teach word meanings, so actions and spatial relationships must be unmistakable. Cells, left to right in the top row and then the bottom row:\n1. Meaning orchard: An orderly row of three apple trees with ripe red apples, grass beneath, clearly an orchard.\n2. Meaning tractor: One complete green farm tractor with large black tires and a small front wheel, isolated.\n3. Meaning trailer: A stationary passenger farm trailer with benches, side rails and wheels; focus on the trailer, no tractor.\n4. Meaning basket: One strong wicker fruit basket containing three red apples, large and clearly woven.\n5. Meaning farmer: A friendly adult farmer with a straw hat, blue overalls and an apple in one hand, no glasses.\n6. Meaning barn: One red farm barn with large wooden double doors, isolated.\n7. Meaning gate: One wooden farm gate between two posts, partly open, clearly a gate.\n8. Meaning gently: A child’s hands gently placing a red apple into a wicker basket, close up, no dropping.\n9. Meaning split: A brown paper bag with a large visible split down the side and three red apples on the grass beside it.\n10. Meaning colour: Red, green and yellow apples arranged in three small colour groups on a plain farm table.",
+    "destination": "apple-farm/assets/illustrations/content-words-v1.png"
+  }
+]

@@ -1,0 +1,232 @@
+{
+  "white-water-rafting": {
+    "title": "White Water Rafting",
+    "levels": [
+      "E",
+      "F",
+      "G",
+      "H",
+      "I"
+    ],
+    "requiredListens": 2,
+    "words": [
+      "guide",
+      "paddle",
+      "point",
+      "beside",
+      "sleeve",
+      "together",
+      "boathouse",
+      "listen",
+      "bank",
+      "turn"
+    ]
+  },
+  "outdoor-city-painting": {
+    "title": "Outdoor City Painting",
+    "levels": [
+      "E",
+      "F",
+      "G",
+      "H",
+      "I"
+    ],
+    "requiredListens": 2,
+    "words": [
+      "plan",
+      "river",
+      "drip",
+      "dry",
+      "stream",
+      "grass",
+      "flower",
+      "bucket",
+      "proud",
+      "wash"
+    ]
+  },
+  "the-subway-system": {
+    "title": "The Subway System",
+    "levels": [
+      "E",
+      "F",
+      "G",
+      "H",
+      "I"
+    ],
+    "requiredListens": 2,
+    "words": [
+      "station",
+      "museum",
+      "platform",
+      "passage",
+      "sign",
+      "doorway",
+      "handrail",
+      "follow",
+      "together",
+      "check"
+    ]
+  },
+  "exploring-caves": {
+    "title": "Exploring Caves",
+    "levels": [
+      "E",
+      "F",
+      "G",
+      "H",
+      "I"
+    ],
+    "requiredListens": 2,
+    "words": [
+      "guide",
+      "cave",
+      "path",
+      "rail",
+      "dim",
+      "bright",
+      "spare",
+      "beside",
+      "together",
+      "daylight"
+    ]
+  },
+  "snowshoeing": {
+    "title": "Snowshoeing",
+    "levels": [
+      "E",
+      "F",
+      "G",
+      "H",
+      "I"
+    ],
+    "requiredListens": 2,
+    "words": [
+      "trail",
+      "snowshoes",
+      "mittens",
+      "fasten",
+      "warm",
+      "around",
+      "marked",
+      "pinecone",
+      "together",
+      "follow"
+    ]
+  },
+  "ice-fishing": {
+    "title": "Ice Fishing",
+    "levels": [
+      "E",
+      "F",
+      "G",
+      "H",
+      "I"
+    ],
+    "requiredListens": 2,
+    "words": [
+      "hut",
+      "line",
+      "loop",
+      "tangled",
+      "smooth",
+      "pulling",
+      "chair",
+      "wait",
+      "gently",
+      "pack"
+    ]
+  },
+  "street-car": {
+    "title": "Street Car",
+    "levels": [
+      "E",
+      "F",
+      "G",
+      "H",
+      "I"
+    ],
+    "requiredListens": 2,
+    "words": [
+      "streetcar",
+      "driver",
+      "direction",
+      "crossing",
+      "signal",
+      "library",
+      "rail",
+      "shelter",
+      "together",
+      "button"
+    ]
+  },
+  "museum": {
+    "title": "Museum",
+    "levels": [
+      "E",
+      "F",
+      "G",
+      "H",
+      "I"
+    ],
+    "requiredListens": 2,
+    "words": [
+      "museum",
+      "dinosaur",
+      "bones",
+      "pencil",
+      "footprints",
+      "helper",
+      "hall",
+      "floor",
+      "draw",
+      "exit"
+    ]
+  },
+  "apple-farm": {
+    "title": "Apple Farm and Tractor Ride",
+    "levels": [
+      "E",
+      "F",
+      "G",
+      "H",
+      "I"
+    ],
+    "requiredListens": 2,
+    "words": [
+      "orchard",
+      "tractor",
+      "trailer",
+      "basket",
+      "farmer",
+      "barn",
+      "gate",
+      "gently",
+      "split",
+      "colour"
+    ]
+  },
+  "visiting-the-trading-card-show": {
+    "title": "Visiting the Trading Card Show",
+    "levels": [
+      "E",
+      "F",
+      "G",
+      "H",
+      "I"
+    ],
+    "requiredListens": 2,
+    "words": [
+      "dragon",
+      "game",
+      "trade",
+      "spare",
+      "pocket",
+      "sleeve",
+      "behind",
+      "agree",
+      "sort",
+      "carefully"
+    ]
+  }
+}
